@@ -1,0 +1,46 @@
+{
+ "_note": "NFR sınıf şablonları. Her ürün kaydı 'nfrClass' ile birini seçer; tools/generate.py bu değerlerden Kong eklentilerini yazar. Hepsi Kong Gateway OSS (Apache 2.0) eklentisidir, lisans gerekmez.",
+ "kritik": {
+  "description": "Para, kimlik, rıza ve bankacılık verisi taşıyan ürünler.",
+  "rateLimit": {"minute": 60, "hour": 1500},
+  "mcpRateLimit": {"minute": 30, "hour": 600},
+  "requestSizeMb": 1,
+  "upstream": {"connectTimeoutMs": 2000, "readTimeoutMs": 15000, "writeTimeoutMs": 15000, "retries": 1},
+  "mcpStream": {"readTimeoutMs": 3600000, "writeTimeoutMs": 60000},
+  "registryCacheSeconds": 30,
+  "mcpDenyWriteTools": true,
+  "mcpDenyDeleteTools": true
+ },
+ "standart": {
+  "description": "İş uygulamaları ve iç çerçeveler.",
+  "rateLimit": {"minute": 120, "hour": 4000},
+  "mcpRateLimit": {"minute": 60, "hour": 1500},
+  "requestSizeMb": 4,
+  "upstream": {"connectTimeoutMs": 3000, "readTimeoutMs": 30000, "writeTimeoutMs": 30000, "retries": 2},
+  "mcpStream": {"readTimeoutMs": 3600000, "writeTimeoutMs": 60000},
+  "registryCacheSeconds": 60,
+  "mcpDenyWriteTools": false,
+  "mcpDenyDeleteTools": true
+ },
+ "deneysel": {
+  "description": "Portföy, deneme ve gözlem ürünleri.",
+  "rateLimit": {"minute": 30, "hour": 600},
+  "mcpRateLimit": {"minute": 20, "hour": 300},
+  "requestSizeMb": 1,
+  "upstream": {"connectTimeoutMs": 3000, "readTimeoutMs": 20000, "writeTimeoutMs": 20000, "retries": 0},
+  "mcpStream": {"readTimeoutMs": 1800000, "writeTimeoutMs": 60000},
+  "registryCacheSeconds": 0,
+  "mcpDenyWriteTools": false,
+  "mcpDenyDeleteTools": true
+ },
+ "_common": {
+  "auth": "key-auth (başlık: apikey). Tüketici = squad, tribe CI/CD ajanı, portal-okuma ve izleme hesabı.",
+  "acl": "MCP rotası: yalnız sahibi squad + izleme/portal (yalnız okuma). Kayıt API'si: tüm tribe tüketicileri + portal.",
+  "ipAllow": ["127.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16", "10.0.0.0/8"],
+  "cors": {"origins": ["http://localhost:5173", "http://localhost:3000", "http://127.0.0.1:5173"]},
+  "correlationHeader": "X-Correlation-ID",
+  "healthcheck": {"activePath": "/health", "intervalSec": 10, "healthySuccesses": 2, "unhealthyFailures": 3, "passiveFailures": 5},
+  "mcpReadOnlyMethods": ["initialize", "ping", "tools/list", "resources/list", "resources/templates/list", "prompts/list", "notifications/initialized", "notifications/cancelled"],
+  "tls": "Yerel kurulumda TLS yok (127.0.0.1). Dışa açılırsa: Kong'a sertifika (certificates/snis) ekle, proxy_listen'e 'ssl' ekle, HTTP'yi https'e yönlendir; hepsi OSS."
+ }
+}

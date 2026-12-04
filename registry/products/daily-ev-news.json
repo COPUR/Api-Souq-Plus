@@ -1,0 +1,2724 @@
+{
+ "id": "daily-ev-news",
+ "name": "Daily EV News",
+ "workspace": {
+  "id": "daily-news",
+  "name": "Daily News Intelligence",
+  "kaneoWorkspaceId": "cWAponugM4pdsuAQteXTFE0HmWb7Ii64"
+ },
+ "owner": {
+  "tribe": "Daily News Intelligence",
+  "squads": [
+   "den"
+  ]
+ },
+ "lifecycle": "production-like",
+ "environment": "local (Mac, Docker Desktop)",
+ "nfrClass": "standart",
+ "kaneo": {
+  "productCards": [],
+  "domainCards": [
+   {
+    "status": "in-progress",
+    "taskId": "gmgr689lu6cmzppn1qo87wxj",
+    "ticket": "DOM-1",
+    "title": "News Aggregation"
+   },
+   {
+    "status": "to-do",
+    "taskId": "gj0s99ykrgy98tn7mk1uo2u4",
+    "ticket": "DOM-2",
+    "title": "Persistence (MongoDB 8)"
+   }
+  ],
+  "noProductBoard": true
+ },
+ "repositories": [
+  {
+   "name": "daily-ev-news-agent",
+   "github": "https://github.com/COPUR/daily-ev-news-agent",
+   "exists": true,
+   "language": "TypeScript",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "placementConfidence": "high",
+   "squad": "den",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-2",
+      "taskId": "gj0s99ykrgy98tn7mk1uo2u4",
+      "title": "Persistence (MongoDB 8)",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "gmgr689lu6cmzppn1qo87wxj",
+      "title": "News Aggregation",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "b207ce4",
+    "filesScanned": 395
+   }
+  },
+  {
+   "name": "daily-ev-news-serverless-go",
+   "github": "https://github.com/COPUR/daily-ev-news-serverless-go",
+   "exists": true,
+   "language": "Go",
+   "domain": "News Aggregation (target serverless architecture)",
+   "placementConfidence": "high",
+   "squad": "den",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-2",
+      "taskId": "gj0s99ykrgy98tn7mk1uo2u4",
+      "title": "Persistence (MongoDB 8)",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "gmgr689lu6cmzppn1qo87wxj",
+      "title": "News Aggregation",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "35644e9",
+    "filesScanned": 481
+   }
+  }
+ ],
+ "apis": [
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/articles/page",
+   "file": "nodejs/scripts/verifyKeycloakDpopIntegration.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/",
+   "file": "nodejs/src/server.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api",
+   "file": "nodejs/src/server.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/.well-known/oauth-protected-resource",
+   "file": "nodejs/src/editorialMcp/editorialHitlHttpRuntime.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/.well-known/oauth-protected-resource/mcp",
+   "file": "nodejs/src/editorialMcp/editorialHitlHttpRuntime.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/health",
+   "file": "nodejs/src/editorialMcp/editorialHitlHttpRuntime.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/metrics",
+   "file": "nodejs/src/infrastructure/observability/metrics.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/oauth/x/callback",
+   "file": "nodejs/src/routes/xOAuth.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/oauth/x/connect",
+   "file": "nodejs/src/routes/xOAuth.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/oauth/x/status",
+   "file": "nodejs/src/routes/xOAuth.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/oauth/x/refresh",
+   "file": "nodejs/src/routes/xOAuth.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "DELETE",
+   "path": "/oauth/x/connection",
+   "file": "nodejs/src/routes/xOAuth.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/stations",
+   "file": "nodejs/src/routes/epdkStations.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/stations/id/:stationId",
+   "file": "nodejs/src/routes/epdkStations.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/stations/search",
+   "file": "nodejs/src/routes/epdkStations.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/stationsmobile/search",
+   "file": "nodejs/src/routes/epdkStations.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/stations/getMinMaxPrice",
+   "file": "nodejs/src/routes/epdkStations.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/brands",
+   "file": "nodejs/src/routes/epdkStations.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/cities/list",
+   "file": "nodejs/src/routes/epdkStations.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/districts/list/id/:cityId",
+   "file": "nodejs/src/routes/epdkStations.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/schema",
+   "file": "nodejs/src/routes/cpoPricingEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/scaling",
+   "file": "nodejs/src/routes/cpoPricingEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/cpos",
+   "file": "nodejs/src/routes/cpoPricingEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/source-configs",
+   "file": "nodejs/src/routes/cpoPricingEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/source-configs/:cpoKey",
+   "file": "nodejs/src/routes/cpoPricingEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/source-configs/:cpoKey/toggle",
+   "file": "nodejs/src/routes/cpoPricingEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/pipeline/sources/plan",
+   "file": "nodejs/src/routes/cpoPricingEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/cpos/:cpoKey/latest",
+   "file": "nodejs/src/routes/cpoPricingEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/cpos/:cpoKey/history",
+   "file": "nodejs/src/routes/cpoPricingEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/cpos/:cpoKey/comparison/latest",
+   "file": "nodejs/src/routes/cpoPricingEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/notifications",
+   "file": "nodejs/src/routes/cpoPricingEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/notifications/:notificationId/ack",
+   "file": "nodejs/src/routes/cpoPricingEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/cpos/:cpoKey/review",
+   "file": "nodejs/src/routes/cpoPricingEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/review/batch",
+   "file": "nodejs/src/routes/cpoPricingEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/pipeline/tenants/run",
+   "file": "nodejs/src/routes/cpoPricingEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/pipeline/sources/run",
+   "file": "nodejs/src/routes/cpoPricingEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/results/latest",
+   "file": "nodejs/src/routes/cpoPricingEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/runs/latest",
+   "file": "nodejs/src/routes/dedupEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/runs",
+   "file": "nodejs/src/routes/dedupEngine.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/newsletter/documents/latest",
+   "file": "nodejs/src/routes/newsletter.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/newsletter/documents/page",
+   "file": "nodejs/src/routes/newsletter.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/newsletter/documents/:documentId",
+   "file": "nodejs/src/routes/newsletter.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/newsletter/news/:articleId/x-publishing-context",
+   "file": "nodejs/src/routes/newsletter.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/newsletter/documents/:documentId/versions",
+   "file": "nodejs/src/routes/newsletter.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/save-draft",
+   "file": "nodejs/src/routes/newsletter.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/refine",
+   "file": "nodejs/src/routes/newsletter.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/approve-convert-tr",
+   "file": "nodejs/src/routes/newsletter.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/authorize",
+   "file": "nodejs/src/routes/newsletter.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/post-to-x",
+   "file": "nodejs/src/routes/newsletter.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/news/:articleId/approval",
+   "file": "nodejs/src/routes/newsletter.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/news/:articleId/post-to-x",
+   "file": "nodejs/src/routes/newsletter.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/news/:articleId/approve-and-post-to-x",
+   "file": "nodejs/src/routes/newsletter.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/news/:articleId/prepare-x-post",
+   "file": "nodejs/src/routes/newsletter.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/posted-news/page",
+   "file": "nodejs/src/routes/newsletter.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/manual-posted",
+   "file": "nodejs/src/routes/newsletter.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/delete",
+   "file": "nodejs/src/routes/newsletter.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/rollback",
+   "file": "nodejs/src/routes/newsletter.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/pipeline/preflight",
+   "file": "nodejs/src/routes/pipeline.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/pipeline/operations/preview",
+   "file": "nodejs/src/routes/pipeline.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/pipeline/operations/prepare",
+   "file": "nodejs/src/routes/pipeline.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/pipeline/operations/accept",
+   "file": "nodejs/src/routes/pipeline.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/pipeline/run",
+   "file": "nodejs/src/routes/pipeline.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/pipeline/run/async",
+   "file": "nodejs/src/routes/pipeline.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/pipeline/operations/:commandId/status",
+   "file": "nodejs/src/routes/pipeline.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/pipeline/runs/page",
+   "file": "nodejs/src/routes/pipeline.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/pipeline/runs/:runId",
+   "file": "nodejs/src/routes/pipeline.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/pipeline/runs/:runId/trace",
+   "file": "nodejs/src/routes/pipeline.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/pipeline/runs/:runId/output",
+   "file": "nodejs/src/routes/pipeline.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/pipeline/runs/:runId/recover",
+   "file": "nodejs/src/routes/pipeline.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/pipeline/runs/:runId/logs/page",
+   "file": "nodejs/src/routes/pipeline.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/x/api-request",
+   "file": "nodejs/src/routes/sources.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/sources",
+   "file": "nodejs/src/routes/sources.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/sources/page",
+   "file": "nodejs/src/routes/sources.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/sources/health",
+   "file": "nodejs/src/routes/sources.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/taxonomy/packs",
+   "file": "nodejs/src/routes/sources.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/sources/test-scrape",
+   "file": "nodejs/src/routes/sources.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/sources",
+   "file": "nodejs/src/routes/sources.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/sources/:sourceId",
+   "file": "nodejs/src/routes/sources.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/x/preview",
+   "file": "nodejs/src/routes/sources.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/sources/:sourceId/toggle",
+   "file": "nodejs/src/routes/sources.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "DELETE",
+   "path": "/sources/:sourceId",
+   "file": "nodejs/src/routes/sources.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/local-llm/prompt",
+   "file": "nodejs/src/routes/localLlm.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/local-llm/runs/page",
+   "file": "nodejs/src/routes/localLlm.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/local-llm/runs/:runId",
+   "file": "nodejs/src/routes/localLlm.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/local-llm/sessions",
+   "file": "nodejs/src/routes/localLlm.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/local-llm/sessions/page",
+   "file": "nodejs/src/routes/localLlm.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/local-llm/sessions/:sessionId",
+   "file": "nodejs/src/routes/localLlm.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/local-llm/sessions/:sessionId/messages",
+   "file": "nodejs/src/routes/localLlm.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/articles/:articleId",
+   "file": "nodejs/src/routes/api.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/articles/:articleId/enrich",
+   "file": "nodejs/src/routes/api.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/articles/enrich/backfill",
+   "file": "nodejs/src/routes/api.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "PATCH",
+   "path": "/articles/:articleId/status",
+   "file": "nodejs/src/routes/api.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/article-variants/page",
+   "file": "nodejs/src/routes/api.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/article-variants/:variantId",
+   "file": "nodejs/src/routes/api.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/clusters/:clusterId",
+   "file": "nodejs/src/routes/api.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/scraper-improvements/proposals/page",
+   "file": "nodejs/src/routes/scraperImprovements.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/scraper-improvements/proposals/from-run",
+   "file": "nodejs/src/routes/scraperImprovements.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "PATCH",
+   "path": "/scraper-improvements/proposals/:proposalId/decision",
+   "file": "nodejs/src/routes/scraperImprovements.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/authenticate",
+   "file": "nodejs/src/routes/platformAdmin.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/logout",
+   "file": "nodejs/src/routes/platformAdmin.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/business",
+   "file": "nodejs/src/routes/platformAdmin.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/system/setup-readiness",
+   "file": "nodejs/src/routes/platformAdmin.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/auth/policy",
+   "file": "nodejs/src/routes/platformAdmin.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/scheduler/jobs",
+   "file": "nodejs/src/routes/platformAdmin.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/scheduler/jobs/:jobId",
+   "file": "nodejs/src/routes/platformAdmin.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/scheduler/jobs/:jobId/run",
+   "file": "nodejs/src/routes/platformAdmin.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/system/config",
+   "file": "nodejs/src/routes/platformAdmin.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/system/config/:key",
+   "file": "nodejs/src/routes/platformAdmin.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/system/secrets",
+   "file": "nodejs/src/routes/platformAdmin.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/system/secrets/:key",
+   "file": "nodejs/src/routes/platformAdmin.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "DELETE",
+   "path": "/system/secrets/:key",
+   "file": "nodejs/src/routes/platformAdmin.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/posts/latest",
+   "file": "nodejs/src/routes/posts.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/posts/:postDate",
+   "file": "nodejs/src/routes/posts.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/stats",
+   "file": "nodejs/src/routes/posts.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/ready",
+   "file": "nodejs/src/routes/health.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/health/verbose",
+   "file": "nodejs/src/routes/health.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/auth/passkeys/status",
+   "file": "nodejs/src/routes/passkeyAuth.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/auth/passkeys/registration/options",
+   "file": "nodejs/src/routes/passkeyAuth.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/auth/passkeys/registration/verify",
+   "file": "nodejs/src/routes/passkeyAuth.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/auth/passkeys/authentication/options",
+   "file": "nodejs/src/routes/passkeyAuth.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/auth/passkeys/authentication/verify",
+   "file": "nodejs/src/routes/passkeyAuth.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/system/logs/page",
+   "file": "nodejs/src/routes/system.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/system/logs/recent",
+   "file": "nodejs/src/routes/system.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/system/metrics",
+   "file": "nodejs/src/routes/system.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/system/recovery",
+   "file": "nodejs/src/routes/system.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/catalog/health",
+   "file": "nodejs/src/routes/catalog.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/catalog/imports",
+   "file": "nodejs/src/routes/catalog.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/catalog/products/:productId",
+   "file": "nodejs/src/routes/catalog.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/catalog/migrations/reclassify",
+   "file": "nodejs/src/routes/catalog.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/catalog/migrations/:runId/rollback",
+   "file": "nodejs/src/routes/catalog.ts",
+   "squad": "den",
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-serverless-go",
+   "type": "rest",
+   "method": "ANY",
+   "path": "/v1/session/",
+   "file": "internal/tenantmanagement/adapters/inbound/handler_test.go",
+   "squad": "den",
+   "domain": "News Aggregation (target serverless architecture)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-serverless-go",
+   "type": "rest",
+   "method": "ANY",
+   "path": "/v1/internal/",
+   "file": "internal/tenantmanagement/adapters/inbound/handler_test.go",
+   "squad": "den",
+   "domain": "News Aggregation (target serverless architecture)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-serverless-go",
+   "type": "rest",
+   "method": "ANY",
+   "path": "/fail",
+   "file": "internal/content/adapters/outbound/localspeech_test.go",
+   "squad": "den",
+   "domain": "News Aggregation (target serverless architecture)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-serverless-go",
+   "type": "rest",
+   "method": "ANY",
+   "path": "/html",
+   "file": "internal/content/adapters/outbound/localspeech_test.go",
+   "squad": "den",
+   "domain": "News Aggregation (target serverless architecture)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-serverless-go",
+   "type": "rest",
+   "method": "ANY",
+   "path": "/empty",
+   "file": "internal/content/adapters/outbound/localspeech_test.go",
+   "squad": "den",
+   "domain": "News Aggregation (target serverless architecture)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-serverless-go",
+   "type": "rest",
+   "method": "ANY",
+   "path": "/big",
+   "file": "internal/content/adapters/outbound/localspeech_test.go",
+   "squad": "den",
+   "domain": "News Aggregation (target serverless architecture)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-serverless-go",
+   "type": "rest",
+   "method": "ANY",
+   "path": "/redirect",
+   "file": "internal/content/adapters/outbound/localspeech_test.go",
+   "squad": "den",
+   "domain": "News Aggregation (target serverless architecture)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-serverless-go",
+   "type": "rest",
+   "method": "ANY",
+   "path": "/elsewhere",
+   "file": "internal/content/adapters/outbound/localspeech_test.go",
+   "squad": "den",
+   "domain": "News Aggregation (target serverless architecture)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-ev-news-serverless-go",
+   "type": "openapi",
+   "name": "Daily EV News target API",
+   "file": "docs/api/contracts/openapi-v1.yaml",
+   "spec": "docs/api/contracts/openapi-v1.yaml",
+   "version": "1.0.0-proposed",
+   "paths": 131,
+   "squad": "den",
+   "domain": "News Aggregation (target serverless architecture)",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  }
+ ],
+ "integrations": [
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "MongoDB",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "mongodb",
+   "owner": "unknown",
+   "evidence": [
+    "docker-compose.yml",
+    "nodejs/docker-compose.yml",
+    "nodejs/package.json"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "Kafka",
+   "kind": "platform-dependency",
+   "category": "messaging",
+   "direction": "both",
+   "protocol": "kafka",
+   "owner": "unknown",
+   "evidence": [
+    "docker-compose.yml",
+    "nodejs/docker-compose.yml",
+    "nodejs/package.json"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "Ollama",
+   "kind": "platform-dependency",
+   "category": "ai-llm",
+   "direction": "outbound",
+   "protocol": "http",
+   "owner": "unknown",
+   "evidence": [
+    "docker-compose.yml",
+    "nodejs/docker-compose.yml"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "Redis",
+   "kind": "platform-dependency",
+   "category": "cache",
+   "direction": "outbound",
+   "protocol": "redis",
+   "owner": "unknown",
+   "evidence": [
+    "nodejs/package.json"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "Keycloak/OIDC",
+   "kind": "platform-dependency",
+   "category": "identity",
+   "direction": "outbound",
+   "protocol": "oidc",
+   "owner": "unknown",
+   "evidence": [
+    "nodejs/package.json"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "Elasticsearch/OpenSearch",
+   "kind": "platform-dependency",
+   "category": "search",
+   "direction": "outbound",
+   "protocol": "http",
+   "owner": "unknown",
+   "evidence": [
+    "nodejs/package.json"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "OpenAI",
+   "kind": "platform-dependency",
+   "category": "ai-llm",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "unknown",
+   "evidence": [
+    "nodejs/package.json"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "Anthropic",
+   "kind": "platform-dependency",
+   "category": "ai-llm",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "unknown",
+   "evidence": [
+    "nodejs/package.json"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "Prometheus/OpenTelemetry",
+   "kind": "platform-dependency",
+   "category": "observability",
+   "direction": "outbound",
+   "protocol": "http",
+   "owner": "unknown",
+   "evidence": [
+    "nodejs/package.json"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "MCP SDK",
+   "kind": "platform-dependency",
+   "category": "mcp",
+   "direction": "both",
+   "protocol": "mcp",
+   "owner": "unknown",
+   "evidence": [
+    "nodejs/package.json"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "api.x.ai",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/config/env.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "google.serper.dev",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/config/env.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "sarjtr.epdk.gov.tr",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/config/env.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "apigateway.epdk.gov.tr",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/scripts/refreshCpoLicenseCatalog.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "router.huggingface.co",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/routes/localLlm.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "x.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/xPublisher.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "huggingface.co",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/huggingface.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "api.x.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/xApiV2.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "solarsarj.org",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/cpoPricing/solarsarj.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "zes.net",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/cpoPricing/zes.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "tumsarjlar.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/cpoPricing/generic.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "epdk.gov.tr",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/cpoPricing/generic.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "www.trugo.com.tr",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/cpoPricing/known.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "esarj.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/cpoPricing/known.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "www.shell.com.tr",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/cpoPricing/known.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "www.petrolofisi.com.tr",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/cpoPricing/known.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "www.aksasarj.com.tr",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/cpoPricing/known.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "www.oto-jet.com.tr",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/cpoPricing/known.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "www.voltrun.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/cpoPricing/known.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "tuncmatikcharge.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/cpoPricing/known.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "mycharge.com.tr",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/cpoPricing/known.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "www.sharz.net",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/cpoPricing/known.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "beefull.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/cpoPricing/known.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "tam-sarj.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/cpoPricing/known.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "www.ev-bee.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/cpoPricing/known.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "www.tesla.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/cpoPricing/known.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "electrek.co",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/newsSources/catalog.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "insideevs.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/newsSources/catalog.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "theicct.org",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/newsSources/catalog.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "chargedevs.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/newsSources/catalog.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "www.electrive.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/newsSources/catalog.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "www.greencarreports.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/newsSources/catalog.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "feeds.highgearmedia.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/newsSources/catalog.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "www.automobilwoche.de",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/newsSources/catalog.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "www.autohome.com.cn",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/newsSources/catalog.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "carboncredits.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/newsSources/catalog.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "www.tu.berlin",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/newsSources/catalog.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "www.iru.org",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "nodejs/src/services/newsSources/catalog.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "topic:pipeline.operation.requested.v1",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "nodejs/src/infrastructure/mongodb/pipelineOperationsRepository.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "topic:scheduler.job.run.requested",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "nodejs/src/services/scheduler.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "topic:news.raw.ingested",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "nodejs/src/services/pipeline.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "topic:ingestion.completed",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "nodejs/src/services/pipeline.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "topic:pricing.scrape.requested",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "nodejs/src/services/cpoPricingEngine/tenantOrchestrator.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "topic:pricing.scrape.completed",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "nodejs/src/services/cpoPricingEngine/tenantOrchestrator.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "topic:pricing.scrape.failed",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "nodejs/src/services/cpoPricingEngine/tenantOrchestrator.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "topic:pricing.aggregation.completed",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "nodejs/src/services/cpoPricingEngine/tenantOrchestrator.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "topic:pricing.notification.created",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "nodejs/src/services/cpoPricingEngine/tenantOrchestrator.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "topic:dedup.run.requested",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "nodejs/src/services/content/application.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "daily-ev-news-agent",
+   "target": "topic:scraper.improvement.implementation.requested.v1",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "nodejs/src/services/scraperImprovement/events.ts"
+   ],
+   "domain": "News Aggregation (EV); Persistence (MongoDB 8)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "(çoklu)",
+   "target": "product:daily-news-agent",
+   "kind": "product-dependency",
+   "category": "internal-product",
+   "direction": "outbound",
+   "protocol": "evidence-link",
+   "owner": "daily-news-agent",
+   "strength": "kod/CI/yapılandırma atfı",
+   "repoPairs": [
+    "daily-ev-news-agent -> daily-news-agent"
+   ],
+   "repoPairCount": 1,
+   "hits": 0,
+   "evidence": [
+    "daily-ev-news-agent README: Prisma/SQLite decommissioned -> predecessor",
+    "daily-news-agent DB file ev_news_node.db (Prisma/SQLite)"
+   ],
+   "domain": "unknown",
+   "kaneoCards": []
+  }
+ ],
+ "mcpServers": [
+  {
+   "id": "mcp-den",
+   "name": "agent-squads-mcp-den-agent-1",
+   "agent": "den-agent",
+   "scope": "squad",
+   "transport": "streamable-http",
+   "endpoint": "http://127.0.0.1:7119/mcp",
+   "port": 7119,
+   "health": "up",
+   "server": "kaneo-mcp",
+   "version": "0.1.14",
+   "protocolVersion": "2025-03-26",
+   "tools": [
+    "whoami",
+    "list_workspaces",
+    "list_projects",
+    "get_project",
+    "create_project",
+    "update_project",
+    "list_tasks",
+    "get_task",
+    "get_task_by_ticket_id",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "list_task_comments",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "list_workspace_labels",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "get_task_relations",
+    "delete_task_relation",
+    "delete_label",
+    "list_workspace_members",
+    "search",
+    "list_project_columns",
+    "list_project_custom_fields",
+    "get_task_custom_field_values",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "list_task_time_entries",
+    "get_time_entry",
+    "create_time_entry",
+    "update_time_entry",
+    "list_task_activity",
+    "list_notifications"
+   ],
+   "writeTools": [
+    "create_project",
+    "update_project",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "delete_task_relation",
+    "delete_label",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "create_time_entry",
+    "update_time_entry"
+   ],
+   "gatewayPath": "/mcp/den",
+   "lastProbe": "2026-12-03T09:41:42+03:00"
+  }
+ ],
+ "gateway": {
+  "registryApi": "/registry/daily-ev-news",
+  "mcpRoutes": [
+   "/mcp/den"
+  ]
+ },
+ "updatedAt": "2026-12-03T09:41:42+03:00"
+}

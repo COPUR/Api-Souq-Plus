@@ -1,0 +1,186 @@
+{
+ "id": "copur-portfolio",
+ "name": "COPUR Portfolio",
+ "workspace": {
+  "id": "copur-portfolio",
+  "name": "COPUR Portfolio & EA Observability",
+  "kaneoWorkspaceId": "KaVXnxptiDNl8u2FHNLNhCad7Ot28184"
+ },
+ "owner": {
+  "tribe": "COPUR Portfolio & EA Observability",
+  "squads": [
+   "prt"
+  ]
+ },
+ "lifecycle": "development",
+ "environment": "local (Mac, Docker Desktop)",
+ "nfrClass": "deneysel",
+ "kaneo": {
+  "productCards": [],
+  "domainCards": [
+   {
+    "status": "in-progress",
+    "taskId": "qmwvfpeswb1ftalwcqc39zzy",
+    "ticket": "DOM-1",
+    "title": "Portfolio & EA Observability"
+   }
+  ],
+  "noProductBoard": true
+ },
+ "repositories": [
+  {
+   "name": "COPUR",
+   "github": "https://github.com/COPUR/COPUR",
+   "exists": true,
+   "language": "Python",
+   "domain": "Portfolio / Profile",
+   "placementConfidence": "high",
+   "squad": "prt",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-1",
+      "taskId": "qmwvfpeswb1ftalwcqc39zzy",
+      "title": "Portfolio & EA Observability",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "3545d6f",
+    "filesScanned": 8
+   }
+  },
+  {
+   "name": "COPUR.github.io",
+   "github": "https://github.com/COPUR/COPUR.github.io",
+   "exists": true,
+   "language": "HTML",
+   "domain": "Portfolio site",
+   "placementConfidence": "high",
+   "squad": "prt",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-1",
+      "taskId": "qmwvfpeswb1ftalwcqc39zzy",
+      "title": "Portfolio & EA Observability",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "5a200cf",
+    "filesScanned": 0
+   }
+  }
+ ],
+ "apis": [],
+ "integrations": [],
+ "mcpServers": [
+  {
+   "id": "mcp-prt",
+   "name": "agent-squads-mcp-prt-agent-1",
+   "agent": "prt-agent",
+   "scope": "squad",
+   "transport": "streamable-http",
+   "endpoint": "http://127.0.0.1:7122/mcp",
+   "port": 7122,
+   "health": "up",
+   "server": "kaneo-mcp",
+   "version": "0.1.14",
+   "protocolVersion": "2025-03-26",
+   "tools": [
+    "whoami",
+    "list_workspaces",
+    "list_projects",
+    "get_project",
+    "create_project",
+    "update_project",
+    "list_tasks",
+    "get_task",
+    "get_task_by_ticket_id",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "list_task_comments",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "list_workspace_labels",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "get_task_relations",
+    "delete_task_relation",
+    "delete_label",
+    "list_workspace_members",
+    "search",
+    "list_project_columns",
+    "list_project_custom_fields",
+    "get_task_custom_field_values",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "list_task_time_entries",
+    "get_time_entry",
+    "create_time_entry",
+    "update_time_entry",
+    "list_task_activity",
+    "list_notifications"
+   ],
+   "writeTools": [
+    "create_project",
+    "update_project",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "delete_task_relation",
+    "delete_label",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "create_time_entry",
+    "update_time_entry"
+   ],
+   "gatewayPath": "/mcp/prt",
+   "lastProbe": "2026-12-03T09:41:42+03:00"
+  }
+ ],
+ "gateway": {
+  "registryApi": "/registry/copur-portfolio",
+  "mcpRoutes": [
+   "/mcp/prt"
+  ]
+ },
+ "updatedAt": "2026-12-03T09:41:42+03:00",
+ "counts": {
+  "apis": 0,
+  "apiByType": {},
+  "integrations": 0,
+  "integrationByKind": {},
+  "mcpServers": 1,
+  "repositories": 2,
+  "repositoriesExisting": 2
+ }
+}

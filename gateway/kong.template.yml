@@ -1,0 +1,4758 @@
+# Üretildi: tools/generate.py (Kong Gateway OSS, DB-less). Anahtarlar burada YOK; gerçek dosya gateway/generated/kong.yml (git dışı).
+_format_version: "3.0"
+_transform: true
+upstreams:
+  - name: up-catalog
+    algorithm: round-robin
+    targets:
+      - target: apigw-catalog:8080
+        weight: 100
+    healthchecks:
+      active:
+        type: http
+        http_path: /healthz
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+  - name: up-mcp-prt
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7122
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - copur-portfolio
+  - name: up-mcp-den
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7119
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - daily-news
+  - name: up-mcp-dna
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7120
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - daily-news
+  - name: up-mcp-eao
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7123
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - copur-portfolio
+  - name: up-mcp-elms
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7112
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - fintechbankx
+  - name: up-mcp-consent
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7102
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - ev-pnc
+  - name: up-mcp-navigation
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7101
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - ev-pnc
+  - name: up-mcp-roaming
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7103
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - ev-pnc
+  - name: up-mcp-telemetry
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7104
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - ev-pnc
+  - name: up-mcp-platform
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7105
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - ev-pnc
+  - name: up-mcp-invoicing
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7106
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - ev-pnc
+  - name: up-mcp-payments
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7107
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - ev-pnc
+  - name: up-mcp-security
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7108
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - ev-pnc
+  - name: up-mcp-fbx
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7111
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - fintechbankx
+  - name: up-mcp-msf
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7113
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - fintechbankx
+  - name: up-mcp-opf
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7117
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - agentive-ea
+  - name: up-mcp-rbf
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7116
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - agentive-ea
+  - name: up-mcp-xbf
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7115
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - agentive-ea
+  - name: up-mcp-cicdive
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7114
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - agentive-ea
+  - name: up-mcp-cicd-portfolio
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7121
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - copur-portfolio
+  - name: up-mcp-cicd-dailynews
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7118
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - daily-news
+  - name: up-mcp-cicd
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7100
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - ev-pnc
+  - name: up-mcp-cicd-fintechbankx
+    algorithm: round-robin
+    targets:
+      - target: host.docker.internal:7110
+        weight: 100
+    host_header: "127.0.0.1"
+    healthchecks:
+      active:
+        type: http
+        http_path: /health
+        timeout: 2
+        concurrency: 2
+        healthy:
+          interval: 10
+          successes: 2
+          http_statuses:
+            - 200
+        unhealthy:
+          interval: 10
+          http_failures: 3
+          tcp_failures: 3
+          timeouts: 3
+          http_statuses:
+            - 429
+            - 500
+            - 502
+            - 503
+            - 504
+      passive:
+        type: http
+        healthy:
+          successes: 3
+          http_statuses:
+            - 200
+            - 201
+            - 202
+            - 204
+            - 301
+            - 302
+            - 304
+            - 400
+            - 401
+            - 403
+            - 404
+        unhealthy:
+          http_failures: 5
+          tcp_failures: 5
+          timeouts: 5
+          http_statuses:
+            - 500
+            - 502
+            - 503
+            - 504
+    tags:
+      - apigw
+      - mcp
+      - fintechbankx
+services:
+  - name: registry-copur-portfolio
+    host: up-catalog
+    port: 8080
+    protocol: http
+    path: /products/copur-portfolio.json
+    retries: 0
+    connect_timeout: 3000
+    read_timeout: 20000
+    write_timeout: 20000
+    tags:
+      - apigw
+      - registry
+      - copur-portfolio
+      - copur-portfolio
+    routes:
+      - name: r-registry-copur-portfolio
+        paths:
+          - "~/registry/copur-portfolio$"
+        strip_path: true
+        methods:
+          - GET
+          - HEAD
+          - OPTIONS
+        protocols:
+          - http
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 30
+          hour: 600
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - tribe:copur-portfolio
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:deneysel
+              - X-Product:copur-portfolio
+  - name: mcp-prt
+    host: up-mcp-prt
+    port: 7122
+    protocol: http
+    path: /mcp
+    retries: 0
+    connect_timeout: 3000
+    read_timeout: 1800000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - copur-portfolio
+      - copur-portfolio
+    routes:
+      - name: r-mcp-prt
+        paths:
+          - /mcp/prt
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 20
+          hour: 300
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:prt
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = false
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:deneysel
+              - X-Product:copur-portfolio
+  - name: registry-daily-ev-news
+    host: up-catalog
+    port: 8080
+    protocol: http
+    path: /products/daily-ev-news.json
+    retries: 2
+    connect_timeout: 3000
+    read_timeout: 30000
+    write_timeout: 30000
+    tags:
+      - apigw
+      - registry
+      - daily-news
+      - daily-ev-news
+    routes:
+      - name: r-registry-daily-ev-news
+        paths:
+          - "~/registry/daily-ev-news$"
+        strip_path: true
+        methods:
+          - GET
+          - HEAD
+          - OPTIONS
+        protocols:
+          - http
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 120
+          hour: 4000
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 4
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - tribe:daily-news
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:standart
+              - X-Product:daily-ev-news
+      - name: proxy-cache
+        config:
+          strategy: memory
+          cache_ttl: 60
+          request_method:
+            - GET
+            - HEAD
+          response_code:
+            - 200
+          content_type:
+            - application/json
+            - "application/json; charset=utf-8"
+          cache_control: false
+  - name: mcp-den
+    host: up-mcp-den
+    port: 7119
+    protocol: http
+    path: /mcp
+    retries: 2
+    connect_timeout: 3000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - daily-news
+      - daily-ev-news
+    routes:
+      - name: r-mcp-den
+        paths:
+          - /mcp/den
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 60
+          hour: 1500
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 4
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:den
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = false
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:standart
+              - X-Product:daily-ev-news
+  - name: registry-daily-news-agent
+    host: up-catalog
+    port: 8080
+    protocol: http
+    path: /products/daily-news-agent.json
+    retries: 2
+    connect_timeout: 3000
+    read_timeout: 30000
+    write_timeout: 30000
+    tags:
+      - apigw
+      - registry
+      - daily-news
+      - daily-news-agent
+    routes:
+      - name: r-registry-daily-news-agent
+        paths:
+          - "~/registry/daily-news-agent$"
+        strip_path: true
+        methods:
+          - GET
+          - HEAD
+          - OPTIONS
+        protocols:
+          - http
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 120
+          hour: 4000
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 4
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - tribe:daily-news
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:standart
+              - X-Product:daily-news-agent
+      - name: proxy-cache
+        config:
+          strategy: memory
+          cache_ttl: 60
+          request_method:
+            - GET
+            - HEAD
+          response_code:
+            - 200
+          content_type:
+            - application/json
+            - "application/json; charset=utf-8"
+          cache_control: false
+  - name: mcp-dna
+    host: up-mcp-dna
+    port: 7120
+    protocol: http
+    path: /mcp
+    retries: 2
+    connect_timeout: 3000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - daily-news
+      - daily-news-agent
+    routes:
+      - name: r-mcp-dna
+        paths:
+          - /mcp/dna
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 60
+          hour: 1500
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 4
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:dna
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = false
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:standart
+              - X-Product:daily-news-agent
+  - name: registry-ea-observer
+    host: up-catalog
+    port: 8080
+    protocol: http
+    path: /products/ea-observer.json
+    retries: 0
+    connect_timeout: 3000
+    read_timeout: 20000
+    write_timeout: 20000
+    tags:
+      - apigw
+      - registry
+      - copur-portfolio
+      - ea-observer
+    routes:
+      - name: r-registry-ea-observer
+        paths:
+          - "~/registry/ea-observer$"
+        strip_path: true
+        methods:
+          - GET
+          - HEAD
+          - OPTIONS
+        protocols:
+          - http
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 30
+          hour: 600
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - tribe:copur-portfolio
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:deneysel
+              - X-Product:ea-observer
+  - name: mcp-eao
+    host: up-mcp-eao
+    port: 7123
+    protocol: http
+    path: /mcp
+    retries: 0
+    connect_timeout: 3000
+    read_timeout: 1800000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - copur-portfolio
+      - ea-observer
+    routes:
+      - name: r-mcp-eao
+        paths:
+          - /mcp/eao
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 20
+          hour: 300
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:eao
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = false
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:deneysel
+              - X-Product:ea-observer
+  - name: registry-elms
+    host: up-catalog
+    port: 8080
+    protocol: http
+    path: /products/elms.json
+    retries: 1
+    connect_timeout: 2000
+    read_timeout: 15000
+    write_timeout: 15000
+    tags:
+      - apigw
+      - registry
+      - fintechbankx
+      - elms
+    routes:
+      - name: r-registry-elms
+        paths:
+          - "~/registry/elms$"
+        strip_path: true
+        methods:
+          - GET
+          - HEAD
+          - OPTIONS
+        protocols:
+          - http
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 60
+          hour: 1500
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - tribe:fintechbankx
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:kritik
+              - X-Product:elms
+      - name: proxy-cache
+        config:
+          strategy: memory
+          cache_ttl: 30
+          request_method:
+            - GET
+            - HEAD
+          response_code:
+            - 200
+          content_type:
+            - application/json
+            - "application/json; charset=utf-8"
+          cache_control: false
+  - name: mcp-elms
+    host: up-mcp-elms
+    port: 7112
+    protocol: http
+    path: /mcp
+    retries: 1
+    connect_timeout: 2000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - fintechbankx
+      - elms
+    routes:
+      - name: r-mcp-elms
+        paths:
+          - /mcp/elms
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 30
+          hour: 600
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:elms
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = true
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:kritik
+              - X-Product:elms
+  - name: registry-ev-pnc-consent
+    host: up-catalog
+    port: 8080
+    protocol: http
+    path: /products/ev-pnc-consent.json
+    retries: 1
+    connect_timeout: 2000
+    read_timeout: 15000
+    write_timeout: 15000
+    tags:
+      - apigw
+      - registry
+      - ev-pnc
+      - ev-pnc-consent
+    routes:
+      - name: r-registry-ev-pnc-consent
+        paths:
+          - "~/registry/ev-pnc-consent$"
+        strip_path: true
+        methods:
+          - GET
+          - HEAD
+          - OPTIONS
+        protocols:
+          - http
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 60
+          hour: 1500
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - tribe:ev-pnc
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:kritik
+              - X-Product:ev-pnc-consent
+      - name: proxy-cache
+        config:
+          strategy: memory
+          cache_ttl: 30
+          request_method:
+            - GET
+            - HEAD
+          response_code:
+            - 200
+          content_type:
+            - application/json
+            - "application/json; charset=utf-8"
+          cache_control: false
+  - name: mcp-consent
+    host: up-mcp-consent
+    port: 7102
+    protocol: http
+    path: /mcp
+    retries: 1
+    connect_timeout: 2000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - ev-pnc
+      - ev-pnc-consent
+    routes:
+      - name: r-mcp-consent
+        paths:
+          - /mcp/consent
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 30
+          hour: 600
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:consent
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = true
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:kritik
+              - X-Product:ev-pnc-consent
+  - name: registry-ev-pnc-platform
+    host: up-catalog
+    port: 8080
+    protocol: http
+    path: /products/ev-pnc-platform.json
+    retries: 1
+    connect_timeout: 2000
+    read_timeout: 15000
+    write_timeout: 15000
+    tags:
+      - apigw
+      - registry
+      - ev-pnc
+      - ev-pnc-platform
+    routes:
+      - name: r-registry-ev-pnc-platform
+        paths:
+          - "~/registry/ev-pnc-platform$"
+        strip_path: true
+        methods:
+          - GET
+          - HEAD
+          - OPTIONS
+        protocols:
+          - http
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 60
+          hour: 1500
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - tribe:ev-pnc
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:kritik
+              - X-Product:ev-pnc-platform
+      - name: proxy-cache
+        config:
+          strategy: memory
+          cache_ttl: 30
+          request_method:
+            - GET
+            - HEAD
+          response_code:
+            - 200
+          content_type:
+            - application/json
+            - "application/json; charset=utf-8"
+          cache_control: false
+  - name: mcp-navigation
+    host: up-mcp-navigation
+    port: 7101
+    protocol: http
+    path: /mcp
+    retries: 1
+    connect_timeout: 2000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - ev-pnc
+      - ev-pnc-platform
+    routes:
+      - name: r-mcp-navigation
+        paths:
+          - /mcp/navigation
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 30
+          hour: 600
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:navigation
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = true
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:kritik
+              - X-Product:ev-pnc-platform
+  - name: mcp-roaming
+    host: up-mcp-roaming
+    port: 7103
+    protocol: http
+    path: /mcp
+    retries: 1
+    connect_timeout: 2000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - ev-pnc
+      - ev-pnc-platform
+    routes:
+      - name: r-mcp-roaming
+        paths:
+          - /mcp/roaming
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 30
+          hour: 600
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:roaming
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = true
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:kritik
+              - X-Product:ev-pnc-platform
+  - name: mcp-telemetry
+    host: up-mcp-telemetry
+    port: 7104
+    protocol: http
+    path: /mcp
+    retries: 1
+    connect_timeout: 2000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - ev-pnc
+      - ev-pnc-platform
+    routes:
+      - name: r-mcp-telemetry
+        paths:
+          - /mcp/telemetry
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 30
+          hour: 600
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:telemetry
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = true
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:kritik
+              - X-Product:ev-pnc-platform
+  - name: mcp-platform
+    host: up-mcp-platform
+    port: 7105
+    protocol: http
+    path: /mcp
+    retries: 1
+    connect_timeout: 2000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - ev-pnc
+      - ev-pnc-platform
+    routes:
+      - name: r-mcp-platform
+        paths:
+          - /mcp/platform
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 30
+          hour: 600
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:platform
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = true
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:kritik
+              - X-Product:ev-pnc-platform
+  - name: mcp-invoicing
+    host: up-mcp-invoicing
+    port: 7106
+    protocol: http
+    path: /mcp
+    retries: 1
+    connect_timeout: 2000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - ev-pnc
+      - ev-pnc-platform
+    routes:
+      - name: r-mcp-invoicing
+        paths:
+          - /mcp/invoicing
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 30
+          hour: 600
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:invoicing
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = true
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:kritik
+              - X-Product:ev-pnc-platform
+  - name: mcp-payments
+    host: up-mcp-payments
+    port: 7107
+    protocol: http
+    path: /mcp
+    retries: 1
+    connect_timeout: 2000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - ev-pnc
+      - ev-pnc-platform
+    routes:
+      - name: r-mcp-payments
+        paths:
+          - /mcp/payments
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 30
+          hour: 600
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:payments
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = true
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:kritik
+              - X-Product:ev-pnc-platform
+  - name: mcp-security
+    host: up-mcp-security
+    port: 7108
+    protocol: http
+    path: /mcp
+    retries: 1
+    connect_timeout: 2000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - ev-pnc
+      - ev-pnc-platform
+    routes:
+      - name: r-mcp-security
+        paths:
+          - /mcp/security
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 30
+          hour: 600
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:security
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = true
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:kritik
+              - X-Product:ev-pnc-platform
+  - name: registry-fintechbankx-platform
+    host: up-catalog
+    port: 8080
+    protocol: http
+    path: /products/fintechbankx-platform.json
+    retries: 1
+    connect_timeout: 2000
+    read_timeout: 15000
+    write_timeout: 15000
+    tags:
+      - apigw
+      - registry
+      - fintechbankx
+      - fintechbankx-platform
+    routes:
+      - name: r-registry-fintechbankx-platform
+        paths:
+          - "~/registry/fintechbankx-platform$"
+        strip_path: true
+        methods:
+          - GET
+          - HEAD
+          - OPTIONS
+        protocols:
+          - http
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 60
+          hour: 1500
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - tribe:fintechbankx
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:kritik
+              - X-Product:fintechbankx-platform
+      - name: proxy-cache
+        config:
+          strategy: memory
+          cache_ttl: 30
+          request_method:
+            - GET
+            - HEAD
+          response_code:
+            - 200
+          content_type:
+            - application/json
+            - "application/json; charset=utf-8"
+          cache_control: false
+  - name: mcp-fbx
+    host: up-mcp-fbx
+    port: 7111
+    protocol: http
+    path: /mcp
+    retries: 1
+    connect_timeout: 2000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - fintechbankx
+      - fintechbankx-platform
+    routes:
+      - name: r-mcp-fbx
+        paths:
+          - /mcp/fbx
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 30
+          hour: 600
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:fbx
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = true
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:kritik
+              - X-Product:fintechbankx-platform
+  - name: registry-masrufi
+    host: up-catalog
+    port: 8080
+    protocol: http
+    path: /products/masrufi.json
+    retries: 1
+    connect_timeout: 2000
+    read_timeout: 15000
+    write_timeout: 15000
+    tags:
+      - apigw
+      - registry
+      - fintechbankx
+      - masrufi
+    routes:
+      - name: r-registry-masrufi
+        paths:
+          - "~/registry/masrufi$"
+        strip_path: true
+        methods:
+          - GET
+          - HEAD
+          - OPTIONS
+        protocols:
+          - http
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 60
+          hour: 1500
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - tribe:fintechbankx
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:kritik
+              - X-Product:masrufi
+      - name: proxy-cache
+        config:
+          strategy: memory
+          cache_ttl: 30
+          request_method:
+            - GET
+            - HEAD
+          response_code:
+            - 200
+          content_type:
+            - application/json
+            - "application/json; charset=utf-8"
+          cache_control: false
+  - name: mcp-msf
+    host: up-mcp-msf
+    port: 7113
+    protocol: http
+    path: /mcp
+    retries: 1
+    connect_timeout: 2000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - fintechbankx
+      - masrufi
+    routes:
+      - name: r-mcp-msf
+        paths:
+          - /mcp/msf
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 30
+          hour: 600
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:msf
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = true
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:kritik
+              - X-Product:masrufi
+  - name: registry-opf-agentive-platform
+    host: up-catalog
+    port: 8080
+    protocol: http
+    path: /products/opf-agentive-platform.json
+    retries: 1
+    connect_timeout: 2000
+    read_timeout: 15000
+    write_timeout: 15000
+    tags:
+      - apigw
+      - registry
+      - agentive-ea
+      - opf-agentive-platform
+    routes:
+      - name: r-registry-opf-agentive-platform
+        paths:
+          - "~/registry/opf-agentive-platform$"
+        strip_path: true
+        methods:
+          - GET
+          - HEAD
+          - OPTIONS
+        protocols:
+          - http
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 60
+          hour: 1500
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - tribe:agentive-ea
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:kritik
+              - X-Product:opf-agentive-platform
+      - name: proxy-cache
+        config:
+          strategy: memory
+          cache_ttl: 30
+          request_method:
+            - GET
+            - HEAD
+          response_code:
+            - 200
+          content_type:
+            - application/json
+            - "application/json; charset=utf-8"
+          cache_control: false
+  - name: mcp-opf
+    host: up-mcp-opf
+    port: 7117
+    protocol: http
+    path: /mcp
+    retries: 1
+    connect_timeout: 2000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - agentive-ea
+      - opf-agentive-platform
+    routes:
+      - name: r-mcp-opf
+        paths:
+          - /mcp/opf
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 30
+          hour: 600
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 1
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:opf
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = true
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:kritik
+              - X-Product:opf-agentive-platform
+  - name: registry-redbank-agentive-framework
+    host: up-catalog
+    port: 8080
+    protocol: http
+    path: /products/redbank-agentive-framework.json
+    retries: 2
+    connect_timeout: 3000
+    read_timeout: 30000
+    write_timeout: 30000
+    tags:
+      - apigw
+      - registry
+      - agentive-ea
+      - redbank-agentive-framework
+    routes:
+      - name: r-registry-redbank-agentive-framework
+        paths:
+          - "~/registry/redbank-agentive-framework$"
+        strip_path: true
+        methods:
+          - GET
+          - HEAD
+          - OPTIONS
+        protocols:
+          - http
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 120
+          hour: 4000
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 4
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - tribe:agentive-ea
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:standart
+              - X-Product:redbank-agentive-framework
+      - name: proxy-cache
+        config:
+          strategy: memory
+          cache_ttl: 60
+          request_method:
+            - GET
+            - HEAD
+          response_code:
+            - 200
+          content_type:
+            - application/json
+            - "application/json; charset=utf-8"
+          cache_control: false
+  - name: mcp-rbf
+    host: up-mcp-rbf
+    port: 7116
+    protocol: http
+    path: /mcp
+    retries: 2
+    connect_timeout: 3000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - agentive-ea
+      - redbank-agentive-framework
+    routes:
+      - name: r-mcp-rbf
+        paths:
+          - /mcp/rbf
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 60
+          hour: 1500
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 4
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:rbf
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = false
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:standart
+              - X-Product:redbank-agentive-framework
+  - name: registry-xbank-agentive-framework
+    host: up-catalog
+    port: 8080
+    protocol: http
+    path: /products/xbank-agentive-framework.json
+    retries: 2
+    connect_timeout: 3000
+    read_timeout: 30000
+    write_timeout: 30000
+    tags:
+      - apigw
+      - registry
+      - agentive-ea
+      - xbank-agentive-framework
+    routes:
+      - name: r-registry-xbank-agentive-framework
+        paths:
+          - "~/registry/xbank-agentive-framework$"
+        strip_path: true
+        methods:
+          - GET
+          - HEAD
+          - OPTIONS
+        protocols:
+          - http
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 120
+          hour: 4000
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 4
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - tribe:agentive-ea
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:standart
+              - X-Product:xbank-agentive-framework
+      - name: proxy-cache
+        config:
+          strategy: memory
+          cache_ttl: 60
+          request_method:
+            - GET
+            - HEAD
+          response_code:
+            - 200
+          content_type:
+            - application/json
+            - "application/json; charset=utf-8"
+          cache_control: false
+  - name: mcp-xbf
+    host: up-mcp-xbf
+    port: 7115
+    protocol: http
+    path: /mcp
+    retries: 2
+    connect_timeout: 3000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - agentive-ea
+      - xbank-agentive-framework
+    routes:
+      - name: r-mcp-xbf
+        paths:
+          - /mcp/xbf
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 60
+          hour: 1500
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 4
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:xbf
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = false
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:standart
+              - X-Product:xbank-agentive-framework
+  - name: mcp-cicdive
+    host: up-mcp-cicdive
+    port: 7114
+    protocol: http
+    path: /mcp
+    retries: 2
+    connect_timeout: 3000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - agentive-ea
+      - tribe-agentive-ea
+    routes:
+      - name: r-mcp-cicdive
+        paths:
+          - /mcp/cicdive
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 60
+          hour: 1500
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 4
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:cicdive
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = false
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:standart
+              - X-Product:tribe-agentive-ea
+  - name: mcp-cicd-portfolio
+    host: up-mcp-cicd-portfolio
+    port: 7121
+    protocol: http
+    path: /mcp
+    retries: 2
+    connect_timeout: 3000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - copur-portfolio
+      - tribe-copur-portfolio
+    routes:
+      - name: r-mcp-cicd-portfolio
+        paths:
+          - /mcp/cicd-portfolio
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 60
+          hour: 1500
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 4
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:cicd-portfolio
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = false
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:standart
+              - X-Product:tribe-copur-portfolio
+  - name: mcp-cicd-dailynews
+    host: up-mcp-cicd-dailynews
+    port: 7118
+    protocol: http
+    path: /mcp
+    retries: 2
+    connect_timeout: 3000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - daily-news
+      - tribe-daily-news
+    routes:
+      - name: r-mcp-cicd-dailynews
+        paths:
+          - /mcp/cicd-dailynews
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 60
+          hour: 1500
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 4
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:cicd-dailynews
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = false
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:standart
+              - X-Product:tribe-daily-news
+  - name: mcp-cicd
+    host: up-mcp-cicd
+    port: 7100
+    protocol: http
+    path: /mcp
+    retries: 2
+    connect_timeout: 3000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - ev-pnc
+      - tribe-ev-pnc
+    routes:
+      - name: r-mcp-cicd
+        paths:
+          - /mcp/cicd
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 60
+          hour: 1500
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 4
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:cicd
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = false
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:standart
+              - X-Product:tribe-ev-pnc
+  - name: mcp-cicd-fintechbankx
+    host: up-mcp-cicd-fintechbankx
+    port: 7110
+    protocol: http
+    path: /mcp
+    retries: 2
+    connect_timeout: 3000
+    read_timeout: 3600000
+    write_timeout: 60000
+    tags:
+      - apigw
+      - mcp
+      - fintechbankx
+      - tribe-fintechbankx
+    routes:
+      - name: r-mcp-cicd-fintechbankx
+        paths:
+          - /mcp/cicd-fintechbankx
+        strip_path: true
+        methods:
+          - GET
+          - POST
+          - DELETE
+          - OPTIONS
+        protocols:
+          - http
+        request_buffering: true
+        response_buffering: false
+        preserve_host: false
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 60
+          hour: 1500
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 4
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - squad:cicd-fintechbankx
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+      - name: post-function
+        config:
+          access:
+            - |-
+              local cjson = require "cjson.safe"
+              local RO = {["initialize"]=true,["ping"]=true,["tools/list"]=true,["resources/list"]=true,["resources/templates/list"]=true,["prompts/list"]=true,["notifications/initialized"]=true,["notifications/cancelled"]=true}
+              local DENY_WRITE = false
+              local DENY_DELETE = true
+              if kong.request.get_method() ~= "POST" then return end
+              local c = kong.client.get_consumer()
+              local readonly = c and (c.username == "portal-readonly" or c.username == "kai-monitor")
+              local body = kong.request.get_raw_body()
+              if not body then return kong.response.exit(413, { message = "MCP body missing or too large" }) end
+              local d = cjson.decode(body)
+              if type(d) ~= "table" then return kong.response.exit(400, { message = "invalid JSON-RPC body" }) end
+              local msgs = d[1] and d or { d }
+              for _, m in ipairs(msgs) do
+                local meth = type(m) == "table" and m.method or nil
+                if readonly and meth and not RO[meth] then
+                  return kong.response.exit(403, { message = "read-only consumer: method not allowed", method = meth })
+                end
+                if meth == "tools/call" then
+                  local name = type(m.params) == "table" and m.params.name or ""
+                  if DENY_DELETE and string.find(name, "^delete_") then
+                    return kong.response.exit(403, { message = "NFR: delete tools are blocked at the gateway", tool = name })
+                  end
+                  if DENY_WRITE and (string.find(name, "^create_") or string.find(name, "^update_") or string.find(name, "^move_") or string.find(name, "^duplicate_") or string.find(name, "^attach_") or string.find(name, "^detach_") or string.find(name, "^set_")) then
+                    return kong.response.exit(403, { message = "NFR critical: write tools are blocked at the gateway", tool = name })
+                  end
+                end
+              end
+      - name: response-transformer
+        config:
+          add:
+            headers:
+              - X-NFR-Class:standart
+              - X-Product:tribe-fintechbankx
+  - name: registry-index
+    host: up-catalog
+    port: 8080
+    protocol: http
+    path: /products/_index.json
+    tags:
+      - apigw
+      - registry
+    routes:
+      - name: r-registry-index
+        paths:
+          - "~/registry/?$"
+        strip_path: true
+        methods:
+          - GET
+          - HEAD
+          - OPTIONS
+        protocols:
+          - http
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 120
+          hour: 4000
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 4
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - tribe:agentive-ea
+            - tribe:copur-portfolio
+            - tribe:daily-news
+            - tribe:ev-pnc
+            - tribe:fintechbankx
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+  - name: registry-catalog
+    host: up-catalog
+    port: 8080
+    protocol: http
+    path: /catalog.json
+    tags:
+      - apigw
+      - registry
+    routes:
+      - name: r-registry-catalog
+        paths:
+          - "~/registry/_catalog$"
+        strip_path: true
+        methods:
+          - GET
+          - HEAD
+          - OPTIONS
+        protocols:
+          - http
+    plugins:
+      - name: key-auth
+        config:
+          key_names:
+            - apikey
+          hide_credentials: true
+          key_in_query: false
+          key_in_body: false
+      - name: rate-limiting
+        config:
+          minute: 120
+          hour: 4000
+          policy: local
+          limit_by: consumer
+          fault_tolerant: true
+          hide_client_headers: false
+      - name: request-size-limiting
+        config:
+          allowed_payload_size: 4
+          size_unit: megabytes
+          require_content_length: false
+      - name: acl
+        config:
+          allow:
+            - role:portal
+            - role:monitor
+          hide_groups_header: true
+consumers:
+  - username: cicdive
+    custom_id: cicdive
+    tags:
+      - apigw
+    acls:
+      - group: squad:cicdive
+      - group: tribe:agentive-ea
+    keyauth_credentials:
+      - key: "{{KEY:cicdive}}"
+  - username: cicd-portfolio
+    custom_id: cicd-portfolio
+    tags:
+      - apigw
+    acls:
+      - group: squad:cicd-portfolio
+      - group: tribe:copur-portfolio
+    keyauth_credentials:
+      - key: "{{KEY:cicd-portfolio}}"
+  - username: cicd-dailynews
+    custom_id: cicd-dailynews
+    tags:
+      - apigw
+    acls:
+      - group: squad:cicd-dailynews
+      - group: tribe:daily-news
+    keyauth_credentials:
+      - key: "{{KEY:cicd-dailynews}}"
+  - username: cicd
+    custom_id: cicd
+    tags:
+      - apigw
+    acls:
+      - group: squad:cicd
+      - group: tribe:ev-pnc
+    keyauth_credentials:
+      - key: "{{KEY:cicd}}"
+  - username: cicd-fintechbankx
+    custom_id: cicd-fintechbankx
+    tags:
+      - apigw
+    acls:
+      - group: squad:cicd-fintechbankx
+      - group: tribe:fintechbankx
+    keyauth_credentials:
+      - key: "{{KEY:cicd-fintechbankx}}"
+  - username: prt
+    custom_id: prt
+    tags:
+      - apigw
+    acls:
+      - group: squad:prt
+      - group: tribe:copur-portfolio
+    keyauth_credentials:
+      - key: "{{KEY:prt}}"
+  - username: den
+    custom_id: den
+    tags:
+      - apigw
+    acls:
+      - group: squad:den
+      - group: tribe:daily-news
+    keyauth_credentials:
+      - key: "{{KEY:den}}"
+  - username: dna
+    custom_id: dna
+    tags:
+      - apigw
+    acls:
+      - group: squad:dna
+      - group: tribe:daily-news
+    keyauth_credentials:
+      - key: "{{KEY:dna}}"
+  - username: eao
+    custom_id: eao
+    tags:
+      - apigw
+    acls:
+      - group: squad:eao
+      - group: tribe:copur-portfolio
+    keyauth_credentials:
+      - key: "{{KEY:eao}}"
+  - username: elms
+    custom_id: elms
+    tags:
+      - apigw
+    acls:
+      - group: squad:elms
+      - group: tribe:fintechbankx
+    keyauth_credentials:
+      - key: "{{KEY:elms}}"
+  - username: consent
+    custom_id: consent
+    tags:
+      - apigw
+    acls:
+      - group: squad:consent
+      - group: tribe:ev-pnc
+    keyauth_credentials:
+      - key: "{{KEY:consent}}"
+  - username: navigation
+    custom_id: navigation
+    tags:
+      - apigw
+    acls:
+      - group: squad:navigation
+      - group: tribe:ev-pnc
+    keyauth_credentials:
+      - key: "{{KEY:navigation}}"
+  - username: roaming
+    custom_id: roaming
+    tags:
+      - apigw
+    acls:
+      - group: squad:roaming
+      - group: tribe:ev-pnc
+    keyauth_credentials:
+      - key: "{{KEY:roaming}}"
+  - username: telemetry
+    custom_id: telemetry
+    tags:
+      - apigw
+    acls:
+      - group: squad:telemetry
+      - group: tribe:ev-pnc
+    keyauth_credentials:
+      - key: "{{KEY:telemetry}}"
+  - username: platform
+    custom_id: platform
+    tags:
+      - apigw
+    acls:
+      - group: squad:platform
+      - group: tribe:ev-pnc
+    keyauth_credentials:
+      - key: "{{KEY:platform}}"
+  - username: invoicing
+    custom_id: invoicing
+    tags:
+      - apigw
+    acls:
+      - group: squad:invoicing
+      - group: tribe:ev-pnc
+    keyauth_credentials:
+      - key: "{{KEY:invoicing}}"
+  - username: payments
+    custom_id: payments
+    tags:
+      - apigw
+    acls:
+      - group: squad:payments
+      - group: tribe:ev-pnc
+    keyauth_credentials:
+      - key: "{{KEY:payments}}"
+  - username: security
+    custom_id: security
+    tags:
+      - apigw
+    acls:
+      - group: squad:security
+      - group: tribe:ev-pnc
+    keyauth_credentials:
+      - key: "{{KEY:security}}"
+  - username: fbx
+    custom_id: fbx
+    tags:
+      - apigw
+    acls:
+      - group: squad:fbx
+      - group: tribe:fintechbankx
+    keyauth_credentials:
+      - key: "{{KEY:fbx}}"
+  - username: msf
+    custom_id: msf
+    tags:
+      - apigw
+    acls:
+      - group: squad:msf
+      - group: tribe:fintechbankx
+    keyauth_credentials:
+      - key: "{{KEY:msf}}"
+  - username: opf
+    custom_id: opf
+    tags:
+      - apigw
+    acls:
+      - group: squad:opf
+      - group: tribe:agentive-ea
+    keyauth_credentials:
+      - key: "{{KEY:opf}}"
+  - username: rbf
+    custom_id: rbf
+    tags:
+      - apigw
+    acls:
+      - group: squad:rbf
+      - group: tribe:agentive-ea
+    keyauth_credentials:
+      - key: "{{KEY:rbf}}"
+  - username: xbf
+    custom_id: xbf
+    tags:
+      - apigw
+    acls:
+      - group: squad:xbf
+      - group: tribe:agentive-ea
+    keyauth_credentials:
+      - key: "{{KEY:xbf}}"
+  - username: portal-readonly
+    custom_id: portal-readonly
+    tags:
+      - apigw
+    acls:
+      - group: role:portal
+    keyauth_credentials:
+      - key: "{{KEY:portal-readonly}}"
+  - username: kai-monitor
+    custom_id: kai-monitor
+    tags:
+      - apigw
+    acls:
+      - group: role:monitor
+    keyauth_credentials:
+      - key: "{{KEY:kai-monitor}}"
+plugins:
+  - name: correlation-id
+    config:
+      header_name: X-Correlation-ID
+      generator: "uuid#counter"
+      echo_downstream: true
+  - name: cors
+    config:
+      origins:
+        - http://localhost:5173
+        - http://localhost:3000
+        - http://127.0.0.1:5173
+      methods:
+        - GET
+        - HEAD
+        - POST
+        - DELETE
+        - OPTIONS
+      headers:
+        - apikey
+        - content-type
+        - accept
+        - mcp-session-id
+        - mcp-protocol-version
+        - last-event-id
+        - X-Correlation-ID
+      exposed_headers:
+        - X-Correlation-ID
+        - mcp-session-id
+        - X-NFR-Class
+        - X-Product
+        - RateLimit-Remaining
+        - RateLimit-Limit
+      credentials: false
+      max_age: 600
+  - name: ip-restriction
+    config:
+      allow:
+        - "127.0.0.0/8"
+        - "172.16.0.0/12"
+        - "192.168.0.0/16"
+        - "10.0.0.0/8"
+      status: 403
+      message: local access only
+  - name: prometheus
+    config:
+      status_code_metrics: true
+      latency_metrics: true
+      bandwidth_metrics: true
+      upstream_health_metrics: true
+      per_consumer: true
+  - name: file-log
+    config:
+      path: /var/log/apigw/access.log
+      reopen: true
+      custom_fields_by_lua:
+        request.headers.apikey: return nil
+        request.headers.authorization: return nil
+        request.headers.cookie: return nil
+        request.headers.mcp-session-id: return nil
+        response.headers.set-cookie: return nil
+        request.querystring: return nil
+        consumer.keyauth_credentials: return nil
+  - name: request-size-limiting
+    config:
+      allowed_payload_size: 4
+      size_unit: megabytes

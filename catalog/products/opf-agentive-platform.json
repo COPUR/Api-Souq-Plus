@@ -1,0 +1,1306 @@
+{
+ "id": "opf-agentive-platform",
+ "name": "OPF Agentive Open Finance Platform",
+ "workspace": {
+  "id": "agentive-ea",
+  "name": "Agentive Enterprise Architecture",
+  "kaneoWorkspaceId": "Ozr8P1SdmnIfNyDc9eD12OnevPNSEZ20"
+ },
+ "owner": {
+  "tribe": "Agentive Enterprise Architecture",
+  "squads": [
+   "opf"
+  ]
+ },
+ "lifecycle": "development",
+ "environment": "local (Mac, Docker Desktop)",
+ "nfrClass": "kritik",
+ "kaneo": {
+  "productCards": [],
+  "domainCards": [
+   {
+    "status": "in-progress",
+    "taskId": "no358egu2yv0teuhoj8jamvo",
+    "ticket": "DOM-2",
+    "title": "Architecture & Governance"
+   },
+   {
+    "status": "in-progress",
+    "taskId": "ytyi3zwpamues999jxu27nij",
+    "ticket": "DOM-1",
+    "title": "Agent Orchestration"
+   },
+   {
+    "status": "to-do",
+    "taskId": "eiv4x22ku1755ushz7yeah4b",
+    "ticket": "DOM-4",
+    "title": "AI Data Controls"
+   },
+   {
+    "status": "to-do",
+    "taskId": "s9nxpsr7gqn7f24kxjx3xayl",
+    "ticket": "DOM-3",
+    "title": "Open Finance"
+   }
+  ],
+  "noProductBoard": true
+ },
+ "repositories": [
+  {
+   "name": "OPF-Agentive-Platform",
+   "github": "https://github.com/COPUR/OPF-Agentive-Platform",
+   "exists": true,
+   "language": "Java",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "placementConfidence": "high",
+   "squad": "opf",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-3",
+      "taskId": "s9nxpsr7gqn7f24kxjx3xayl",
+      "title": "Open Finance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-4",
+      "taskId": "eiv4x22ku1755ushz7yeah4b",
+      "title": "AI Data Controls",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "ytyi3zwpamues999jxu27nij",
+      "title": "Agent Orchestration",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "79cdfdd",
+    "filesScanned": 121
+   }
+  },
+  {
+   "name": "OPF-Agentive-Platform-V3",
+   "github": "https://github.com/COPUR/OPF-Agentive-Platform-V3",
+   "exists": true,
+   "language": "Java",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "placementConfidence": "high",
+   "squad": "opf",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-3",
+      "taskId": "s9nxpsr7gqn7f24kxjx3xayl",
+      "title": "Open Finance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-4",
+      "taskId": "eiv4x22ku1755ushz7yeah4b",
+      "title": "AI Data Controls",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "ytyi3zwpamues999jxu27nij",
+      "title": "Agent Orchestration",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "4b5d375",
+    "filesScanned": 137
+   }
+  },
+  {
+   "name": "OPF_Agentive_Platform_V4",
+   "github": "https://github.com/COPUR/OPF_Agentive_Platform_V4",
+   "exists": true,
+   "language": "Java",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "placementConfidence": "high",
+   "squad": "opf",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-3",
+      "taskId": "s9nxpsr7gqn7f24kxjx3xayl",
+      "title": "Open Finance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-4",
+      "taskId": "eiv4x22ku1755ushz7yeah4b",
+      "title": "AI Data Controls",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "ytyi3zwpamues999jxu27nij",
+      "title": "Agent Orchestration",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-2",
+      "taskId": "no358egu2yv0teuhoj8jamvo",
+      "title": "Architecture & Governance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "d173072",
+    "filesScanned": 193
+   }
+  }
+ ],
+ "apis": [
+  {
+   "repo": "OPF-Agentive-Platform",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/fte/{role}/execute",
+   "file": "ai-patterns/src/main/java/com/xbank/opf/patterns/fte/AgentFteController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/fte/scrum/start",
+   "file": "ai-patterns/src/main/java/com/xbank/opf/patterns/fte/web/FteScrumController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/fte/scrum/{workflowId}/approve",
+   "file": "ai-patterns/src/main/java/com/xbank/opf/patterns/fte/web/FteScrumController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform",
+   "type": "rest",
+   "method": "POST",
+   "path": "/internal/sca/consent",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/ConsentController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform",
+   "type": "rest",
+   "method": "POST",
+   "path": "/internal/sca/consent/{consentId}/authorise",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/ConsentController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform",
+   "type": "rest",
+   "method": "DELETE",
+   "path": "/internal/sca/consent/{consentId}",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/ConsentController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform",
+   "type": "rest",
+   "method": "GET",
+   "path": "/internal/sca/consent/{consentId}",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/ConsentController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform",
+   "type": "rest",
+   "method": "POST",
+   "path": "/internal/keycloak/provision",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/TppProvisioningController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform",
+   "type": "rest",
+   "method": "POST",
+   "path": "/souq/tpps/apply",
+   "file": "cognitive-layer/src/main/java/com/xbank/opf/cognitive/adapter/in/web/DeveloperPortalController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-banking/v3.1/aisp/accounts",
+   "file": "cognitive-layer/src/main/java/com/xbank/opf/cognitive/adapter/in/web/OpenFinanceController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/fte/{role}/execute",
+   "file": "ai-patterns/src/main/java/com/xbank/opf/patterns/fte/AgentFteController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/fte/scrum/start",
+   "file": "ai-patterns/src/main/java/com/xbank/opf/patterns/fte/web/FteScrumController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/fte/scrum/{workflowId}/approve",
+   "file": "ai-patterns/src/main/java/com/xbank/opf/patterns/fte/web/FteScrumController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "type": "openapi",
+   "name": "OPF Agentive Platform V3 API",
+   "file": "docs/api/opf-agentive-platform-v3-api-contract-v0.1.0-openapi-3.1.yaml",
+   "spec": "docs/api/opf-agentive-platform-v3-api-contract-v0.1.0-openapi-3.1.yaml",
+   "version": "0.1.0",
+   "paths": 7,
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "type": "rest",
+   "method": "POST",
+   "path": "/internal/sca/consent",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/ConsentController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "type": "rest",
+   "method": "GET",
+   "path": "/internal/sca/consent/{consentId}",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/ConsentController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "type": "rest",
+   "method": "POST",
+   "path": "/internal/sca/consent/{consentId}/authorize",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/ConsentController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "type": "rest",
+   "method": "POST",
+   "path": "/internal/sca/consent/{consentId}/validate",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/ConsentController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "type": "rest",
+   "method": "DELETE",
+   "path": "/internal/sca/consent/{consentId}",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/ConsentController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "type": "rest",
+   "method": "POST",
+   "path": "/internal/keycloak/provision",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/TppProvisioningController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "type": "rest",
+   "method": "POST",
+   "path": "/souq/tpps/apply",
+   "file": "cognitive-layer/src/main/java/com/xbank/opf/cognitive/adapter/in/web/DeveloperPortalController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-banking/v3.1/aisp/accounts",
+   "file": "cognitive-layer/src/main/java/com/xbank/opf/cognitive/adapter/in/web/OpenFinanceController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/fte/{role}/execute",
+   "file": "ai-patterns/src/main/java/com/xbank/opf/patterns/fte/AgentFteController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/fte/scrum/start",
+   "file": "ai-patterns/src/main/java/com/xbank/opf/patterns/fte/web/FteScrumController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/fte/scrum/{workflowId}/approve",
+   "file": "ai-patterns/src/main/java/com/xbank/opf/patterns/fte/web/FteScrumController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "type": "rest",
+   "method": "GET",
+   "path": "/internal/acl/v4/provider/accounts/{accountId}",
+   "file": "anti-corruption-layer/src/main/java/com/xbank/opf/acl/infrastructure/adapter/in/web/ProviderAccountAclController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "type": "rest",
+   "method": "POST",
+   "path": "/internal/acl/v4/provider/payments",
+   "file": "anti-corruption-layer/src/main/java/com/xbank/opf/acl/infrastructure/adapter/in/web/ProviderPaymentAclController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "type": "openapi",
+   "name": "OPF_Agentive_Platform_V4 API",
+   "file": "docs/api/opf-agentive-platform-v4-api-contract-v0.1.0-openapi-3.1.yaml",
+   "spec": "docs/api/opf-agentive-platform-v4-api-contract-v0.1.0-openapi-3.1.yaml",
+   "version": "0.1.0",
+   "paths": 7,
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "type": "rest",
+   "method": "POST",
+   "path": "/internal/sca/consent",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/ConsentController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "type": "rest",
+   "method": "GET",
+   "path": "/internal/sca/consent/{consentId}",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/ConsentController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "type": "rest",
+   "method": "POST",
+   "path": "/internal/sca/consent/{consentId}/authorize",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/ConsentController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "type": "rest",
+   "method": "POST",
+   "path": "/internal/sca/consent/{consentId}/validate",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/ConsentController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "type": "rest",
+   "method": "DELETE",
+   "path": "/internal/sca/consent/{consentId}",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/ConsentController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "type": "rest",
+   "method": "GET",
+   "path": "/portal/sandbox/status",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/DeveloperPortalSandboxController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "type": "rest",
+   "method": "POST",
+   "path": "/portal/sandbox/tokens/simulate",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/DeveloperPortalSandboxController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "type": "rest",
+   "method": "GET",
+   "path": "/portal/sandbox/openapi",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/DeveloperPortalSandboxController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "type": "rest",
+   "method": "POST",
+   "path": "/internal/keycloak/provision",
+   "file": "identity-access/party-data-service/src/main/java/com/xbank/opf/party/infrastructure/adapter/in/web/TppProvisioningController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "type": "rest",
+   "method": "POST",
+   "path": "/souq/tpps/apply",
+   "file": "cognitive-layer/src/main/java/com/xbank/opf/cognitive/adapter/in/web/DeveloperPortalController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-banking/v3.1/aisp/accounts",
+   "file": "cognitive-layer/src/main/java/com/xbank/opf/cognitive/adapter/in/web/OpenFinanceController.java",
+   "squad": "opf",
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  }
+ ],
+ "integrations": [
+  {
+   "repo": "OPF-Agentive-Platform",
+   "target": "MongoDB",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "mongodb",
+   "owner": "unknown",
+   "evidence": [
+    "ai-patterns/pom.xml",
+    "identity-access/docker-compose.yml",
+    "identity-access/party-data-service/pom.xml",
+    "infrastructure/sandbox/docker-compose.yml"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "OPF-Agentive-Platform",
+   "target": "Kafka",
+   "kind": "platform-dependency",
+   "category": "messaging",
+   "direction": "both",
+   "protocol": "kafka",
+   "owner": "unknown",
+   "evidence": [
+    "ai-patterns/pom.xml",
+    "ai-patterns/src/main/resources/application.yml",
+    "infrastructure/sandbox/docker-compose.yml",
+    "mediator-layer/pom.xml"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "OPF-Agentive-Platform",
+   "target": "Temporal",
+   "kind": "platform-dependency",
+   "category": "workflow",
+   "direction": "outbound",
+   "protocol": "grpc",
+   "owner": "unknown",
+   "evidence": [
+    "ai-patterns/pom.xml",
+    "cognitive-layer/pom.xml",
+    "infrastructure/sandbox/docker-compose.yml"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "OPF-Agentive-Platform",
+   "target": "Keycloak/OIDC",
+   "kind": "platform-dependency",
+   "category": "identity",
+   "direction": "outbound",
+   "protocol": "oidc",
+   "owner": "unknown",
+   "evidence": [
+    "identity-access/docker-compose.yml",
+    "identity-access/party-data-service/pom.xml",
+    "infrastructure/sandbox/docker-compose.yml"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "OPF-Agentive-Platform",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "infrastructure/sandbox/docker-compose.yml"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "OPF-Agentive-Platform",
+   "target": "Redis",
+   "kind": "platform-dependency",
+   "category": "cache",
+   "direction": "outbound",
+   "protocol": "redis",
+   "owner": "unknown",
+   "evidence": [
+    "cognitive-layer/pom.xml",
+    "infrastructure/sandbox/docker-compose.yml"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "OPF-Agentive-Platform",
+   "target": "MCP SDK",
+   "kind": "platform-dependency",
+   "category": "mcp",
+   "direction": "both",
+   "protocol": "mcp",
+   "owner": "unknown",
+   "evidence": [
+    "opf-nebras-mcp-server/package.json"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "OPF-Agentive-Platform",
+   "target": "auth.opf.xbank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "opf-nebras-java-sdk/src/main/java/com/xbank/opf/sdk/security/ConsentManager.java"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "target": "MongoDB",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "mongodb",
+   "owner": "unknown",
+   "evidence": [
+    "ai-patterns/pom.xml",
+    "identity-access/docker-compose.yml",
+    "identity-access/party-data-service/pom.xml",
+    "infrastructure/sandbox/docker-compose.yml"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "target": "Kafka",
+   "kind": "platform-dependency",
+   "category": "messaging",
+   "direction": "both",
+   "protocol": "kafka",
+   "owner": "unknown",
+   "evidence": [
+    "ai-patterns/pom.xml",
+    "ai-patterns/src/main/resources/application.yml",
+    "infrastructure/sandbox/docker-compose.yml",
+    "mediator-layer/pom.xml"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "target": "Temporal",
+   "kind": "platform-dependency",
+   "category": "workflow",
+   "direction": "outbound",
+   "protocol": "grpc",
+   "owner": "unknown",
+   "evidence": [
+    "ai-patterns/pom.xml",
+    "cognitive-layer/pom.xml",
+    "infrastructure/sandbox/docker-compose.yml"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "target": "Keycloak/OIDC",
+   "kind": "platform-dependency",
+   "category": "identity",
+   "direction": "outbound",
+   "protocol": "oidc",
+   "owner": "unknown",
+   "evidence": [
+    "identity-access/docker-compose.yml",
+    "identity-access/party-data-service/pom.xml",
+    "infrastructure/sandbox/docker-compose.yml"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "infrastructure/sandbox/docker-compose.yml"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "target": "Redis",
+   "kind": "platform-dependency",
+   "category": "cache",
+   "direction": "outbound",
+   "protocol": "redis",
+   "owner": "unknown",
+   "evidence": [
+    "cognitive-layer/pom.xml",
+    "infrastructure/sandbox/docker-compose.yml"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "target": "MCP SDK",
+   "kind": "platform-dependency",
+   "category": "mcp",
+   "direction": "both",
+   "protocol": "mcp",
+   "owner": "unknown",
+   "evidence": [
+    "opf-nebras-mcp-server/package.json"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "target": "auth.opf.xbank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "opf-nebras-java-sdk/src/main/java/com/xbank/opf/sdk/security/ConsentManager.java"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "target": "MongoDB",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "mongodb",
+   "owner": "unknown",
+   "evidence": [
+    "ai-patterns/pom.xml",
+    "identity-access/docker-compose.yml",
+    "identity-access/party-data-service/pom.xml",
+    "infrastructure/sandbox/docker-compose.yml"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "target": "Kafka",
+   "kind": "platform-dependency",
+   "category": "messaging",
+   "direction": "both",
+   "protocol": "kafka",
+   "owner": "unknown",
+   "evidence": [
+    "ai-patterns/pom.xml",
+    "ai-patterns/src/main/resources/application.yml",
+    "infrastructure/sandbox/docker-compose.yml",
+    "mediator-layer/pom.xml"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "target": "Temporal",
+   "kind": "platform-dependency",
+   "category": "workflow",
+   "direction": "outbound",
+   "protocol": "grpc",
+   "owner": "unknown",
+   "evidence": [
+    "ai-patterns/pom.xml",
+    "cognitive-layer/pom.xml",
+    "infrastructure/sandbox/docker-compose.yml"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "target": "Keycloak/OIDC",
+   "kind": "platform-dependency",
+   "category": "identity",
+   "direction": "outbound",
+   "protocol": "oidc",
+   "owner": "unknown",
+   "evidence": [
+    "identity-access/docker-compose.yml",
+    "identity-access/party-data-service/pom.xml",
+    "infrastructure/sandbox/docker-compose.yml"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "infrastructure/sandbox/docker-compose.yml"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "target": "Redis",
+   "kind": "platform-dependency",
+   "category": "cache",
+   "direction": "outbound",
+   "protocol": "redis",
+   "owner": "unknown",
+   "evidence": [
+    "cognitive-layer/pom.xml",
+    "infrastructure/sandbox/docker-compose.yml"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "target": "MCP SDK",
+   "kind": "platform-dependency",
+   "category": "mcp",
+   "direction": "both",
+   "protocol": "mcp",
+   "owner": "unknown",
+   "evidence": [
+    "opf-nebras-mcp-server/package.json"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "target": "auth.opf.xbank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "opf-nebras-java-sdk/src/main/java/com/xbank/opf/sdk/security/ConsentManager.java"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "OPF-Agentive-Platform",
+   "target": "topic:fte.task.execute",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "inbound",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "ai-patterns/src/main/java/com/xbank/opf/patterns/fte/AgentFteKafkaListener.java"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": []
+  },
+  {
+   "repo": "OPF-Agentive-Platform",
+   "target": "topic:cbuae.openfinance.events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "inbound",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "ai-patterns/src/main/java/com/xbank/opf/patterns/fte/integration/adapter/in/AgentIngestionKafkaListener.java"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": []
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "target": "topic:fte.task.execute",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "inbound",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "ai-patterns/src/main/java/com/xbank/opf/patterns/fte/AgentFteKafkaListener.java"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": []
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "target": "topic:cbuae.openfinance.events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "inbound",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "ai-patterns/src/main/java/com/xbank/opf/patterns/fte/integration/adapter/in/AgentIngestionKafkaListener.java"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": []
+  },
+  {
+   "repo": "OPF-Agentive-Platform-V3",
+   "target": "topic:opf.pisp.payment-commands",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "mediator-layer/src/main/java/com/xbank/opf/mediator/application/service/PaymentCommandService.java"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": []
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "target": "topic:fte.task.execute",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "inbound",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "ai-patterns/src/main/java/com/xbank/opf/patterns/fte/AgentFteKafkaListener.java"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": []
+  },
+  {
+   "repo": "OPF_Agentive_Platform_V4",
+   "target": "topic:cbuae.openfinance.events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "inbound",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "ai-patterns/src/main/java/com/xbank/opf/patterns/fte/integration/adapter/in/AgentIngestionKafkaListener.java"
+   ],
+   "domain": "Open Finance; Agent Orchestration; AI Data Controls",
+   "kaneoCards": []
+  },
+  {
+   "repo": "(çoklu)",
+   "target": "product:xbank-agentive-framework",
+   "kind": "product-dependency",
+   "category": "internal-product",
+   "direction": "outbound",
+   "protocol": "evidence-link",
+   "owner": "xbank-agentive-framework",
+   "strength": "kod/CI/yapılandırma atfı",
+   "repoPairs": [
+    "OPF_Agentive_Platform_V4 -> X_Bank-Agentive-Architecture-Framework"
+   ],
+   "repoPairCount": 1,
+   "hits": 0,
+   "evidence": [
+    "agent1/agent3-scoper/agent5-dora + OpenFinanceWorkflow, Agent3Scoper.java shared class names"
+   ],
+   "domain": "unknown",
+   "kaneoCards": []
+  }
+ ],
+ "mcpServers": [
+  {
+   "id": "mcp-opf",
+   "name": "agent-squads-mcp-opf-agent-1",
+   "agent": "opf-agent",
+   "scope": "squad",
+   "transport": "streamable-http",
+   "endpoint": "http://127.0.0.1:7117/mcp",
+   "port": 7117,
+   "health": "up",
+   "server": "kaneo-mcp",
+   "version": "0.1.14",
+   "protocolVersion": "2025-03-26",
+   "tools": [
+    "whoami",
+    "list_workspaces",
+    "list_projects",
+    "get_project",
+    "create_project",
+    "update_project",
+    "list_tasks",
+    "get_task",
+    "get_task_by_ticket_id",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "list_task_comments",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "list_workspace_labels",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "get_task_relations",
+    "delete_task_relation",
+    "delete_label",
+    "list_workspace_members",
+    "search",
+    "list_project_columns",
+    "list_project_custom_fields",
+    "get_task_custom_field_values",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "list_task_time_entries",
+    "get_time_entry",
+    "create_time_entry",
+    "update_time_entry",
+    "list_task_activity",
+    "list_notifications"
+   ],
+   "writeTools": [
+    "create_project",
+    "update_project",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "delete_task_relation",
+    "delete_label",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "create_time_entry",
+    "update_time_entry"
+   ],
+   "gatewayPath": "/mcp/opf",
+   "lastProbe": "2026-12-03T09:41:42+03:00"
+  }
+ ],
+ "gateway": {
+  "registryApi": "/registry/opf-agentive-platform",
+  "mcpRoutes": [
+   "/mcp/opf"
+  ]
+ },
+ "updatedAt": "2026-12-03T09:41:42+03:00",
+ "counts": {
+  "apis": 39,
+  "apiByType": {
+   "rest": 37,
+   "openapi": 2
+  },
+  "integrations": 32,
+  "integrationByKind": {
+   "platform-dependency": 21,
+   "external-system": 3,
+   "event-channel": 7,
+   "product-dependency": 1
+  },
+  "mcpServers": 1,
+  "repositories": 3,
+  "repositoriesExisting": 3
+ }
+}

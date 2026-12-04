@@ -1,0 +1,341 @@
+{
+ "id": "masrufi",
+ "name": "MasruFi Framework",
+ "workspace": {
+  "id": "fintechbankx",
+  "name": "FinTechBankX Banking",
+  "kaneoWorkspaceId": "WRGb0oXOhC03sraPs6qAGytC22bBW2W6"
+ },
+ "owner": {
+  "tribe": "FinTechBankX Banking",
+  "squads": [
+   "msf"
+  ]
+ },
+ "lifecycle": "development",
+ "environment": "local (Mac, Docker Desktop)",
+ "nfrClass": "kritik",
+ "kaneo": {
+  "productCards": [],
+  "domainCards": [
+   {
+    "status": "in-progress",
+    "taskId": "fudbw5oh3fsvlbktpot7uz4k",
+    "ticket": "DOM-10",
+    "title": "Islamic Finance"
+   },
+   {
+    "status": "in-progress",
+    "taskId": "huqo7bse0bxg30a3dod7mv2h",
+    "ticket": "DOM-3",
+    "title": "Open Finance"
+   },
+   {
+    "status": "in-review",
+    "taskId": "vum2fhkn27c9tprpm3otgvbn",
+    "ticket": "DOM-1",
+    "title": "Lending"
+   },
+   {
+    "status": "to-do",
+    "taskId": "mzdqudbi7ndw16arqlw5n7m2",
+    "ticket": "DOM-4",
+    "title": "Payments"
+   }
+  ],
+  "noProductBoard": true
+ },
+ "repositories": [
+  {
+   "name": "MasruFi_Framework",
+   "github": "https://github.com/COPUR/MasruFi_Framework",
+   "exists": true,
+   "language": "Java",
+   "domain": "Islamic Finance",
+   "placementConfidence": "medium",
+   "squad": "msf",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-4",
+      "taskId": "mzdqudbi7ndw16arqlw5n7m2",
+      "title": "Payments",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-3",
+      "taskId": "huqo7bse0bxg30a3dod7mv2h",
+      "title": "Open Finance",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-10",
+      "taskId": "fudbw5oh3fsvlbktpot7uz4k",
+      "title": "Islamic Finance",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "vum2fhkn27c9tprpm3otgvbn",
+      "title": "Lending",
+      "status": "in-review"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "3761419",
+    "filesScanned": 38
+   }
+  }
+ ],
+ "apis": [
+  {
+   "repo": "MasruFi_Framework",
+   "type": "openapi",
+   "name": "Loan Management System API",
+   "file": "docs/api/openapi.yml",
+   "spec": "docs/api/openapi.yml",
+   "version": "1.0.0",
+   "paths": 10,
+   "squad": "msf",
+   "domain": "Islamic Finance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  }
+ ],
+ "integrations": [
+  {
+   "repo": "MasruFi_Framework",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "docker-compose.yml",
+    "src/main/resources/application.properties"
+   ],
+   "domain": "Islamic Finance",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "MasruFi_Framework",
+   "target": "Redis",
+   "kind": "platform-dependency",
+   "category": "cache",
+   "direction": "outbound",
+   "protocol": "redis",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "docker-compose.yml",
+    "src/main/resources/application.properties"
+   ],
+   "domain": "Islamic Finance",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "MasruFi_Framework",
+   "target": "runbooks.bank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "docs/technology-architecture/observability/alerting/prometheus-alerts.yml"
+   ],
+   "domain": "Islamic Finance",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "MasruFi_Framework",
+   "target": "search-banking-logs-eu.eu-central-1.es.amazonaws.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "docs/technology-architecture/observability/config/data-residency/eu-config.yml"
+   ],
+   "domain": "Islamic Finance",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "MasruFi_Framework",
+   "target": "search-banking-logs-us.us-east-1.es.amazonaws.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "docs/technology-architecture/observability/config/data-residency/us-config.yml"
+   ],
+   "domain": "Islamic Finance",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "MasruFi_Framework",
+   "target": "search-banking-logs-apac.ap-southeast-2.es.amazonaws.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "docs/technology-architecture/observability/config/data-residency/apac-config.yml"
+   ],
+   "domain": "Islamic Finance",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "(çoklu)",
+   "target": "product:elms",
+   "kind": "product-dependency",
+   "category": "internal-product",
+   "direction": "outbound",
+   "protocol": "name-ref",
+   "owner": "elms",
+   "strength": "yalnız doküman atfı",
+   "repoPairs": [
+    "MasruFi_Framework -> enterprise-loan-management-system"
+   ],
+   "repoPairCount": 1,
+   "hits": 19,
+   "evidence": [
+    "docs/DEPLOYMENT_GUIDE_COMPREHENSIVE.md",
+    "docs/DEVELOPER_GUIDE.md"
+   ],
+   "domain": "unknown",
+   "kaneoCards": []
+  }
+ ],
+ "mcpServers": [
+  {
+   "id": "mcp-msf",
+   "name": "agent-squads-mcp-msf-agent-1",
+   "agent": "msf-agent",
+   "scope": "squad",
+   "transport": "streamable-http",
+   "endpoint": "http://127.0.0.1:7113/mcp",
+   "port": 7113,
+   "health": "up",
+   "server": "kaneo-mcp",
+   "version": "0.1.14",
+   "protocolVersion": "2025-03-26",
+   "tools": [
+    "whoami",
+    "list_workspaces",
+    "list_projects",
+    "get_project",
+    "create_project",
+    "update_project",
+    "list_tasks",
+    "get_task",
+    "get_task_by_ticket_id",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "list_task_comments",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "list_workspace_labels",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "get_task_relations",
+    "delete_task_relation",
+    "delete_label",
+    "list_workspace_members",
+    "search",
+    "list_project_columns",
+    "list_project_custom_fields",
+    "get_task_custom_field_values",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "list_task_time_entries",
+    "get_time_entry",
+    "create_time_entry",
+    "update_time_entry",
+    "list_task_activity",
+    "list_notifications"
+   ],
+   "writeTools": [
+    "create_project",
+    "update_project",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "delete_task_relation",
+    "delete_label",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "create_time_entry",
+    "update_time_entry"
+   ],
+   "gatewayPath": "/mcp/msf",
+   "lastProbe": "2026-12-03T09:41:42+03:00"
+  }
+ ],
+ "gateway": {
+  "registryApi": "/registry/masrufi",
+  "mcpRoutes": [
+   "/mcp/msf"
+  ]
+ },
+ "updatedAt": "2026-12-03T09:41:42+03:00"
+}

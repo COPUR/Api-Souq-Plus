@@ -1,0 +1,698 @@
+{
+ "id": "xbank-agentive-framework",
+ "name": "X_Bank Agentive Architecture Framework (Java)",
+ "workspace": {
+  "id": "agentive-ea",
+  "name": "Agentive Enterprise Architecture",
+  "kaneoWorkspaceId": "Ozr8P1SdmnIfNyDc9eD12OnevPNSEZ20"
+ },
+ "owner": {
+  "tribe": "Agentive Enterprise Architecture",
+  "squads": [
+   "xbf"
+  ]
+ },
+ "lifecycle": "development",
+ "environment": "local (Mac, Docker Desktop)",
+ "nfrClass": "standart",
+ "kaneo": {
+  "productCards": [],
+  "domainCards": [
+   {
+    "status": "in-progress",
+    "taskId": "no358egu2yv0teuhoj8jamvo",
+    "ticket": "DOM-2",
+    "title": "Architecture & Governance"
+   },
+   {
+    "status": "in-progress",
+    "taskId": "ytyi3zwpamues999jxu27nij",
+    "ticket": "DOM-1",
+    "title": "Agent Orchestration"
+   },
+   {
+    "status": "to-do",
+    "taskId": "eiv4x22ku1755ushz7yeah4b",
+    "ticket": "DOM-4",
+    "title": "AI Data Controls"
+   },
+   {
+    "status": "to-do",
+    "taskId": "s9nxpsr7gqn7f24kxjx3xayl",
+    "ticket": "DOM-3",
+    "title": "Open Finance"
+   },
+   {
+    "status": "to-do",
+    "taskId": "y8f818rrqpui3p8lm73lnh2o",
+    "ticket": "DOM-5",
+    "title": "DORA"
+   }
+  ],
+  "noProductBoard": true
+ },
+ "repositories": [
+  {
+   "name": "AgentiveArchitectureFW_v3",
+   "github": "https://github.com/COPUR/AgentiveArchitectureFW_v3",
+   "exists": true,
+   "language": "Java",
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "placementConfidence": "high",
+   "squad": "xbf",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-1",
+      "taskId": "ytyi3zwpamues999jxu27nij",
+      "title": "Agent Orchestration",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-2",
+      "taskId": "no358egu2yv0teuhoj8jamvo",
+      "title": "Architecture & Governance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "b87c17a",
+    "filesScanned": 91
+   }
+  },
+  {
+   "name": "EA-Agentive-Platform-v3",
+   "github": "https://github.com/COPUR/EA-Agentive-Platform-v3",
+   "exists": true,
+   "language": "Java",
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "placementConfidence": "medium",
+   "squad": "xbf",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-1",
+      "taskId": "ytyi3zwpamues999jxu27nij",
+      "title": "Agent Orchestration",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-2",
+      "taskId": "no358egu2yv0teuhoj8jamvo",
+      "title": "Architecture & Governance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "7fc1cde",
+    "filesScanned": 111
+   }
+  },
+  {
+   "name": "X_Bank-Agentive-Architecture-Framework",
+   "github": "https://github.com/COPUR/X_Bank-Agentive-Architecture-Framework",
+   "exists": true,
+   "language": "Java",
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "placementConfidence": "high",
+   "squad": "xbf",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-3",
+      "taskId": "s9nxpsr7gqn7f24kxjx3xayl",
+      "title": "Open Finance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-4",
+      "taskId": "eiv4x22ku1755ushz7yeah4b",
+      "title": "AI Data Controls",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-5",
+      "taskId": "y8f818rrqpui3p8lm73lnh2o",
+      "title": "DORA",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "ytyi3zwpamues999jxu27nij",
+      "title": "Agent Orchestration",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-2",
+      "taskId": "no358egu2yv0teuhoj8jamvo",
+      "title": "Architecture & Governance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "c8f641a",
+    "filesScanned": 97
+   }
+  }
+ ],
+ "apis": [
+  {
+   "repo": "AgentiveArchitectureFW_v3",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/accounts/{accountId}/balance",
+   "file": "src/main/java/com/xbank/harness/openfinance/adapter/in/web/AccountBalanceController.java",
+   "squad": "xbf",
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "AgentiveArchitectureFW_v3",
+   "type": "rest",
+   "method": "GET",
+   "path": "/health/live",
+   "file": "src/main/java/com/xbank/harness/openfinance/adapter/in/web/HealthController.java",
+   "squad": "xbf",
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "AgentiveArchitectureFW_v3",
+   "type": "rest",
+   "method": "GET",
+   "path": "/health/ready",
+   "file": "src/main/java/com/xbank/harness/openfinance/adapter/in/web/HealthController.java",
+   "squad": "xbf",
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "AgentiveArchitectureFW_v3",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/cards/authorize",
+   "file": "src/main/java/com/xbank/harness/openfinance/adapter/in/web/CardAuthorizationController.java",
+   "squad": "xbf",
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  }
+ ],
+ "integrations": [
+  {
+   "repo": "AgentiveArchitectureFW_v3",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "compose.yaml",
+    "pom.xml",
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": [
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "AgentiveArchitectureFW_v3",
+   "target": "Redis",
+   "kind": "platform-dependency",
+   "category": "cache",
+   "direction": "outbound",
+   "protocol": "redis",
+   "owner": "unknown",
+   "evidence": [
+    "compose.yaml",
+    "pom.xml",
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": [
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "AgentiveArchitectureFW_v3",
+   "target": "Kafka",
+   "kind": "platform-dependency",
+   "category": "messaging",
+   "direction": "both",
+   "protocol": "kafka",
+   "owner": "unknown",
+   "evidence": [
+    "compose.yaml",
+    "pom.xml",
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": [
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "AgentiveArchitectureFW_v3",
+   "target": "Temporal",
+   "kind": "platform-dependency",
+   "category": "workflow",
+   "direction": "outbound",
+   "protocol": "grpc",
+   "owner": "unknown",
+   "evidence": [
+    "pom.xml"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": [
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "AgentiveArchitectureFW_v3",
+   "target": "Spring AI/LangChain",
+   "kind": "platform-dependency",
+   "category": "ai-llm",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "unknown",
+   "evidence": [
+    "pom.xml"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": [
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "EA-Agentive-Platform-v3",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "pom.xml",
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": [
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "EA-Agentive-Platform-v3",
+   "target": "Redis",
+   "kind": "platform-dependency",
+   "category": "cache",
+   "direction": "outbound",
+   "protocol": "redis",
+   "owner": "unknown",
+   "evidence": [
+    "pom.xml",
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": [
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "EA-Agentive-Platform-v3",
+   "target": "Kafka",
+   "kind": "platform-dependency",
+   "category": "messaging",
+   "direction": "both",
+   "protocol": "kafka",
+   "owner": "unknown",
+   "evidence": [
+    "pom.xml",
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": [
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "EA-Agentive-Platform-v3",
+   "target": "Temporal",
+   "kind": "platform-dependency",
+   "category": "workflow",
+   "direction": "outbound",
+   "protocol": "grpc",
+   "owner": "unknown",
+   "evidence": [
+    "pom.xml"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": [
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "EA-Agentive-Platform-v3",
+   "target": "Spring AI/LangChain",
+   "kind": "platform-dependency",
+   "category": "ai-llm",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "unknown",
+   "evidence": [
+    "pom.xml"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": [
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "EA-Agentive-Platform-v3",
+   "target": "OpenAI",
+   "kind": "platform-dependency",
+   "category": "ai-llm",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "unknown",
+   "evidence": [
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": [
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "EA-Agentive-Platform-v3",
+   "target": "Anthropic",
+   "kind": "platform-dependency",
+   "category": "ai-llm",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "unknown",
+   "evidence": [
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": [
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "EA-Agentive-Platform-v3",
+   "target": "Google Gemini/Vertex",
+   "kind": "platform-dependency",
+   "category": "ai-llm",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "unknown",
+   "evidence": [
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": [
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "X_Bank-Agentive-Architecture-Framework",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "pom.xml",
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-5",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "X_Bank-Agentive-Architecture-Framework",
+   "target": "Redis",
+   "kind": "platform-dependency",
+   "category": "cache",
+   "direction": "outbound",
+   "protocol": "redis",
+   "owner": "unknown",
+   "evidence": [
+    "pom.xml",
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-5",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "X_Bank-Agentive-Architecture-Framework",
+   "target": "Kafka",
+   "kind": "platform-dependency",
+   "category": "messaging",
+   "direction": "both",
+   "protocol": "kafka",
+   "owner": "unknown",
+   "evidence": [
+    "pom.xml",
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-5",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "X_Bank-Agentive-Architecture-Framework",
+   "target": "Temporal",
+   "kind": "platform-dependency",
+   "category": "workflow",
+   "direction": "outbound",
+   "protocol": "grpc",
+   "owner": "unknown",
+   "evidence": [
+    "pom.xml"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-5",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "X_Bank-Agentive-Architecture-Framework",
+   "target": "Spring AI/LangChain",
+   "kind": "platform-dependency",
+   "category": "ai-llm",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "unknown",
+   "evidence": [
+    "pom.xml"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": [
+    "DOM-3",
+    "DOM-4",
+    "DOM-5",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "AgentiveArchitectureFW_v3",
+   "target": "topic:temporal-intent-events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "inbound",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "src/main/java/com/xbank/harness/orchestration/adapter/in/kafka/IntentListener.java"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EA-Agentive-Platform-v3",
+   "target": "topic:temporal-intent-events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "inbound",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "src/main/java/com/agentive/platform/orchestration/adapter/in/kafka/IntentListener.java"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": []
+  },
+  {
+   "repo": "X_Bank-Agentive-Architecture-Framework",
+   "target": "topic:temporal-intent-events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "inbound",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "src/main/java/com/xbank/harness/orchestration/adapter/in/kafka/IntentListener.java"
+   ],
+   "domain": "Agent Orchestration (Temporal); Architecture Governance",
+   "kaneoCards": []
+  }
+ ],
+ "mcpServers": [
+  {
+   "id": "mcp-xbf",
+   "name": "agent-squads-mcp-xbf-agent-1",
+   "agent": "xbf-agent",
+   "scope": "squad",
+   "transport": "streamable-http",
+   "endpoint": "http://127.0.0.1:7115/mcp",
+   "port": 7115,
+   "health": "up",
+   "server": "kaneo-mcp",
+   "version": "0.1.14",
+   "protocolVersion": "2025-03-26",
+   "tools": [
+    "whoami",
+    "list_workspaces",
+    "list_projects",
+    "get_project",
+    "create_project",
+    "update_project",
+    "list_tasks",
+    "get_task",
+    "get_task_by_ticket_id",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "list_task_comments",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "list_workspace_labels",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "get_task_relations",
+    "delete_task_relation",
+    "delete_label",
+    "list_workspace_members",
+    "search",
+    "list_project_columns",
+    "list_project_custom_fields",
+    "get_task_custom_field_values",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "list_task_time_entries",
+    "get_time_entry",
+    "create_time_entry",
+    "update_time_entry",
+    "list_task_activity",
+    "list_notifications"
+   ],
+   "writeTools": [
+    "create_project",
+    "update_project",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "delete_task_relation",
+    "delete_label",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "create_time_entry",
+    "update_time_entry"
+   ],
+   "gatewayPath": "/mcp/xbf",
+   "lastProbe": "2026-12-03T09:41:42+03:00"
+  }
+ ],
+ "gateway": {
+  "registryApi": "/registry/xbank-agentive-framework",
+  "mcpRoutes": [
+   "/mcp/xbf"
+  ]
+ },
+ "updatedAt": "2026-12-03T09:41:42+03:00",
+ "counts": {
+  "apis": 4,
+  "apiByType": {
+   "rest": 4
+  },
+  "integrations": 21,
+  "integrationByKind": {
+   "platform-dependency": 18,
+   "event-channel": 3
+  },
+  "mcpServers": 1,
+  "repositories": 3,
+  "repositoriesExisting": 3
+ }
+}

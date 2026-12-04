@@ -1,0 +1,24 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://copur.local/api-registry/product.schema.json",
+ "title": "Ürün kaydı (MCP + API + entegrasyon)",
+ "type": "object",
+ "required": ["id","name","workspace","owner","lifecycle","environment","nfrClass","kaneo","repositories","apis","integrations","mcpServers","gateway","updatedAt"],
+ "properties": {
+  "id": {"type":"string","pattern":"^[a-z0-9][a-z0-9-]{1,62}$"},
+  "name": {"type":"string","minLength":2},
+  "workspace": {"type":"object","required":["id","name","kaneoWorkspaceId"]},
+  "owner": {"type":"object","required":["tribe","squads"],"properties":{"squads":{"type":"array","minItems":1,"items":{"type":"string"}}}},
+  "lifecycle": {"enum":["idea","development","production-like","production","deprecated","retired"]},
+  "environment": {"type":"string"},
+  "nfrClass": {"enum":["kritik","standart","deneysel"]},
+  "kaneo": {"type":"object","required":["productCards","domainCards"]},
+  "repositories": {"type":"array","items":{"type":"object","required":["name","github","exists","squad","kaneo","scan"]}},
+  "apis": {"type":"array","items":{"type":"object","required":["repo","type","file"],"properties":{"type":{"enum":["rest","openapi","asyncapi","grpc","graphql"]}}}},
+  "integrations": {"type":"array","items":{"type":"object","required":["repo","target","kind","category","direction","protocol","owner","evidence"],
+     "properties":{"kind":{"enum":["platform-dependency","external-system","event-channel","product-dependency"]},"direction":{"enum":["inbound","outbound","both","unknown"]}}}},
+  "mcpServers": {"type":"array","items":{"type":"object","required":["id","name","transport","port","tools","version","gatewayPath"],"properties":{"transport":{"enum":["streamable-http","sse","stdio"]},"port":{"type":"integer","minimum":1,"maximum":65535}}}},
+  "gateway": {"type":"object","required":["registryApi","mcpRoutes"]},
+  "updatedAt": {"type":"string"}
+ }
+}

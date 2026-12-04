@@ -1,0 +1,4943 @@
+{
+ "id": "elms",
+ "name": "Enterprise Loan Management System (ELMS)",
+ "workspace": {
+  "id": "fintechbankx",
+  "name": "FinTechBankX Banking",
+  "kaneoWorkspaceId": "WRGb0oXOhC03sraPs6qAGytC22bBW2W6"
+ },
+ "owner": {
+  "tribe": "FinTechBankX Banking",
+  "squads": [
+   "elms"
+  ]
+ },
+ "lifecycle": "development",
+ "environment": "local (Mac, Docker Desktop)",
+ "nfrClass": "kritik",
+ "kaneo": {
+  "productCards": [],
+  "domainCards": [
+   {
+    "status": "in-progress",
+    "taskId": "fudbw5oh3fsvlbktpot7uz4k",
+    "ticket": "DOM-10",
+    "title": "Islamic Finance"
+   },
+   {
+    "status": "in-progress",
+    "taskId": "huqo7bse0bxg30a3dod7mv2h",
+    "ticket": "DOM-3",
+    "title": "Open Finance"
+   },
+   {
+    "status": "in-review",
+    "taskId": "vum2fhkn27c9tprpm3otgvbn",
+    "ticket": "DOM-1",
+    "title": "Lending"
+   },
+   {
+    "status": "to-do",
+    "taskId": "crwqmussnk2sgmqjc1prqtph",
+    "ticket": "DOM-9",
+    "title": "Risk & Compliance"
+   },
+   {
+    "status": "to-do",
+    "taskId": "f2q0h0bbmvnp390nwh07m9gm",
+    "ticket": "DOM-6",
+    "title": "API Contracts Governance"
+   },
+   {
+    "status": "to-do",
+    "taskId": "je1zoazgwh2tccgsnjf5bjwv",
+    "ticket": "DOM-8",
+    "title": "Platform Infrastructure"
+   },
+   {
+    "status": "to-do",
+    "taskId": "ksf4lsil6o4a9a2h2tf57jux",
+    "ticket": "DOM-5",
+    "title": "Customer & KYC"
+   },
+   {
+    "status": "to-do",
+    "taskId": "mzdqudbi7ndw16arqlw5n7m2",
+    "ticket": "DOM-4",
+    "title": "Payments"
+   },
+   {
+    "status": "to-do",
+    "taskId": "nvg21z3eksenis7i98xtxhi6",
+    "ticket": "DOM-7",
+    "title": "Architecture & Governance"
+   }
+  ],
+  "noProductBoard": true
+ },
+ "repositories": [
+  {
+   "name": "banking-transformation-report",
+   "github": "https://github.com/COPUR/banking-transformation-report",
+   "exists": true,
+   "language": "HTML",
+   "domain": "Lending (presentation)",
+   "placementConfidence": "low",
+   "squad": "elms",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-1",
+      "taskId": "vum2fhkn27c9tprpm3otgvbn",
+      "title": "Lending",
+      "status": "in-review"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "yerel kopya",
+    "sha": "5b598c3",
+    "filesScanned": 1
+   }
+  },
+  {
+   "name": "enhanced-loan-management",
+   "github": "https://github.com/COPUR/enhanced-loan-management",
+   "exists": true,
+   "language": "Java",
+   "domain": "Lending",
+   "placementConfidence": "high",
+   "squad": "elms",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-4",
+      "taskId": "mzdqudbi7ndw16arqlw5n7m2",
+      "title": "Payments",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-3",
+      "taskId": "huqo7bse0bxg30a3dod7mv2h",
+      "title": "Open Finance",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "vum2fhkn27c9tprpm3otgvbn",
+      "title": "Lending",
+      "status": "in-review"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "91b253d",
+    "filesScanned": 457
+   }
+  },
+  {
+   "name": "enterprise-loan-management-system",
+   "github": "https://github.com/COPUR/enterprise-loan-management-system",
+   "exists": true,
+   "language": "Java",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "placementConfidence": "high",
+   "squad": "elms",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-4",
+      "taskId": "mzdqudbi7ndw16arqlw5n7m2",
+      "title": "Payments",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-5",
+      "taskId": "ksf4lsil6o4a9a2h2tf57jux",
+      "title": "Customer & KYC",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-6",
+      "taskId": "f2q0h0bbmvnp390nwh07m9gm",
+      "title": "API Contracts Governance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-7",
+      "taskId": "nvg21z3eksenis7i98xtxhi6",
+      "title": "Architecture & Governance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-8",
+      "taskId": "je1zoazgwh2tccgsnjf5bjwv",
+      "title": "Platform Infrastructure",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-9",
+      "taskId": "crwqmussnk2sgmqjc1prqtph",
+      "title": "Risk & Compliance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-3",
+      "taskId": "huqo7bse0bxg30a3dod7mv2h",
+      "title": "Open Finance",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-10",
+      "taskId": "fudbw5oh3fsvlbktpot7uz4k",
+      "title": "Islamic Finance",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "vum2fhkn27c9tprpm3otgvbn",
+      "title": "Lending",
+      "status": "in-review"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "cdabe23",
+    "filesScanned": 2230
+   }
+  }
+ ],
+ "apis": [
+  {
+   "repo": "enhanced-loan-management",
+   "type": "openapi",
+   "name": "Loan Management System API",
+   "file": "docs/api/openapi.yml",
+   "spec": "docs/api/openapi.yml",
+   "version": "1.0.0",
+   "paths": 10,
+   "squad": "elms",
+   "domain": "Lending",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "type": "openapi",
+   "name": "Enterprise Banking Loan Management API",
+   "file": "src/main/resources/openapi/enterprise-banking-api.yaml",
+   "spec": "src/main/resources/openapi/enterprise-banking-api.yaml",
+   "version": "2.1.0",
+   "paths": 2,
+   "squad": "elms",
+   "domain": "Lending",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/federation/status",
+   "file": "src/main/java/com/bank/monitoring/federation/controller/CrossRegionMonitoringController.java",
+   "squad": "elms",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/federation/metrics",
+   "file": "src/main/java/com/bank/monitoring/federation/controller/CrossRegionMonitoringController.java",
+   "squad": "elms",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/federation/alerts/correlate",
+   "file": "src/main/java/com/bank/monitoring/federation/controller/CrossRegionMonitoringController.java",
+   "squad": "elms",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/federation/disaster-recovery/status",
+   "file": "src/main/java/com/bank/monitoring/federation/controller/CrossRegionMonitoringController.java",
+   "squad": "elms",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/federation/disaster-recovery/failover",
+   "file": "src/main/java/com/bank/monitoring/federation/controller/CrossRegionMonitoringController.java",
+   "squad": "elms",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/federation/dashboard",
+   "file": "src/main/java/com/bank/monitoring/federation/controller/CrossRegionMonitoringController.java",
+   "squad": "elms",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/federation/compliance/status",
+   "file": "src/main/java/com/bank/monitoring/federation/controller/CrossRegionMonitoringController.java",
+   "squad": "elms",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/federation/analytics/performance",
+   "file": "src/main/java/com/bank/monitoring/federation/controller/CrossRegionMonitoringController.java",
+   "squad": "elms",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/dashboard/portfolio-overview",
+   "file": "src/main/java/com/loanmanagement/analytics/DashboardController.java",
+   "squad": "elms",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/dashboard/risk-distribution",
+   "file": "src/main/java/com/loanmanagement/analytics/DashboardController.java",
+   "squad": "elms",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/dashboard/credit-utilization",
+   "file": "src/main/java/com/loanmanagement/analytics/DashboardController.java",
+   "squad": "elms",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/dashboard/high-risk-customers",
+   "file": "src/main/java/com/loanmanagement/analytics/DashboardController.java",
+   "squad": "elms",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/dashboard/credit-limit-recommendations",
+   "file": "src/main/java/com/loanmanagement/analytics/DashboardController.java",
+   "squad": "elms",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/dashboard/concentration-risk",
+   "file": "src/main/java/com/loanmanagement/analytics/DashboardController.java",
+   "squad": "elms",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/dashboard/stress-test/{scenarioName}",
+   "file": "src/main/java/com/loanmanagement/analytics/DashboardController.java",
+   "squad": "elms",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/corporate/accounts",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/corporatetreasury/infrastructure/rest/CorporateTreasuryController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/corporate/accounts/{masterAccountId}/balances",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/corporatetreasury/infrastructure/rest/CorporateTreasuryController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/corporate/transactions",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/corporatetreasury/infrastructure/rest/CorporateTreasuryController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/fx-quotes",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/fxservices/infrastructure/rest/FxController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/fx-deals",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/fxservices/infrastructure/rest/FxController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/fx-quotes/{quoteId}",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/fxservices/infrastructure/rest/FxController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-insurance/v1/motor-insurance-policies",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/insurancedata/infrastructure/rest/InsuranceDataController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-insurance/v1/motor-insurance-policies/{policyId}",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/insurancedata/infrastructure/rest/InsuranceDataController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "PATCH",
+   "path": "/open-insurance/v1/motor-insurance-quotes/{quoteId}",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/insurancequotes/infrastructure/rest/InsuranceQuoteController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-insurance/v1/motor-insurance-quotes/{quoteId}",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/insurancequotes/infrastructure/rest/InsuranceQuoteController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-insurance/v1/motor-insurance-quotes",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/insurancequotes/infrastructure/rest/InsuranceQuoteController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/accountinformation/infrastructure/rest/AccountInformationController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/{accountId}",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/accountinformation/infrastructure/rest/AccountInformationController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/{accountId}/balances",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/accountinformation/infrastructure/rest/AccountInformationController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/{accountId}/transactions",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/accountinformation/infrastructure/rest/AccountInformationController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/metadata/accounts/{accountId}/transactions",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/bankingmetadata/infrastructure/rest/MetadataController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/metadata/accounts/{accountId}/parties",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/bankingmetadata/infrastructure/rest/MetadataController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/metadata/accounts/{accountId}",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/bankingmetadata/infrastructure/rest/MetadataController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/metadata/standing-orders",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/bankingmetadata/infrastructure/rest/MetadataController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/vrp/payment-consents",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/recurringpayments/infrastructure/rest/RecurringPaymentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/vrp/payment-consents/{consentId}",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/recurringpayments/infrastructure/rest/RecurringPaymentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "DELETE",
+   "path": "/open-finance/v1/vrp/payment-consents/{consentId}",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/recurringpayments/infrastructure/rest/RecurringPaymentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/vrp/payments",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/recurringpayments/infrastructure/rest/RecurringPaymentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/vrp/payments/{paymentId}",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/recurringpayments/infrastructure/rest/RecurringPaymentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/par",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/requesttopay/infrastructure/rest/PayRequestController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/payment-consents/{consentId}",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/requesttopay/infrastructure/rest/PayRequestController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/payment-consents/{consentId}/accept",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/requesttopay/infrastructure/rest/PayRequestController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/payment-consents/{consentId}/reject",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/requesttopay/infrastructure/rest/PayRequestController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/file-payments/{fileId}",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/bulkpayments/infrastructure/rest/BulkPaymentsController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/file-payments/{fileId}/report",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/bulkpayments/infrastructure/rest/BulkPaymentsController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/file-payments",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/bulkpayments/infrastructure/rest/BulkPaymentsController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/products",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/productcatalog/infrastructure/rest/ProductDataController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/consents/{consentId}",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/consent/infrastructure/rest/ConsentManagementController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/consents/{consentId}/authorize",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/consent/infrastructure/rest/ConsentManagementController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "PATCH",
+   "path": "/open-finance/v1/consents/{consentId}/revoke",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/consent/infrastructure/rest/ConsentManagementController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/consents",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/consent/infrastructure/rest/ConsentManagementController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/consents",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/consent/infrastructure/rest/ConsentManagementController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/accounts",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/dynamiconboarding/infrastructure/rest/OnboardingController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/confirmation-of-payee/confirmation",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/payeeverification/infrastructure/rest/ConfirmationOfPayeeController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "DELETE",
+   "path": "/open-finance/v1/consents/{consentId}",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "PATCH",
+   "path": "/open-finance/v1/consents/{consentId}",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/consents/{consentId}/usage",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/consents/health",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}/schedule",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}/early-settlement",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}/islamic-finance",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}/performance",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/summary",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/health",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/summary",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/health",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/payments/{paymentId}",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/paymentinitiation/infrastructure/rest/PaymentInitiationController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/payments",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/paymentinitiation/infrastructure/rest/PaymentInitiationController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/atms",
+   "file": "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/atmdata/infrastructure/rest/AtmDataController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/loans/{loanId}",
+   "file": "loan-context/loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/LoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/loans/{loanId}/approve",
+   "file": "loan-context/loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/LoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/loans/{loanId}/reject",
+   "file": "loan-context/loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/LoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/loans/{loanId}/disburse",
+   "file": "loan-context/loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/LoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/loans/{loanId}/payments",
+   "file": "loan-context/loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/LoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/loans/{loanId}/cancel",
+   "file": "loan-context/loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/LoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/loans",
+   "file": "loan-context/loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/LoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/api/v1/loans/{loanId}/approve",
+   "file": "loan-context/loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/enhanced/LoanApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/api/v1/loans/{loanId}/disburse",
+   "file": "loan-context/loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/enhanced/LoanApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/loans/{loanId}/events",
+   "file": "loan-context/loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/enhanced/LoanApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/loans/{loanId}/amortization-schedule",
+   "file": "loan-context/loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/enhanced/LoanApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/loans/{loanId}/documents",
+   "file": "loan-context/loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/enhanced/LoanApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/loans/{loanId}/payments",
+   "file": "loan-context/loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/enhanced/LoanApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/api/v1/loans/{loanId}/reject",
+   "file": "loan-context/loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/enhanced/LoanApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/loans",
+   "file": "loan-context/loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/enhanced/LoanApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/payments/{id}",
+   "file": "archive/backup-code/backup-src/paymentprocessing/application/PaymentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/api/payments/{id}/process",
+   "file": "archive/backup-code/backup-src/paymentprocessing/application/PaymentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/payments/loan/{loanId}",
+   "file": "archive/backup-code/backup-src/paymentprocessing/application/PaymentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/payments/overdue",
+   "file": "archive/backup-code/backup-src/paymentprocessing/application/PaymentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/payments/stats",
+   "file": "archive/backup-code/backup-src/paymentprocessing/application/PaymentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/payments",
+   "file": "archive/backup-code/backup-src/paymentprocessing/application/PaymentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/payments",
+   "file": "archive/backup-code/backup-src/paymentprocessing/application/PaymentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/fapi/compliance-report",
+   "file": "archive/backup-code/backup-src/security/FAPIComplianceController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/fapi/security-assessment",
+   "file": "archive/backup-code/backup-src/security/FAPIComplianceController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/fapi/implementation-roadmap",
+   "file": "archive/backup-code/backup-src/security/FAPIComplianceController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/auth/login",
+   "file": "archive/backup-code/backup-src/security/FAPIAuthenticationController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/auth/refresh",
+   "file": "archive/backup-code/backup-src/security/FAPIAuthenticationController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/auth/logout",
+   "file": "archive/backup-code/backup-src/security/FAPIAuthenticationController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/auth/userinfo",
+   "file": "archive/backup-code/backup-src/security/FAPIAuthenticationController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/auth/fapi-info",
+   "file": "archive/backup-code/backup-src/security/FAPIAuthenticationController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/ai/nlp/convert-prompt-to-loan",
+   "file": "archive/backup-code/backup-src/web/controller/NLPController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/ai/nlp/analyze-intent",
+   "file": "archive/backup-code/backup-src/web/controller/NLPController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/ai/nlp/process-request",
+   "file": "archive/backup-code/backup-src/web/controller/NLPController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/",
+   "file": "archive/backup-code/backup-src/controller/HomeController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/health",
+   "file": "archive/backup-code/backup-src/controller/HomeController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/loans/{id}",
+   "file": "archive/backup-code/backup-src/loanorigination/application/LoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/loans/customer/{customerId}",
+   "file": "archive/backup-code/backup-src/loanorigination/application/LoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/loans/stats",
+   "file": "archive/backup-code/backup-src/loanorigination/application/LoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/loans",
+   "file": "archive/backup-code/backup-src/loanorigination/application/LoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/loans",
+   "file": "archive/backup-code/backup-src/loanorigination/application/LoanController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/api/v1/customers/{customerId}",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/customers/{customerId}",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/customers/email/{email}",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/customers/active",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/api/v1/customers/{customerId}/suspend",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/api/v1/customers/{customerId}/activate",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/api/v1/customers/{customerId}/block",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/api/v1/customers/{customerId}/credit-limit",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/customers/{customerId}/available-credit",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "DELETE",
+   "path": "/api/v1/customers/{customerId}",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/customers",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/customers",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/ai/health",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/AIAssistantRestController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/ai/analyze/loan-application",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/AIAssistantRestController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/ai/assess/credit-risk",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/AIAssistantRestController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/ai/recommend/loans",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/AIAssistantRestController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/ai/analyze/financial-health",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/AIAssistantRestController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/ai/detect/fraud",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/AIAssistantRestController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/ai/strategy/collection",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/AIAssistantRestController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/ai/analyze/batch",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/AIAssistantRestController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/ai/insights/dashboard",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/AIAssistantRestController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/ai/config",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/web/AIAssistantRestController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/customers/{customerId}/credit/reserve",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/in/web/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/customers/{customerId}/credit/release",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/in/web/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/customers/{customerId}/loan-eligibility",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/in/web/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/api/v1/customers/{customerId}/credit-score",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/in/web/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/customers/{customerId}/deactivate",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/in/web/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/customers/{customerId}/reactivate",
+   "file": "archive/backup-code/backup-src/infrastructure/adapter/in/web/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/gateway/auth/token/validate",
+   "file": "archive/backup-code/backup-src/gateway/RedisIntegratedAPIGateway.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/gateway/health/circuit-breakers",
+   "file": "archive/backup-code/backup-src/gateway/RedisIntegratedAPIGateway.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/gateway/health/rate-limiters",
+   "file": "archive/backup-code/backup-src/gateway/RedisIntegratedAPIGateway.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/fapi/v1/accounts/{AccountId}",
+   "file": "archive/backup-code/backup-src/gateway/OpenBankingAPIGateway.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/fapi/v1/accounts/{AccountId}/balances",
+   "file": "archive/backup-code/backup-src/gateway/OpenBankingAPIGateway.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/fapi/v1/domestic-payment-consents",
+   "file": "archive/backup-code/backup-src/gateway/OpenBankingAPIGateway.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/fapi/v1/credit-offers",
+   "file": "archive/backup-code/backup-src/gateway/OpenBankingAPIGateway.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/dashboard/overview",
+   "file": "archive/backup-code/backup-src/analytics/DashboardController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/dashboard/portfolio-performance",
+   "file": "archive/backup-code/backup-src/analytics/DashboardController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/dashboard/alerts",
+   "file": "archive/backup-code/backup-src/analytics/DashboardController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/customers/{id}",
+   "file": "archive/backup-code/backup-src/customermanagement/application/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/customers/stats",
+   "file": "archive/backup-code/backup-src/customermanagement/application/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/customers",
+   "file": "archive/backup-code/backup-src/customermanagement/application/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/customers",
+   "file": "archive/backup-code/backup-src/customermanagement/application/CustomerController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/versions",
+   "file": "shared-infrastructure/src/main/java/com/bank/infrastructure/versioning/VersionedApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1",
+   "file": "shared-infrastructure/src/main/java/com/bank/infrastructure/versioning/VersionedApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v2",
+   "file": "shared-infrastructure/src/main/java/com/bank/infrastructure/versioning/VersionedApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/",
+   "file": "shared-infrastructure/src/main/java/com/bank/infrastructure/versioning/VersionedApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/migration-guide",
+   "file": "shared-infrastructure/src/main/java/com/bank/infrastructure/versioning/VersionedApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/compatibility",
+   "file": "shared-infrastructure/src/main/java/com/bank/infrastructure/versioning/VersionedApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/health",
+   "file": "shared-infrastructure/src/main/java/com/bank/infrastructure/versioning/VersionedApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/deprecation-notices",
+   "file": "shared-infrastructure/src/main/java/com/bank/infrastructure/versioning/VersionedApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/fallback/customers",
+   "file": "amanahfi-platform/api-gateway/src/main/java/com/amanahfi/gateway/fallback/FallbackController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/fallback/accounts",
+   "file": "amanahfi-platform/api-gateway/src/main/java/com/amanahfi/gateway/fallback/FallbackController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/fallback/payments",
+   "file": "amanahfi-platform/api-gateway/src/main/java/com/amanahfi/gateway/fallback/FallbackController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/fallback/payments",
+   "file": "amanahfi-platform/api-gateway/src/main/java/com/amanahfi/gateway/fallback/FallbackController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/fallback/murabaha",
+   "file": "amanahfi-platform/api-gateway/src/main/java/com/amanahfi/gateway/fallback/FallbackController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/fallback/murabaha",
+   "file": "amanahfi-platform/api-gateway/src/main/java/com/amanahfi/gateway/fallback/FallbackController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/fallback/compliance",
+   "file": "amanahfi-platform/api-gateway/src/main/java/com/amanahfi/gateway/fallback/FallbackController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/fallback/admin",
+   "file": "amanahfi-platform/api-gateway/src/main/java/com/amanahfi/gateway/fallback/FallbackController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/fallback/admin",
+   "file": "amanahfi-platform/api-gateway/src/main/java/com/amanahfi/gateway/fallback/FallbackController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/fallback/high-value",
+   "file": "amanahfi-platform/api-gateway/src/main/java/com/amanahfi/gateway/fallback/FallbackController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/fallback/high-value",
+   "file": "amanahfi-platform/api-gateway/src/main/java/com/amanahfi/gateway/fallback/FallbackController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/actuator/auditevents",
+   "file": "amanahfi-platform/api-gateway/src/main/java/com/amanahfi/gateway/actuator/TestAuditEventsController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/cbdc/digital-dirham/create-wallet",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/cbdc/infrastructure/adapter/in/web/CBDCController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/cbdc/digital-dirham/wallet/{walletId}",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/cbdc/infrastructure/adapter/in/web/CBDCController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/cbdc/digital-dirham/wallet/{walletId}/balance",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/cbdc/infrastructure/adapter/in/web/CBDCController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/cbdc/digital-dirham/transfer",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/cbdc/infrastructure/adapter/in/web/CBDCController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/cbdc/digital-dirham/transfer/{transferId}/status",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/cbdc/infrastructure/adapter/in/web/CBDCController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/cbdc/digital-dirham/transfer/{transferId}",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/cbdc/infrastructure/adapter/in/web/CBDCController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/cbdc/digital-dirham/mint",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/cbdc/infrastructure/adapter/in/web/CBDCController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/cbdc/digital-dirham/burn",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/cbdc/infrastructure/adapter/in/web/CBDCController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/cbdc/digital-dirham/wallet/{walletId}/freeze",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/cbdc/infrastructure/adapter/in/web/CBDCController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/cbdc/digital-dirham/wallet/{walletId}/unfreeze",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/cbdc/infrastructure/adapter/in/web/CBDCController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/cbdc/digital-dirham/wallet/{walletId}/transactions",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/cbdc/infrastructure/adapter/in/web/CBDCController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/cbdc/islamic-finance-transfer",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/cbdc/infrastructure/adapter/in/web/CBDCController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/cbdc/transfer/{transferId}/sharia-compliance",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/cbdc/infrastructure/adapter/in/web/CBDCController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/cbdc/network/status",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/cbdc/infrastructure/adapter/in/web/CBDCController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/cbdc/mint-transaction/{transactionId}",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/cbdc/infrastructure/adapter/in/web/CBDCController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/cbdc/burn-transaction/{transactionId}",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/cbdc/infrastructure/adapter/in/web/CBDCController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/islamic-finance/murabaha",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/islamicfinance/infrastructure/adapter/in/web/IslamicFinanceController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/islamic-finance/murabaha/{financingId}",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/islamicfinance/infrastructure/adapter/in/web/IslamicFinanceController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/islamic-finance/murabaha/{financingId}/approve",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/islamicfinance/infrastructure/adapter/in/web/IslamicFinanceController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/islamic-finance/musharakah",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/islamicfinance/infrastructure/adapter/in/web/IslamicFinanceController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/islamic-finance/musharakah/{partnershipId}",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/islamicfinance/infrastructure/adapter/in/web/IslamicFinanceController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/islamic-finance/ijarah",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/islamicfinance/infrastructure/adapter/in/web/IslamicFinanceController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/islamic-finance/ijarah/{leaseId}",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/islamicfinance/infrastructure/adapter/in/web/IslamicFinanceController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/islamic-finance/products",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/islamicfinance/infrastructure/adapter/in/web/IslamicFinanceController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/islamic-finance/murabaha/{financingId}/payment-schedule",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/islamicfinance/infrastructure/adapter/in/web/IslamicFinanceController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/islamic-finance/musharakah/{partnershipId}/contribution",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/islamicfinance/infrastructure/adapter/in/web/IslamicFinanceController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/islamic-finance/ijarah/{leaseId}/rental-payment",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/islamicfinance/infrastructure/adapter/in/web/IslamicFinanceController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/islamic-finance/ijarah/{leaseId}/payment-history",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/islamicfinance/infrastructure/adapter/in/web/IslamicFinanceController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/islamic-finance/compliance/validate",
+   "file": "amanahfi-platform/src/main/java/com/amanahfi/platform/islamicfinance/infrastructure/adapter/in/web/IslamicFinanceController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/actuator/health",
+   "file": "temp-src/main/java/com/bank/loanmanagement/TestApplication.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/loans/{loanId}/installments",
+   "file": "temp-src/main/java/com/bank/loanmanagement/TestApplication.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/loans/{loanId}/pay",
+   "file": "temp-src/main/java/com/bank/loanmanagement/TestApplication.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/ai/fraud/analyze",
+   "file": "temp-src/main/java/com/bank/loanmanagement/TestApplication.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/api/ai/recommendations/loans",
+   "file": "temp-src/main/java/com/bank/loanmanagement/TestApplication.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/api/ai/health",
+   "file": "temp-src/main/java/com/bank/loanmanagement/TestApplication.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/customers/{customerId}/events",
+   "file": "customer-context/customer-infrastructure/src/main/java/com/bank/customer/infrastructure/web/enhanced/CustomerApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/customers/{customerId}/metrics",
+   "file": "customer-context/customer-infrastructure/src/main/java/com/bank/customer/infrastructure/web/enhanced/CustomerApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "openapi",
+   "name": "Banking Metadata Enrichment Service API",
+   "file": "api/openapi/banking-metadata-service.yaml",
+   "spec": "api/openapi/banking-metadata-service.yaml",
+   "version": "0.1.0",
+   "paths": 4,
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "openapi",
+   "name": "Business Financial Data Service API",
+   "file": "api/openapi/business-financial-data-service.yaml",
+   "spec": "api/openapi/business-financial-data-service.yaml",
+   "version": "0.1.0",
+   "paths": 3,
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "openapi",
+   "name": "Payment Context Service API",
+   "file": "api/openapi/payment-context.yaml",
+   "spec": "api/openapi/payment-context.yaml",
+   "version": "1.0.0",
+   "paths": 6,
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "openapi",
+   "name": "Consent and Authorization Service API",
+   "file": "api/openapi/consent-authorization-service.yaml",
+   "spec": "api/openapi/consent-authorization-service.yaml",
+   "version": "0.1.0",
+   "paths": 4,
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "openapi",
+   "name": "Open Finance Context Service API",
+   "file": "api/openapi/open-finance-context.yaml",
+   "spec": "api/openapi/open-finance-context.yaml",
+   "version": "0.1.0",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "openapi",
+   "name": "Loan Context Service API",
+   "file": "api/openapi/loan-context.yaml",
+   "spec": "api/openapi/loan-context.yaml",
+   "version": "1.0.0",
+   "paths": 7,
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "openapi",
+   "name": "Personal Financial Data Service API",
+   "file": "api/openapi/personal-financial-data-service.yaml",
+   "spec": "api/openapi/personal-financial-data-service.yaml",
+   "version": "0.1.0",
+   "paths": 7,
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "openapi",
+   "name": "Compliance Context Service API",
+   "file": "api/openapi/compliance-context.yaml",
+   "spec": "api/openapi/compliance-context.yaml",
+   "version": "1.0.0",
+   "paths": 2,
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "openapi",
+   "name": "Open Products Catalog Service API",
+   "file": "api/openapi/open-products-service.yaml",
+   "spec": "api/openapi/open-products-service.yaml",
+   "version": "0.1.0",
+   "paths": 1,
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "openapi",
+   "name": "Customer Context Service API",
+   "file": "api/openapi/customer-context.yaml",
+   "spec": "api/openapi/customer-context.yaml",
+   "version": "1.0.0",
+   "paths": 5,
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "openapi",
+   "name": "Risk Context Service API",
+   "file": "api/openapi/risk-context.yaml",
+   "spec": "api/openapi/risk-context.yaml",
+   "version": "1.0.0",
+   "paths": 2,
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "openapi",
+   "name": "ATM Directory Service API",
+   "file": "api/openapi/atm-directory-service.yaml",
+   "spec": "api/openapi/atm-directory-service.yaml",
+   "version": "0.1.0",
+   "paths": 1,
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "openapi",
+   "name": "Confirmation of Payee Verification Service API",
+   "file": "api/openapi/confirmation-of-payee-service.yaml",
+   "spec": "api/openapi/confirmation-of-payee-service.yaml",
+   "version": "0.1.0",
+   "paths": 1,
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/payments/{paymentId}",
+   "file": "payment-context/payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/PaymentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/payments/{paymentId}/confirm",
+   "file": "payment-context/payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/PaymentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/payments/{paymentId}/fail",
+   "file": "payment-context/payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/PaymentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/payments/{paymentId}/cancel",
+   "file": "payment-context/payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/PaymentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/payments/{paymentId}/refund",
+   "file": "payment-context/payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/PaymentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/payments",
+   "file": "payment-context/payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/PaymentController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/api/v1/payments/{paymentId}/cancel",
+   "file": "payment-context/payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/enhanced/PaymentApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/payments/{paymentId}/retry",
+   "file": "payment-context/payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/enhanced/PaymentApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/payments/{paymentId}/events",
+   "file": "payment-context/payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/enhanced/PaymentApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/payments/{paymentId}/receipt",
+   "file": "payment-context/payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/enhanced/PaymentApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/payments/{paymentId}/fraud-analysis",
+   "file": "payment-context/payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/enhanced/PaymentApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/payments/{paymentId}/compliance",
+   "file": "payment-context/payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/enhanced/PaymentApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/payments",
+   "file": "payment-context/payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/enhanced/PaymentApiController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/risk/assess",
+   "file": "risk-context/risk-infrastructure/src/main/java/com/bank/risk/infrastructure/web/RiskController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/risk/assessments/{transactionId}",
+   "file": "risk-context/risk-infrastructure/src/main/java/com/bank/risk/infrastructure/web/RiskController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/compliance/screen",
+   "file": "compliance-context/compliance-infrastructure/src/main/java/com/bank/compliance/infrastructure/web/ComplianceController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/compliance/screenings/{transactionId}",
+   "file": "compliance-context/compliance-infrastructure/src/main/java/com/bank/compliance/infrastructure/web/ComplianceController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "openapi",
+   "name": "Internal JWT Lifecycle Service",
+   "file": "services/openfinance-consent-authorization-service/src/main/resources/openapi/internal-jwt-lifecycle-service.yaml",
+   "spec": "services/openfinance-consent-authorization-service/src/main/resources/openapi/internal-jwt-lifecycle-service.yaml",
+   "version": "1.0.0",
+   "paths": 5,
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/internal/v1/system/secrets/{secretKey}",
+   "file": "services/openfinance-consent-authorization-service/src/main/java/com/enterprise/openfinance/consentauthorization/jwtlifecycle/infrastructure/rest/InternalSystemSecretController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/internal/v1/system/secrets",
+   "file": "services/openfinance-consent-authorization-service/src/main/java/com/enterprise/openfinance/consentauthorization/jwtlifecycle/infrastructure/rest/InternalSystemSecretController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/internal/v1/authenticate",
+   "file": "services/openfinance-consent-authorization-service/src/main/java/com/enterprise/openfinance/consentauthorization/jwtlifecycle/infrastructure/rest/InternalJwtLifecycleController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/internal/v1/logout",
+   "file": "services/openfinance-consent-authorization-service/src/main/java/com/enterprise/openfinance/consentauthorization/jwtlifecycle/infrastructure/rest/InternalJwtLifecycleController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/internal/v1/business",
+   "file": "services/openfinance-consent-authorization-service/src/main/java/com/enterprise/openfinance/consentauthorization/jwtlifecycle/infrastructure/rest/InternalJwtLifecycleController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/oauth2/authorize",
+   "file": "services/openfinance-consent-authorization-service/src/main/java/com/enterprise/openfinance/consentauthorization/infrastructure/rest/PkceAuthorizationController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/oauth2/token",
+   "file": "services/openfinance-consent-authorization-service/src/main/java/com/enterprise/openfinance/consentauthorization/infrastructure/rest/PkceAuthorizationController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "openapi",
+   "name": "Enterprise Banking Loan Management API",
+   "file": "src/main/resources/openapi/enterprise-banking-api.yaml",
+   "spec": "src/main/resources/openapi/enterprise-banking-api.yaml",
+   "version": "2.1.0",
+   "paths": 2,
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/federation/status",
+   "file": "src/main/java/com/bank/monitoring/federation/controller/CrossRegionMonitoringController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/federation/metrics",
+   "file": "src/main/java/com/bank/monitoring/federation/controller/CrossRegionMonitoringController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/federation/alerts/correlate",
+   "file": "src/main/java/com/bank/monitoring/federation/controller/CrossRegionMonitoringController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/federation/disaster-recovery/status",
+   "file": "src/main/java/com/bank/monitoring/federation/controller/CrossRegionMonitoringController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/federation/disaster-recovery/failover",
+   "file": "src/main/java/com/bank/monitoring/federation/controller/CrossRegionMonitoringController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/federation/dashboard",
+   "file": "src/main/java/com/bank/monitoring/federation/controller/CrossRegionMonitoringController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/federation/compliance/status",
+   "file": "src/main/java/com/bank/monitoring/federation/controller/CrossRegionMonitoringController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/federation/analytics/performance",
+   "file": "src/main/java/com/bank/monitoring/federation/controller/CrossRegionMonitoringController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/dashboard/portfolio-overview",
+   "file": "src/main/java/com/loanmanagement/analytics/DashboardController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/dashboard/risk-distribution",
+   "file": "src/main/java/com/loanmanagement/analytics/DashboardController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/dashboard/credit-utilization",
+   "file": "src/main/java/com/loanmanagement/analytics/DashboardController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/dashboard/high-risk-customers",
+   "file": "src/main/java/com/loanmanagement/analytics/DashboardController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/dashboard/credit-limit-recommendations",
+   "file": "src/main/java/com/loanmanagement/analytics/DashboardController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/dashboard/concentration-risk",
+   "file": "src/main/java/com/loanmanagement/analytics/DashboardController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/dashboard/stress-test/{scenarioName}",
+   "file": "src/main/java/com/loanmanagement/analytics/DashboardController.java",
+   "squad": "elms",
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  }
+ ],
+ "integrations": [
+  {
+   "repo": "enhanced-loan-management",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "docker-compose.yml",
+    "gradle/builds/build-native.gradle",
+    "gradle/builds/build-simple.gradle"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "Redis",
+   "kind": "platform-dependency",
+   "category": "cache",
+   "direction": "outbound",
+   "protocol": "redis",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "docker-compose.yml",
+    "gradle/builds/build-native.gradle",
+    "src/main/resources/application.properties"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "Kafka",
+   "kind": "platform-dependency",
+   "category": "messaging",
+   "direction": "both",
+   "protocol": "kafka",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "docker-compose.yml",
+    "src/main/resources/application.properties"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "Keycloak/OIDC",
+   "kind": "platform-dependency",
+   "category": "identity",
+   "direction": "outbound",
+   "protocol": "oidc",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "docker-compose.yml",
+    "src/main/resources/application.properties"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "OpenAI",
+   "kind": "platform-dependency",
+   "category": "ai-llm",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "Spring AI/LangChain",
+   "kind": "platform-dependency",
+   "category": "ai-llm",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "Prometheus/OpenTelemetry",
+   "kind": "platform-dependency",
+   "category": "observability",
+   "direction": "outbound",
+   "protocol": "http",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "docker-compose.yml",
+    "gradle/builds/build-native.gradle",
+    "k8s/argocd/application.yaml",
+    "src/main/resources/application.properties"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "Elasticsearch/OpenSearch",
+   "kind": "platform-dependency",
+   "category": "search",
+   "direction": "outbound",
+   "protocol": "http",
+   "owner": "unknown",
+   "evidence": [
+    "docker-compose.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "api.openai.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "docker/compose/docker-compose.enhanced-enterprise.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "keycloak.banking.enterprise.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "security/service-architecture/service-mesh-config.yaml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "fapi.banking.enterprise.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "security/service-architecture/service-mesh-config.yaml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "acme-v02.api.letsencrypt.org",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "k8s/istio/security/security-certificates.yaml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "charts.bitnami.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "k8s/argocd/application.yaml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "prometheus-community.github.io",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "k8s/argocd/application.yaml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "grafana.github.io",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "k8s/argocd/application.yaml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "keycloak.enterprisebank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "k8s/envoy/envoy-gateway-deployment.yaml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "wiki.enterprisebank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "k8s/sidecar/sidecar-monitoring.yaml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "hooks.slack.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "k8s/sidecar/sidecar-monitoring.yaml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "auth.loanmanagement.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/application-keycloak.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "api.loanmanagement.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/application-keycloak.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "app.loanmanagement.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/application-keycloak.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "admin.loanmanagement.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/application-keycloak.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "sit-auth.bank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/application-sit.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "sit-frontend.bank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/application-sit.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "customer-service.sit",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/application-sit.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "loan-service.sit",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/application-sit.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "payment-service.sit",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/application-sit.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "discovery-service.sit",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/application-sit.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "dev-auth.bank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/application-dev.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "backup-auth.loanmanagement.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/application-signature.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "uat-auth.bank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/application-uat.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "uat-frontend.bank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/application-uat.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "customer-service.uat",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/application-uat.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "loan-service.uat",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/application-uat.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "payment-service.uat",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/application-uat.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "discovery-service.uat",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/application-uat.yml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "dev.enterprisebank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/openapi/enterprise-banking-api.yaml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "enterprisebank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/openapi/enterprise-banking-api.yaml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "api.enterprisebank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/openapi/enterprise-banking-api.yaml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "staging-api.enterprisebank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/openapi/enterprise-banking-api.yaml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "auth.enterprisebank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/resources/openapi/enterprise-banking-api.yaml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "api.enterprise-banking.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/java/com/bank/infrastructure/resilience/exception/GlobalExceptionHandler.java"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "api.bank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/java/com/loanmanagement/security/keycloak/dpop/DPoPClientLibrary.java"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enhanced-loan-management",
+   "target": "api.credit-bureau.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/java/com/loanmanagement/shared/application/service/ExternalCreditCheckService.java"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "amanahfi-platform/api-gateway/build.gradle",
+    "amanahfi-platform/build.gradle",
+    "build.gradle",
+    "buildSrc/build.gradle",
+    "buildSrc/src/main/groovy/banking-spring-conventions.gradle"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "Prometheus/OpenTelemetry",
+   "kind": "platform-dependency",
+   "category": "observability",
+   "direction": "outbound",
+   "protocol": "http",
+   "owner": "unknown",
+   "evidence": [
+    "amanahfi-platform/build.gradle",
+    "amanahfi-platform/event-streaming/build.gradle",
+    "build.gradle",
+    "buildSrc/src/main/groovy/banking-domain-conventions.gradle",
+    "buildSrc/src/main/groovy/banking-spring-conventions.gradle"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "Redis",
+   "kind": "platform-dependency",
+   "category": "cache",
+   "direction": "outbound",
+   "protocol": "redis",
+   "owner": "unknown",
+   "evidence": [
+    "amanahfi-platform/api-gateway/build.gradle",
+    "amanahfi-platform/build.gradle",
+    "amanahfi-platform/infrastructure/build.gradle",
+    "buildSrc/src/main/groovy/banking-spring-conventions.gradle",
+    "docker-compose.yml"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "Kafka",
+   "kind": "platform-dependency",
+   "category": "messaging",
+   "direction": "both",
+   "protocol": "kafka",
+   "owner": "unknown",
+   "evidence": [
+    "amanahfi-platform/build.gradle",
+    "amanahfi-platform/event-streaming/build.gradle",
+    "amanahfi-platform/infrastructure/build.gradle",
+    "buildSrc/build.gradle",
+    "buildSrc/src/main/groovy/banking-spring-conventions.gradle"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "Keycloak/OIDC",
+   "kind": "platform-dependency",
+   "category": "identity",
+   "direction": "outbound",
+   "protocol": "oidc",
+   "owner": "unknown",
+   "evidence": [
+    "amanahfi-platform/api-gateway/build.gradle",
+    "buildSrc/src/main/groovy/banking-security-conventions.gradle",
+    "buildSrc/src/main/groovy/banking-spring-conventions.gradle",
+    "docker-compose.yml",
+    "open-finance-context/open-finance-infrastructure/build.gradle"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "MongoDB",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "mongodb",
+   "owner": "unknown",
+   "evidence": [
+    "common/common-test/build.gradle",
+    "open-finance-context/open-finance-infrastructure/build.gradle",
+    "services/openfinance-banking-metadata-service/build.gradle",
+    "services/openfinance-banking-metadata-service/src/main/resources/application.yml",
+    "services/openfinance-business-financial-data-service/build.gradle"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "OpenAI",
+   "kind": "platform-dependency",
+   "category": "ai-llm",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "unknown",
+   "evidence": [
+    "tools/python-tools/pyproject.toml"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "RabbitMQ/AMQP",
+   "kind": "platform-dependency",
+   "category": "messaging",
+   "direction": "both",
+   "protocol": "amqp",
+   "owner": "unknown",
+   "evidence": [
+    "buildSrc/src/main/groovy/banking-spring-conventions.gradle"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "auth.bank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "archive/backup-code/backup-src/security/FAPIJwtTokenProvider.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "mtls-auth.bank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "archive/backup-code/backup-src/security/FAPIAuthenticationController.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "api.openai.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "config/application-nlp.yml"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "keycloak.banking.enterprise.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "security/service-architecture/service-mesh-config.yaml"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "fapi.banking.enterprise.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "security/service-architecture/service-mesh-config.yaml"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "acme-v02.api.letsencrypt.org",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "k8s/istio/security/security-certificates.yaml"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "keycloak.enterprisebank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "k8s/envoy/envoy-gateway-deployment.yaml"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "wiki.enterprisebank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "k8s/sidecar/sidecar-monitoring.yaml"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "hooks.slack.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "k8s/sidecar/sidecar-monitoring.yaml"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "api.sandbox.openfinance.ae",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "api/openapi/payment-context.yaml"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "api.frauddetection.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "payment-context/payment-infrastructure/src/main/java/com/bank/payment/infrastructure/fraud/external/ExternalFraudDetectionClient.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "backup.frauddetection.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "payment-context/payment-infrastructure/src/main/java/com/bank/payment/infrastructure/fraud/external/ExternalFraudDetectionClient.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "api.enterprise-banking.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/java/com/bank/infrastructure/resilience/exception/GlobalExceptionHandler.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "api.bank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/java/com/loanmanagement/security/keycloak/dpop/DPoPClientLibrary.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "api.credit-bureau.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/java/com/loanmanagement/shared/application/service/ExternalCreditCheckService.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-6",
+    "DOM-7",
+    "DOM-8",
+    "DOM-9",
+    "DOM-3",
+    "DOM-10",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "topic:openfinance.command.payment-execution.v1",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "inbound",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/paymentinitiation/infrastructure/messaging/PaymentExecutionCommandListener.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "topic:banking.customer.events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "shared-infrastructure/src/main/java/com/bank/infrastructure/eventsourcing/EventStreamPublisher.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "topic:banking.loan.events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "shared-infrastructure/src/main/java/com/bank/infrastructure/eventsourcing/EventStreamPublisher.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "topic:banking.payment.events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "shared-infrastructure/src/main/java/com/bank/infrastructure/eventsourcing/EventStreamPublisher.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "topic:amanahfi.islamic.events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "shared-infrastructure/src/main/java/com/bank/infrastructure/eventsourcing/EventStreamPublisher.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "topic:banking.audit.events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "shared-infrastructure/src/main/java/com/bank/infrastructure/eventsourcing/EventStreamPublisher.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "topic:customer-events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "shared-infrastructure/src/main/java/com/bank/infrastructure/event/EventStreamingService.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "topic:loan-events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "shared-infrastructure/src/main/java/com/bank/infrastructure/event/EventStreamingService.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "topic:payment-events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "shared-infrastructure/src/main/java/com/bank/infrastructure/event/EventStreamingService.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "topic:compliance-events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "shared-infrastructure/src/main/java/com/bank/infrastructure/event/EventStreamingService.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "topic:system-events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "shared-infrastructure/src/main/java/com/bank/infrastructure/event/EventStreamingService.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "topic:masrufi.events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "masrufi-framework/src/main/java/com/masrufi/framework/MasrufiFrameworkProperties.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "topic:evt.ln.loan.disbursed.v1",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "inbound",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "customer-context/customer-infrastructure/src/main/java/com/bank/customer/infrastructure/messaging/CustomerCrossContextEventConsumer.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "topic:evt.ln.loan.fully-paid.v1",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "inbound",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "customer-context/customer-infrastructure/src/main/java/com/bank/customer/infrastructure/messaging/CustomerCrossContextEventConsumer.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "enterprise-loan-management-system",
+   "target": "topic:evt.pay.payment.failed.v1",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "inbound",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "customer-context/customer-infrastructure/src/main/java/com/bank/customer/infrastructure/messaging/CustomerCrossContextEventConsumer.java"
+   ],
+   "domain": "Lending; Open Finance; Payments (monolith)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "(çoklu)",
+   "target": "product:masrufi",
+   "kind": "product-dependency",
+   "category": "internal-product",
+   "direction": "outbound",
+   "protocol": "name-ref",
+   "owner": "masrufi",
+   "strength": "kod/CI/yapılandırma atfı",
+   "repoPairs": [
+    "enterprise-loan-management-system -> MasruFi_Framework"
+   ],
+   "repoPairCount": 1,
+   "hits": 2,
+   "evidence": [
+    "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+    "open-finance-context/open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java"
+   ],
+   "domain": "unknown",
+   "kaneoCards": []
+  },
+  {
+   "repo": "(çoklu)",
+   "target": "product:fintechbankx-platform",
+   "kind": "product-dependency",
+   "category": "internal-product",
+   "direction": "outbound",
+   "protocol": "url-ref",
+   "owner": "fintechbankx-platform",
+   "strength": "yalnız doküman atfı",
+   "repoPairs": [
+    "enterprise-loan-management-system -> fintechbankx-customer-profile-kyc-core",
+    "enterprise-loan-management-system -> fintechbankx-governance-api-contracts-asyncapi-catalog",
+    "enterprise-loan-management-system -> fintechbankx-governance-api-contracts-openapi-catalog",
+    "enterprise-loan-management-system -> fintechbankx-governance-api-contracts-schema-registry",
+    "enterprise-loan-management-system -> fintechbankx-governance-architecture-enablement-adr-runbooks",
+    "enterprise-loan-management-system -> fintechbankx-governance-architecture-enablement-enterprise-architecture",
+    "enterprise-loan-management-system -> fintechbankx-lendingpayments-loan-lifecycle-core",
+    "enterprise-loan-management-system -> fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+    "enterprise-loan-management-system -> fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+    "enterprise-loan-management-system -> fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+    "enterprise-loan-management-system -> fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+    "enterprise-loan-management-system -> fintechbankx-openfinance-consent-auth-service",
+    "enterprise-loan-management-system -> fintechbankx-openfinance-corporate-data-business-financial",
+    "enterprise-loan-management-system -> fintechbankx-openfinance-open-data-atm-directory",
+    "enterprise-loan-management-system -> fintechbankx-openfinance-open-data-products-catalog",
+    "enterprise-loan-management-system -> fintechbankx-openfinance-payee-metadata-banking-metadata",
+    "enterprise-loan-management-system -> fintechbankx-openfinance-payee-metadata-payee-verification",
+    "enterprise-loan-management-system -> fintechbankx-openfinance-retail-data-personal-financial",
+    "enterprise-loan-management-system -> fintechbankx-platform-delivery-iac-cicd-templates",
+    "enterprise-loan-management-system -> fintechbankx-platform-delivery-iac-terraform-modules"
+   ],
+   "repoPairCount": 26,
+   "hits": 81,
+   "evidence": [
+    "url:docs/enterprisearchitecture/architecture-design/FIGMA_FIGJAM_REGISTRY.md",
+    "url:docs/enterprisearchitecture/implementation-development/MICROSERVICES_TRANSFORMATION_TASK_LIST.md",
+    "url:docs/enterprisearchitecture/implementation-development/transformation/outputs/CELL_ARCHITECTURE_REPO_UPDATE_STATUS_2026-03-24.md"
+   ],
+   "domain": "unknown",
+   "kaneoCards": []
+  }
+ ],
+ "mcpServers": [
+  {
+   "id": "mcp-elms",
+   "name": "agent-squads-mcp-elms-agent-1",
+   "agent": "elms-agent",
+   "scope": "squad",
+   "transport": "streamable-http",
+   "endpoint": "http://127.0.0.1:7112/mcp",
+   "port": 7112,
+   "health": "up",
+   "server": "kaneo-mcp",
+   "version": "0.1.14",
+   "protocolVersion": "2025-03-26",
+   "tools": [
+    "whoami",
+    "list_workspaces",
+    "list_projects",
+    "get_project",
+    "create_project",
+    "update_project",
+    "list_tasks",
+    "get_task",
+    "get_task_by_ticket_id",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "list_task_comments",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "list_workspace_labels",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "get_task_relations",
+    "delete_task_relation",
+    "delete_label",
+    "list_workspace_members",
+    "search",
+    "list_project_columns",
+    "list_project_custom_fields",
+    "get_task_custom_field_values",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "list_task_time_entries",
+    "get_time_entry",
+    "create_time_entry",
+    "update_time_entry",
+    "list_task_activity",
+    "list_notifications"
+   ],
+   "writeTools": [
+    "create_project",
+    "update_project",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "delete_task_relation",
+    "delete_label",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "create_time_entry",
+    "update_time_entry"
+   ],
+   "gatewayPath": "/mcp/elms",
+   "lastProbe": "2026-12-03T09:41:42+03:00"
+  }
+ ],
+ "gateway": {
+  "registryApi": "/registry/elms",
+  "mcpRoutes": [
+   "/mcp/elms"
+  ]
+ },
+ "updatedAt": "2026-12-03T09:41:42+03:00",
+ "counts": {
+  "apis": 266,
+  "apiByType": {
+   "openapi": 17,
+   "rest": 249
+  },
+  "integrations": 84,
+  "integrationByKind": {
+   "platform-dependency": 16,
+   "external-system": 51,
+   "event-channel": 15,
+   "product-dependency": 2
+  },
+  "mcpServers": 1,
+  "repositories": 3,
+  "repositoriesExisting": 3
+ }
+}

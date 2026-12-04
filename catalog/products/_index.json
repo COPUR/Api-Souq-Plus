@@ -1,0 +1,348 @@
+{
+ "generatedAt": "2026-12-03T09:43:50+03:00",
+ "gateway": {
+  "proxy": "http://127.0.0.1:8800",
+  "status": "http://127.0.0.1:8802/status",
+  "metrics": "http://127.0.0.1:8802/metrics",
+  "admin": "kapalı (admin_listen off)",
+  "image": "kong:3.9 (Kong Gateway OSS, Apache-2.0)",
+  "mode": "DB-less declarative"
+ },
+ "totals": {
+  "products": 12,
+  "apis": 771,
+  "integrations": 329,
+  "mcpServers": 23
+ },
+ "productGraph": [
+  {
+   "from": "daily-ev-news",
+   "to": "daily-news-agent",
+   "strength": "kod/CI/yapılandırma atfı",
+   "pairs": 1
+  },
+  {
+   "from": "elms",
+   "to": "masrufi",
+   "strength": "kod/CI/yapılandırma atfı",
+   "pairs": 1
+  },
+  {
+   "from": "elms",
+   "to": "fintechbankx-platform",
+   "strength": "yalnız doküman atfı",
+   "pairs": 26
+  },
+  {
+   "from": "ev-pnc-consent",
+   "to": "ev-pnc-platform",
+   "strength": "kod/CI/yapılandırma atfı",
+   "pairs": 78
+  },
+  {
+   "from": "ev-pnc-platform",
+   "to": "ev-pnc-consent",
+   "strength": "kod/CI/yapılandırma atfı",
+   "pairs": 16
+  },
+  {
+   "from": "fintechbankx-platform",
+   "to": "elms",
+   "strength": "kod/CI/yapılandırma atfı",
+   "pairs": 26
+  },
+  {
+   "from": "fintechbankx-platform",
+   "to": "masrufi",
+   "strength": "kod/CI/yapılandırma atfı",
+   "pairs": 4
+  },
+  {
+   "from": "masrufi",
+   "to": "elms",
+   "strength": "yalnız doküman atfı",
+   "pairs": 1
+  },
+  {
+   "from": "opf-agentive-platform",
+   "to": "xbank-agentive-framework",
+   "strength": "kod/CI/yapılandırma atfı",
+   "pairs": 1
+  },
+  {
+   "from": "redbank-agentive-framework",
+   "to": "xbank-agentive-framework",
+   "strength": "kod/CI/yapılandırma atfı",
+   "pairs": 1
+  }
+ ],
+ "products": [
+  {
+   "id": "copur-portfolio",
+   "name": "COPUR Portfolio",
+   "workspace": "COPUR Portfolio & EA Observability",
+   "nfrClass": "deneysel",
+   "counts": {
+    "apis": 0,
+    "apiByType": {},
+    "integrations": 0,
+    "integrationByKind": {},
+    "mcpServers": 1,
+    "repositories": 2,
+    "repositoriesExisting": 2
+   },
+   "href": "/registry/copur-portfolio"
+  },
+  {
+   "id": "daily-ev-news",
+   "name": "Daily EV News",
+   "workspace": "Daily News Intelligence",
+   "nfrClass": "standart",
+   "counts": {
+    "apis": 139,
+    "apiByType": {
+     "rest": 138,
+     "openapi": 1
+    },
+    "integrations": 60,
+    "integrationByKind": {
+     "platform-dependency": 10,
+     "external-system": 38,
+     "event-channel": 11,
+     "product-dependency": 1
+    },
+    "mcpServers": 1,
+    "repositories": 2,
+    "repositoriesExisting": 2
+   },
+   "href": "/registry/daily-ev-news"
+  },
+  {
+   "id": "daily-news-agent",
+   "name": "Daily News Agent",
+   "workspace": "Daily News Intelligence",
+   "nfrClass": "standart",
+   "counts": {
+    "apis": 47,
+    "apiByType": {
+     "openapi": 2,
+     "rest": 45
+    },
+    "integrations": 8,
+    "integrationByKind": {
+     "platform-dependency": 1,
+     "external-system": 7
+    },
+    "mcpServers": 1,
+    "repositories": 2,
+    "repositoriesExisting": 2
+   },
+   "href": "/registry/daily-news-agent"
+  },
+  {
+   "id": "ea-observer",
+   "name": "EA Observer",
+   "workspace": "COPUR Portfolio & EA Observability",
+   "nfrClass": "deneysel",
+   "counts": {
+    "apis": 1,
+    "apiByType": {
+     "rest": 1
+    },
+    "integrations": 0,
+    "integrationByKind": {},
+    "mcpServers": 1,
+    "repositories": 1,
+    "repositoriesExisting": 1
+   },
+   "href": "/registry/ea-observer"
+  },
+  {
+   "id": "elms",
+   "name": "Enterprise Loan Management System (ELMS)",
+   "workspace": "FinTechBankX Banking",
+   "nfrClass": "kritik",
+   "counts": {
+    "apis": 266,
+    "apiByType": {
+     "openapi": 17,
+     "rest": 249
+    },
+    "integrations": 84,
+    "integrationByKind": {
+     "platform-dependency": 16,
+     "external-system": 51,
+     "event-channel": 15,
+     "product-dependency": 2
+    },
+    "mcpServers": 1,
+    "repositories": 3,
+    "repositoriesExisting": 3
+   },
+   "href": "/registry/elms"
+  },
+  {
+   "id": "ev-pnc-consent",
+   "name": "EV PnC Consent",
+   "workspace": "EV PnC Tribe",
+   "nfrClass": "kritik",
+   "counts": {
+    "apis": 31,
+    "apiByType": {
+     "asyncapi": 1,
+     "openapi": 1,
+     "rest": 29
+    },
+    "integrations": 25,
+    "integrationByKind": {
+     "external-system": 1,
+     "event-channel": 23,
+     "product-dependency": 1
+    },
+    "mcpServers": 1,
+    "repositories": 9,
+    "repositoriesExisting": 6
+   },
+   "href": "/registry/ev-pnc-consent"
+  },
+  {
+   "id": "ev-pnc-platform",
+   "name": "EV PnC Platform",
+   "workspace": "EV PnC Tribe",
+   "nfrClass": "kritik",
+   "counts": {
+    "apis": 45,
+    "apiByType": {
+     "openapi": 8,
+     "asyncapi": 4,
+     "rest": 33
+    },
+    "integrations": 19,
+    "integrationByKind": {
+     "external-system": 12,
+     "platform-dependency": 4,
+     "event-channel": 2,
+     "product-dependency": 1
+    },
+    "mcpServers": 7,
+    "repositories": 21,
+    "repositoriesExisting": 14
+   },
+   "href": "/registry/ev-pnc-platform"
+  },
+  {
+   "id": "fintechbankx-platform",
+   "name": "FinTechBankX Platform",
+   "workspace": "FinTechBankX Banking",
+   "nfrClass": "kritik",
+   "counts": {
+    "apis": 178,
+    "apiByType": {
+     "openapi": 29,
+     "rest": 149
+    },
+    "integrations": 56,
+    "integrationByKind": {
+     "platform-dependency": 37,
+     "external-system": 16,
+     "event-channel": 1,
+     "product-dependency": 2
+    },
+    "mcpServers": 1,
+    "repositories": 32,
+    "repositoriesExisting": 32
+   },
+   "href": "/registry/fintechbankx-platform"
+  },
+  {
+   "id": "masrufi",
+   "name": "MasruFi Framework",
+   "workspace": "FinTechBankX Banking",
+   "nfrClass": "kritik",
+   "counts": {
+    "apis": 1,
+    "apiByType": {
+     "openapi": 1
+    },
+    "integrations": 7,
+    "integrationByKind": {
+     "platform-dependency": 2,
+     "external-system": 4,
+     "product-dependency": 1
+    },
+    "mcpServers": 1,
+    "repositories": 1,
+    "repositoriesExisting": 1
+   },
+   "href": "/registry/masrufi"
+  },
+  {
+   "id": "opf-agentive-platform",
+   "name": "OPF Agentive Open Finance Platform",
+   "workspace": "Agentive Enterprise Architecture",
+   "nfrClass": "kritik",
+   "counts": {
+    "apis": 39,
+    "apiByType": {
+     "rest": 37,
+     "openapi": 2
+    },
+    "integrations": 32,
+    "integrationByKind": {
+     "platform-dependency": 21,
+     "external-system": 3,
+     "event-channel": 7,
+     "product-dependency": 1
+    },
+    "mcpServers": 1,
+    "repositories": 3,
+    "repositoriesExisting": 3
+   },
+   "href": "/registry/opf-agentive-platform"
+  },
+  {
+   "id": "redbank-agentive-framework",
+   "name": "RedBank Agentive Framework (TypeScript)",
+   "workspace": "Agentive Enterprise Architecture",
+   "nfrClass": "standart",
+   "counts": {
+    "apis": 20,
+    "apiByType": {
+     "rest": 20
+    },
+    "integrations": 17,
+    "integrationByKind": {
+     "platform-dependency": 2,
+     "external-system": 5,
+     "event-channel": 9,
+     "product-dependency": 1
+    },
+    "mcpServers": 1,
+    "repositories": 2,
+    "repositoriesExisting": 2
+   },
+   "href": "/registry/redbank-agentive-framework"
+  },
+  {
+   "id": "xbank-agentive-framework",
+   "name": "X_Bank Agentive Architecture Framework (Java)",
+   "workspace": "Agentive Enterprise Architecture",
+   "nfrClass": "standart",
+   "counts": {
+    "apis": 4,
+    "apiByType": {
+     "rest": 4
+    },
+    "integrations": 21,
+    "integrationByKind": {
+     "platform-dependency": 18,
+     "event-channel": 3
+    },
+    "mcpServers": 1,
+    "repositories": 3,
+    "repositoriesExisting": 3
+   },
+   "href": "/registry/xbank-agentive-framework"
+  }
+ ]
+}

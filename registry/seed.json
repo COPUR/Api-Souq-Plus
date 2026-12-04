@@ -1,0 +1,29 @@
+{
+ "_note": "Ürün tanımları. Kaynak: Kaneo ürün/domain kartları + ~/kaneo-pm-work/estate/copur-domain-map.csv. Elle düzenlenebilir alanlar: nfrClass, lifecycle, environment, owner. build_registry.py keşif alanlarını yeniler, bu alanları korur.",
+ "workspaces": [
+  {"slug":"ev-pnc","name":"EV PnC Tribe","id":"MjZBRLwv4FQa7jCsowZJmJByHUNP6V6X","estateFamily":"EV Charging (e-Mobility Plug&Charge)","cicd":{"agent":"cicd-agent","port":7100},
+   "products":[
+    {"slug":"ev-pnc-platform","name":"EV PnC Platform","estateProduct":"EV PnC Platform","repoRule":"prd:EV_PNC_","squads":["navigation","roaming","telemetry","platform","invoicing","payments","security"],"nfrClass":"kritik","lifecycle":"development"},
+    {"slug":"ev-pnc-consent","name":"EV PnC Consent","estateProduct":"EV PnC Consent","repoRule":"prd:EV_PnC_Consent_","squads":["consent"],"nfrClass":"kritik","lifecycle":"development"}]},
+  {"slug":"fintechbankx","name":"FinTechBankX Banking","id":"WRGb0oXOhC03sraPs6qAGytC22bBW2W6","estateFamily":"FinTechBankX Banking","cicd":{"agent":"cicd-fintechbankx-agent","port":7110},
+   "products":[
+    {"slug":"fintechbankx-platform","name":"FinTechBankX Platform","estateProduct":"FinTechBankX Platform","squads":["fbx"],"nfrClass":"kritik","lifecycle":"development"},
+    {"slug":"elms","name":"Enterprise Loan Management System (ELMS)","estateProduct":"Enterprise Loan Management System (ELMS)","squads":["elms"],"nfrClass":"kritik","lifecycle":"development"},
+    {"slug":"masrufi","name":"MasruFi Framework","estateProduct":"MasruFi Framework","squads":["msf"],"nfrClass":"kritik","lifecycle":"development"}]},
+  {"slug":"agentive-ea","name":"Agentive Enterprise Architecture","id":"Ozr8P1SdmnIfNyDc9eD12OnevPNSEZ20","estateFamily":"Agentive Enterprise Architecture","cicd":{"agent":"cicd-agentive-agent","port":7114},
+   "products":[
+    {"slug":"xbank-agentive-framework","name":"X_Bank Agentive Architecture Framework (Java)","estateProduct":"X_Bank Agentive Architecture Framework (Java)","squads":["xbf"],"nfrClass":"standart","lifecycle":"development"},
+    {"slug":"redbank-agentive-framework","name":"RedBank Agentive Framework (TypeScript)","estateProduct":"RedBank Agentive Framework (TypeScript)","squads":["rbf"],"nfrClass":"standart","lifecycle":"development"},
+    {"slug":"opf-agentive-platform","name":"OPF Agentive Open Finance Platform","estateProduct":"OPF Agentive Open Finance Platform","squads":["opf"],"nfrClass":"kritik","lifecycle":"development"}]},
+  {"slug":"daily-news","name":"Daily News Intelligence","id":"cWAponugM4pdsuAQteXTFE0HmWb7Ii64","estateFamily":"Daily News Intelligence","cicd":{"agent":"cicd-dailynews-agent","port":7118},
+   "products":[
+    {"slug":"daily-ev-news","name":"Daily EV News","estateProduct":"Daily EV News","squads":["den"],"nfrClass":"standart","lifecycle":"production-like"},
+    {"slug":"daily-news-agent","name":"Daily News Agent","estateProduct":"Daily News Agent","squads":["dna"],"nfrClass":"standart","lifecycle":"development"}]},
+  {"slug":"copur-portfolio","name":"COPUR Portfolio & EA Observability","id":"KaVXnxptiDNl8u2FHNLNhCad7Ot28184","estateFamily":"COPUR Portfolio & EA Observability","cicd":{"agent":"cicd-portfolio-agent","port":7121},
+   "products":[
+    {"slug":"copur-portfolio","name":"COPUR Portfolio","estateProduct":"COPUR Portfolio","squads":["prt"],"nfrClass":"deneysel","lifecycle":"development"},
+    {"slug":"ea-observer","name":"EA Observer","estateProduct":"EA Observer","squads":["eao"],"nfrClass":"deneysel","lifecycle":"development"}]}
+ ],
+ "mcpPorts": {"cicd":7100,"navigation":7101,"consent":7102,"roaming":7103,"telemetry":7104,"platform":7105,"invoicing":7106,"payments":7107,"security":7108,
+  "cicd-fintechbankx":7110,"fbx":7111,"elms":7112,"msf":7113,"cicd-agentive":7114,"xbf":7115,"rbf":7116,"opf":7117,"cicd-dailynews":7118,"den":7119,"dna":7120,"cicd-portfolio":7121,"prt":7122,"eao":7123}
+}

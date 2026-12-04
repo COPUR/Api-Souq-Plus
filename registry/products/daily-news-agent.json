@@ -1,0 +1,874 @@
+{
+ "id": "daily-news-agent",
+ "name": "Daily News Agent",
+ "workspace": {
+  "id": "daily-news",
+  "name": "Daily News Intelligence",
+  "kaneoWorkspaceId": "cWAponugM4pdsuAQteXTFE0HmWb7Ii64"
+ },
+ "owner": {
+  "tribe": "Daily News Intelligence",
+  "squads": [
+   "dna"
+  ]
+ },
+ "lifecycle": "development",
+ "environment": "local (Mac, Docker Desktop)",
+ "nfrClass": "standart",
+ "kaneo": {
+  "productCards": [],
+  "domainCards": [
+   {
+    "status": "in-progress",
+    "taskId": "gmgr689lu6cmzppn1qo87wxj",
+    "ticket": "DOM-1",
+    "title": "News Aggregation"
+   },
+   {
+    "status": "to-do",
+    "taskId": "gj0s99ykrgy98tn7mk1uo2u4",
+    "ticket": "DOM-2",
+    "title": "Persistence (MongoDB 8)"
+   },
+   {
+    "status": "to-do",
+    "taskId": "uspw78j9zcc2rkgebn4lwskx",
+    "ticket": "DOM-3",
+    "title": "Dashboard UI"
+   }
+  ],
+  "noProductBoard": true
+ },
+ "repositories": [
+  {
+   "name": "daily-news-agent",
+   "github": "https://github.com/COPUR/daily-news-agent",
+   "exists": true,
+   "language": "TypeScript",
+   "domain": "News Aggregation (core API)",
+   "placementConfidence": "medium",
+   "squad": "dna",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-2",
+      "taskId": "gj0s99ykrgy98tn7mk1uo2u4",
+      "title": "Persistence (MongoDB 8)",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-3",
+      "taskId": "uspw78j9zcc2rkgebn4lwskx",
+      "title": "Dashboard UI",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "gmgr689lu6cmzppn1qo87wxj",
+      "title": "News Aggregation",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "5b81b77",
+    "filesScanned": 41
+   }
+  },
+  {
+   "name": "dashboard-service",
+   "github": "https://github.com/COPUR/dashboard-service",
+   "exists": true,
+   "language": "JavaScript",
+   "domain": "Dashboard UI",
+   "placementConfidence": "high",
+   "squad": "dna",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-3",
+      "taskId": "uspw78j9zcc2rkgebn4lwskx",
+      "title": "Dashboard UI",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "gmgr689lu6cmzppn1qo87wxj",
+      "title": "News Aggregation",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "e6e0487",
+    "filesScanned": 10
+   }
+  }
+ ],
+ "apis": [
+  {
+   "repo": "daily-news-agent",
+   "type": "openapi",
+   "name": "Keycloak Gateway AAA",
+   "file": "docs/openapi/keycloak-gateway-aaa.yaml",
+   "spec": "docs/openapi/keycloak-gateway-aaa.yaml",
+   "version": "1.0.0",
+   "paths": 3,
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "openapi",
+   "name": "Internal JWT Lifecycle Service",
+   "file": "docs/openapi/internal-jwt-lifecycle.yaml",
+   "spec": "docs/openapi/internal-jwt-lifecycle.yaml",
+   "version": "1.1.0",
+   "paths": 3,
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/health",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/auth/config",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/aaa/me",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/aaa/policies",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/authenticate",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/logout",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/business",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/health/verbose",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/system/config",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/system/config/:key",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/system/secrets",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/system/secrets/:key",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "DELETE",
+   "path": "/system/secrets/:key",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/sources",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/sources/health",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/sources",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/sources/:sourceId",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/sources/:sourceId/toggle",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "DELETE",
+   "path": "/sources/:sourceId",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/articles/page",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "PATCH",
+   "path": "/articles/:articleId/status",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/clusters/:clusterId",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/pipeline/run",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/pipeline/run/async",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/pipeline/runs/page",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/pipeline/runs/:runId/logs/page",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/system/logs/recent",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/system/metrics",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/system/recovery",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/posts/latest",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/posts/:postDate",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/newsletter/documents/latest",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/newsletter/documents/page",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/newsletter/documents/:documentId",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/newsletter/documents/:documentId/versions",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/save-draft",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/refine",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/authorize",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/post-to-x",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/manual-posted",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/delete",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "POST",
+   "path": "/newsletter/documents/:documentId/rollback",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "daily-news-agent",
+   "type": "rest",
+   "method": "GET",
+   "path": "/stats",
+   "file": "src/routes/api.ts",
+   "squad": "dna",
+   "domain": "News Aggregation (core API)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "dashboard-service",
+   "type": "rest",
+   "method": "GET",
+   "path": "/health",
+   "file": "src/server.ts",
+   "squad": "dna",
+   "domain": "Dashboard UI",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "dashboard-service",
+   "type": "rest",
+   "method": "GET",
+   "path": "/",
+   "file": "src/server.ts",
+   "squad": "dna",
+   "domain": "Dashboard UI",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  }
+ ],
+ "integrations": [
+  {
+   "repo": "daily-news-agent",
+   "target": "OpenAI",
+   "kind": "platform-dependency",
+   "category": "ai-llm",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "unknown",
+   "evidence": [
+    "package.json"
+   ],
+   "domain": "News Aggregation (core API)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-news-agent",
+   "target": "api.x.ai",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/config/env.ts"
+   ],
+   "domain": "News Aggregation (core API)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-news-agent",
+   "target": "google.serper.dev",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/config/env.ts"
+   ],
+   "domain": "News Aggregation (core API)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-news-agent",
+   "target": "api.openai.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/routes/api.ts"
+   ],
+   "domain": "News Aggregation (core API)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-news-agent",
+   "target": "huggingface.co",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/routes/api.ts"
+   ],
+   "domain": "News Aggregation (core API)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-news-agent",
+   "target": "api.twitter.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/routes/api.ts"
+   ],
+   "domain": "News Aggregation (core API)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-news-agent",
+   "target": "x.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/services/xPublisher.ts"
+   ],
+   "domain": "News Aggregation (core API)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "daily-news-agent",
+   "target": "router.huggingface.co",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/services/huggingface.ts"
+   ],
+   "domain": "News Aggregation (core API)",
+   "kaneoCards": [
+    "DOM-2",
+    "DOM-3",
+    "DOM-1"
+   ]
+  }
+ ],
+ "mcpServers": [
+  {
+   "id": "mcp-dna",
+   "name": "agent-squads-mcp-dna-agent-1",
+   "agent": "dna-agent",
+   "scope": "squad",
+   "transport": "streamable-http",
+   "endpoint": "http://127.0.0.1:7120/mcp",
+   "port": 7120,
+   "health": "up",
+   "server": "kaneo-mcp",
+   "version": "0.1.14",
+   "protocolVersion": "2025-03-26",
+   "tools": [
+    "whoami",
+    "list_workspaces",
+    "list_projects",
+    "get_project",
+    "create_project",
+    "update_project",
+    "list_tasks",
+    "get_task",
+    "get_task_by_ticket_id",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "list_task_comments",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "list_workspace_labels",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "get_task_relations",
+    "delete_task_relation",
+    "delete_label",
+    "list_workspace_members",
+    "search",
+    "list_project_columns",
+    "list_project_custom_fields",
+    "get_task_custom_field_values",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "list_task_time_entries",
+    "get_time_entry",
+    "create_time_entry",
+    "update_time_entry",
+    "list_task_activity",
+    "list_notifications"
+   ],
+   "writeTools": [
+    "create_project",
+    "update_project",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "delete_task_relation",
+    "delete_label",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "create_time_entry",
+    "update_time_entry"
+   ],
+   "gatewayPath": "/mcp/dna",
+   "lastProbe": "2026-12-03T09:41:42+03:00"
+  }
+ ],
+ "gateway": {
+  "registryApi": "/registry/daily-news-agent",
+  "mcpRoutes": [
+   "/mcp/dna"
+  ]
+ },
+ "updatedAt": "2026-12-03T09:41:42+03:00"
+}

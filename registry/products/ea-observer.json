@@ -1,0 +1,163 @@
+{
+ "id": "ea-observer",
+ "name": "EA Observer",
+ "workspace": {
+  "id": "copur-portfolio",
+  "name": "COPUR Portfolio & EA Observability",
+  "kaneoWorkspaceId": "KaVXnxptiDNl8u2FHNLNhCad7Ot28184"
+ },
+ "owner": {
+  "tribe": "COPUR Portfolio & EA Observability",
+  "squads": [
+   "eao"
+  ]
+ },
+ "lifecycle": "development",
+ "environment": "local (Mac, Docker Desktop)",
+ "nfrClass": "deneysel",
+ "kaneo": {
+  "productCards": [],
+  "domainCards": [
+   {
+    "status": "in-progress",
+    "taskId": "qmwvfpeswb1ftalwcqc39zzy",
+    "ticket": "DOM-1",
+    "title": "Portfolio & EA Observability"
+   }
+  ],
+  "noProductBoard": true
+ },
+ "repositories": [
+  {
+   "name": "enterprise-architecture-observer",
+   "github": "https://github.com/COPUR/enterprise-architecture-observer",
+   "exists": true,
+   "language": "Go",
+   "domain": "Portfolio Observability (TOGAF ADM / guardrails)",
+   "placementConfidence": "medium",
+   "squad": "eao",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-1",
+      "taskId": "qmwvfpeswb1ftalwcqc39zzy",
+      "title": "Portfolio & EA Observability",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "yerel kopya",
+    "sha": "f5787e4",
+    "filesScanned": 10
+   }
+  }
+ ],
+ "apis": [
+  {
+   "repo": "enterprise-architecture-observer",
+   "type": "rest",
+   "method": "ANY",
+   "path": "/",
+   "file": "internal/web/web.go",
+   "squad": "eao",
+   "domain": "Portfolio Observability (TOGAF ADM / guardrails)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  }
+ ],
+ "integrations": [],
+ "mcpServers": [
+  {
+   "id": "mcp-eao",
+   "name": "agent-squads-mcp-eao-agent-1",
+   "agent": "eao-agent",
+   "scope": "squad",
+   "transport": "streamable-http",
+   "endpoint": "http://127.0.0.1:7123/mcp",
+   "port": 7123,
+   "health": "up",
+   "server": "kaneo-mcp",
+   "version": "0.1.14",
+   "protocolVersion": "2025-03-26",
+   "tools": [
+    "whoami",
+    "list_workspaces",
+    "list_projects",
+    "get_project",
+    "create_project",
+    "update_project",
+    "list_tasks",
+    "get_task",
+    "get_task_by_ticket_id",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "list_task_comments",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "list_workspace_labels",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "get_task_relations",
+    "delete_task_relation",
+    "delete_label",
+    "list_workspace_members",
+    "search",
+    "list_project_columns",
+    "list_project_custom_fields",
+    "get_task_custom_field_values",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "list_task_time_entries",
+    "get_time_entry",
+    "create_time_entry",
+    "update_time_entry",
+    "list_task_activity",
+    "list_notifications"
+   ],
+   "writeTools": [
+    "create_project",
+    "update_project",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "delete_task_relation",
+    "delete_label",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "create_time_entry",
+    "update_time_entry"
+   ],
+   "gatewayPath": "/mcp/eao",
+   "lastProbe": "2026-12-03T09:41:42+03:00"
+  }
+ ],
+ "gateway": {
+  "registryApi": "/registry/ea-observer",
+  "mcpRoutes": [
+   "/mcp/eao"
+  ]
+ },
+ "updatedAt": "2026-12-03T09:41:42+03:00"
+}

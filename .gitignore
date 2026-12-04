@@ -1,0 +1,30 @@
+# Sırlar ve üretilen gizli dosyalar asla depoya girmez
+.secrets/
+gateway/generated/
+gateway/logs/
+# Tarama önbellekleri (yeniden üretilebilir)
+.scan-cache/
+tools/.cache-kaneo/
+reports/*.json
+reports/*.log
+reports/state.json
+*.log
+catalog/status.json
+reports/sync-latest.md
+
+# Extra ignore rules added for the GitHub initial commit (source folder unchanged)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa
+id_ed25519
+.kai.json
+**/*nvd*key*
+*.credentials
+credentials.json
+.DS_Store

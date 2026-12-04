@@ -1,0 +1,4351 @@
+{
+ "id": "fintechbankx-platform",
+ "name": "FinTechBankX Platform",
+ "workspace": {
+  "id": "fintechbankx",
+  "name": "FinTechBankX Banking",
+  "kaneoWorkspaceId": "WRGb0oXOhC03sraPs6qAGytC22bBW2W6"
+ },
+ "owner": {
+  "tribe": "FinTechBankX Banking",
+  "squads": [
+   "fbx"
+  ]
+ },
+ "lifecycle": "development",
+ "environment": "local (Mac, Docker Desktop)",
+ "nfrClass": "kritik",
+ "kaneo": {
+  "productCards": [],
+  "domainCards": [
+   {
+    "status": "in-progress",
+    "taskId": "fudbw5oh3fsvlbktpot7uz4k",
+    "ticket": "DOM-10",
+    "title": "Islamic Finance"
+   },
+   {
+    "status": "in-progress",
+    "taskId": "huqo7bse0bxg30a3dod7mv2h",
+    "ticket": "DOM-3",
+    "title": "Open Finance"
+   },
+   {
+    "status": "in-progress",
+    "taskId": "jhg7azi358lc5gxqmxobj43k",
+    "ticket": "DOM-11",
+    "title": "Core Banking (Accounts/Ledger)"
+   },
+   {
+    "status": "in-review",
+    "taskId": "vum2fhkn27c9tprpm3otgvbn",
+    "ticket": "DOM-1",
+    "title": "Lending"
+   },
+   {
+    "status": "in-review",
+    "taskId": "wug7r7546r3t1rkw8ut3vjrp",
+    "ticket": "DOM-2",
+    "title": "Process Orchestration (BPO)"
+   },
+   {
+    "status": "to-do",
+    "taskId": "crwqmussnk2sgmqjc1prqtph",
+    "ticket": "DOM-9",
+    "title": "Risk & Compliance"
+   },
+   {
+    "status": "to-do",
+    "taskId": "f2q0h0bbmvnp390nwh07m9gm",
+    "ticket": "DOM-6",
+    "title": "API Contracts Governance"
+   },
+   {
+    "status": "to-do",
+    "taskId": "je1zoazgwh2tccgsnjf5bjwv",
+    "ticket": "DOM-8",
+    "title": "Platform Infrastructure"
+   },
+   {
+    "status": "to-do",
+    "taskId": "ksf4lsil6o4a9a2h2tf57jux",
+    "ticket": "DOM-5",
+    "title": "Customer & KYC"
+   },
+   {
+    "status": "to-do",
+    "taskId": "mzdqudbi7ndw16arqlw5n7m2",
+    "ticket": "DOM-4",
+    "title": "Payments"
+   },
+   {
+    "status": "to-do",
+    "taskId": "nvg21z3eksenis7i98xtxhi6",
+    "ticket": "DOM-7",
+    "title": "Architecture & Governance"
+   }
+  ],
+  "noProductBoard": true
+ },
+ "repositories": [
+  {
+   "name": "demo-camunda-k8s",
+   "github": "https://github.com/COPUR/demo-camunda-k8s",
+   "exists": true,
+   "language": "Java",
+   "domain": "Process Orchestration (BPO) demo",
+   "placementConfidence": "low",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-2",
+      "taskId": "wug7r7546r3t1rkw8ut3vjrp",
+      "title": "Process Orchestration (BPO)",
+      "status": "in-review"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "2e78bd0",
+    "filesScanned": 50
+   }
+  },
+  {
+   "name": "fintechbankx-customer-profile-kyc-core",
+   "github": "https://github.com/COPUR/fintechbankx-customer-profile-kyc-core",
+   "exists": true,
+   "language": "Java",
+   "domain": "Customer & KYC",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-4",
+      "taskId": "mzdqudbi7ndw16arqlw5n7m2",
+      "title": "Payments",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-5",
+      "taskId": "ksf4lsil6o4a9a2h2tf57jux",
+      "title": "Customer & KYC",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-7",
+      "taskId": "nvg21z3eksenis7i98xtxhi6",
+      "title": "Architecture & Governance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-3",
+      "taskId": "huqo7bse0bxg30a3dod7mv2h",
+      "title": "Open Finance",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "vum2fhkn27c9tprpm3otgvbn",
+      "title": "Lending",
+      "status": "in-review"
+     },
+     {
+      "ticket": "DOM-2",
+      "taskId": "wug7r7546r3t1rkw8ut3vjrp",
+      "title": "Process Orchestration (BPO)",
+      "status": "in-review"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "48a8522",
+    "filesScanned": 26
+   }
+  },
+  {
+   "name": "fintechbankx-governance-api-contracts-asyncapi-catalog",
+   "github": "https://github.com/COPUR/fintechbankx-governance-api-contracts-asyncapi-catalog",
+   "exists": true,
+   "language": "unknown",
+   "domain": "API Contracts Governance",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-4",
+      "taskId": "mzdqudbi7ndw16arqlw5n7m2",
+      "title": "Payments",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-6",
+      "taskId": "f2q0h0bbmvnp390nwh07m9gm",
+      "title": "API Contracts Governance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-7",
+      "taskId": "nvg21z3eksenis7i98xtxhi6",
+      "title": "Architecture & Governance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-3",
+      "taskId": "huqo7bse0bxg30a3dod7mv2h",
+      "title": "Open Finance",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "vum2fhkn27c9tprpm3otgvbn",
+      "title": "Lending",
+      "status": "in-review"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "23be039",
+    "filesScanned": 1
+   }
+  },
+  {
+   "name": "fintechbankx-governance-api-contracts-openapi-catalog",
+   "github": "https://github.com/COPUR/fintechbankx-governance-api-contracts-openapi-catalog",
+   "exists": true,
+   "language": "Shell",
+   "domain": "API Contracts Governance",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-4",
+      "taskId": "mzdqudbi7ndw16arqlw5n7m2",
+      "title": "Payments",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-6",
+      "taskId": "f2q0h0bbmvnp390nwh07m9gm",
+      "title": "API Contracts Governance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-7",
+      "taskId": "nvg21z3eksenis7i98xtxhi6",
+      "title": "Architecture & Governance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-3",
+      "taskId": "huqo7bse0bxg30a3dod7mv2h",
+      "title": "Open Finance",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "vum2fhkn27c9tprpm3otgvbn",
+      "title": "Lending",
+      "status": "in-review"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "615c8d6",
+    "filesScanned": 14
+   }
+  },
+  {
+   "name": "fintechbankx-governance-api-contracts-schema-registry",
+   "github": "https://github.com/COPUR/fintechbankx-governance-api-contracts-schema-registry",
+   "exists": true,
+   "language": "PLpgSQL",
+   "domain": "API Contracts Governance",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-4",
+      "taskId": "mzdqudbi7ndw16arqlw5n7m2",
+      "title": "Payments",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-6",
+      "taskId": "f2q0h0bbmvnp390nwh07m9gm",
+      "title": "API Contracts Governance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-7",
+      "taskId": "nvg21z3eksenis7i98xtxhi6",
+      "title": "Architecture & Governance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-3",
+      "taskId": "huqo7bse0bxg30a3dod7mv2h",
+      "title": "Open Finance",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "vum2fhkn27c9tprpm3otgvbn",
+      "title": "Lending",
+      "status": "in-review"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "192edda",
+    "filesScanned": 1
+   }
+  },
+  {
+   "name": "fintechbankx-governance-architecture-enablement-adr-runbooks",
+   "github": "https://github.com/COPUR/fintechbankx-governance-architecture-enablement-adr-runbooks",
+   "exists": true,
+   "language": "unknown",
+   "domain": "Architecture & Governance",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-4",
+      "taskId": "mzdqudbi7ndw16arqlw5n7m2",
+      "title": "Payments",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-7",
+      "taskId": "nvg21z3eksenis7i98xtxhi6",
+      "title": "Architecture & Governance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-3",
+      "taskId": "huqo7bse0bxg30a3dod7mv2h",
+      "title": "Open Finance",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "vum2fhkn27c9tprpm3otgvbn",
+      "title": "Lending",
+      "status": "in-review"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "b21b945",
+    "filesScanned": 1
+   }
+  },
+  {
+   "name": "fintechbankx-governance-architecture-enablement-enterprise-architecture",
+   "github": "https://github.com/COPUR/fintechbankx-governance-architecture-enablement-enterprise-architecture",
+   "exists": true,
+   "language": "Python",
+   "domain": "Architecture & Governance",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-4",
+      "taskId": "mzdqudbi7ndw16arqlw5n7m2",
+      "title": "Payments",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-5",
+      "taskId": "ksf4lsil6o4a9a2h2tf57jux",
+      "title": "Customer & KYC",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-6",
+      "taskId": "f2q0h0bbmvnp390nwh07m9gm",
+      "title": "API Contracts Governance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-7",
+      "taskId": "nvg21z3eksenis7i98xtxhi6",
+      "title": "Architecture & Governance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-8",
+      "taskId": "je1zoazgwh2tccgsnjf5bjwv",
+      "title": "Platform Infrastructure",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-9",
+      "taskId": "crwqmussnk2sgmqjc1prqtph",
+      "title": "Risk & Compliance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-3",
+      "taskId": "huqo7bse0bxg30a3dod7mv2h",
+      "title": "Open Finance",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "vum2fhkn27c9tprpm3otgvbn",
+      "title": "Lending",
+      "status": "in-review"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "edbecc1",
+    "filesScanned": 2
+   }
+  },
+  {
+   "name": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "github": "https://github.com/COPUR/fintechbankx-lendingpayments-loan-lifecycle-core",
+   "exists": true,
+   "language": "Java",
+   "domain": "Lending",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-1",
+      "taskId": "vum2fhkn27c9tprpm3otgvbn",
+      "title": "Lending",
+      "status": "in-review"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "2c7b05a",
+    "filesScanned": 55
+   }
+  },
+  {
+   "name": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "github": "https://github.com/COPUR/fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "exists": true,
+   "language": "Java",
+   "domain": "Payments",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-4",
+      "taskId": "mzdqudbi7ndw16arqlw5n7m2",
+      "title": "Payments",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-10",
+      "taskId": "fudbw5oh3fsvlbktpot7uz4k",
+      "title": "Islamic Finance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "1c8301d",
+    "filesScanned": 105
+   }
+  },
+  {
+   "name": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "github": "https://github.com/COPUR/fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "exists": true,
+   "language": "Java",
+   "domain": "Payments",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-4",
+      "taskId": "mzdqudbi7ndw16arqlw5n7m2",
+      "title": "Payments",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-2",
+      "taskId": "wug7r7546r3t1rkw8ut3vjrp",
+      "title": "Process Orchestration (BPO)",
+      "status": "in-review"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "18f2352",
+    "filesScanned": 77
+   }
+  },
+  {
+   "name": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "github": "https://github.com/COPUR/fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "exists": true,
+   "language": "Java",
+   "domain": "Payments",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-4",
+      "taskId": "mzdqudbi7ndw16arqlw5n7m2",
+      "title": "Payments",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-10",
+      "taskId": "fudbw5oh3fsvlbktpot7uz4k",
+      "title": "Islamic Finance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "9d35116",
+    "filesScanned": 102
+   }
+  },
+  {
+   "name": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "github": "https://github.com/COPUR/fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "exists": true,
+   "language": "Java",
+   "domain": "Payments",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-4",
+      "taskId": "mzdqudbi7ndw16arqlw5n7m2",
+      "title": "Payments",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-10",
+      "taskId": "fudbw5oh3fsvlbktpot7uz4k",
+      "title": "Islamic Finance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "yerel kopya",
+    "sha": "00d8207",
+    "filesScanned": 119
+   }
+  },
+  {
+   "name": "fintechbankx-openfinance-consent-auth-service",
+   "github": "https://github.com/COPUR/fintechbankx-openfinance-consent-auth-service",
+   "exists": true,
+   "language": "Java",
+   "domain": "Open Finance",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-3",
+      "taskId": "huqo7bse0bxg30a3dod7mv2h",
+      "title": "Open Finance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "84cb79d",
+    "filesScanned": 76
+   }
+  },
+  {
+   "name": "fintechbankx-openfinance-corporate-data-business-financial",
+   "github": "https://github.com/COPUR/fintechbankx-openfinance-corporate-data-business-financial",
+   "exists": true,
+   "language": "Java",
+   "domain": "Open Finance",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-3",
+      "taskId": "huqo7bse0bxg30a3dod7mv2h",
+      "title": "Open Finance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "5cd64b4",
+    "filesScanned": 63
+   }
+  },
+  {
+   "name": "fintechbankx-openfinance-open-data-atm-directory",
+   "github": "https://github.com/COPUR/fintechbankx-openfinance-open-data-atm-directory",
+   "exists": true,
+   "language": "Java",
+   "domain": "Open Finance",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-3",
+      "taskId": "huqo7bse0bxg30a3dod7mv2h",
+      "title": "Open Finance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "62816d7",
+    "filesScanned": 22
+   }
+  },
+  {
+   "name": "fintechbankx-openfinance-open-data-products-catalog",
+   "github": "https://github.com/COPUR/fintechbankx-openfinance-open-data-products-catalog",
+   "exists": true,
+   "language": "Java",
+   "domain": "Open Finance",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-3",
+      "taskId": "huqo7bse0bxg30a3dod7mv2h",
+      "title": "Open Finance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "d4a6bac",
+    "filesScanned": 22
+   }
+  },
+  {
+   "name": "fintechbankx-openfinance-payee-metadata-banking-metadata",
+   "github": "https://github.com/COPUR/fintechbankx-openfinance-payee-metadata-banking-metadata",
+   "exists": true,
+   "language": "Java",
+   "domain": "Open Finance",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-3",
+      "taskId": "huqo7bse0bxg30a3dod7mv2h",
+      "title": "Open Finance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "c68d89e",
+    "filesScanned": 69
+   }
+  },
+  {
+   "name": "fintechbankx-openfinance-payee-metadata-payee-verification",
+   "github": "https://github.com/COPUR/fintechbankx-openfinance-payee-metadata-payee-verification",
+   "exists": true,
+   "language": "Java",
+   "domain": "Open Finance",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-3",
+      "taskId": "huqo7bse0bxg30a3dod7mv2h",
+      "title": "Open Finance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "fa0b260",
+    "filesScanned": 30
+   }
+  },
+  {
+   "name": "fintechbankx-openfinance-retail-data-personal-financial",
+   "github": "https://github.com/COPUR/fintechbankx-openfinance-retail-data-personal-financial",
+   "exists": true,
+   "language": "Java",
+   "domain": "Open Finance",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-3",
+      "taskId": "huqo7bse0bxg30a3dod7mv2h",
+      "title": "Open Finance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "7fadd33",
+    "filesScanned": 62
+   }
+  },
+  {
+   "name": "fintechbankx-platform-delivery-iac-cicd-templates",
+   "github": "https://github.com/COPUR/fintechbankx-platform-delivery-iac-cicd-templates",
+   "exists": true,
+   "language": "JavaScript",
+   "domain": "Platform Infrastructure",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-5",
+      "taskId": "ksf4lsil6o4a9a2h2tf57jux",
+      "title": "Customer & KYC",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-8",
+      "taskId": "je1zoazgwh2tccgsnjf5bjwv",
+      "title": "Platform Infrastructure",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-9",
+      "taskId": "crwqmussnk2sgmqjc1prqtph",
+      "title": "Risk & Compliance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-2",
+      "taskId": "wug7r7546r3t1rkw8ut3vjrp",
+      "title": "Process Orchestration (BPO)",
+      "status": "in-review"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "50a8888",
+    "filesScanned": 51
+   }
+  },
+  {
+   "name": "fintechbankx-platform-delivery-iac-terraform-modules",
+   "github": "https://github.com/COPUR/fintechbankx-platform-delivery-iac-terraform-modules",
+   "exists": true,
+   "language": "HCL",
+   "domain": "Platform Infrastructure",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-8",
+      "taskId": "je1zoazgwh2tccgsnjf5bjwv",
+      "title": "Platform Infrastructure",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-11",
+      "taskId": "jhg7azi358lc5gxqmxobj43k",
+      "title": "Core Banking (Accounts/Ledger)",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "d2eab3a",
+    "filesScanned": 115
+   }
+  },
+  {
+   "name": "fintechbankx-platform-event-streaming-kafka",
+   "github": "https://github.com/COPUR/fintechbankx-platform-event-streaming-kafka",
+   "exists": true,
+   "language": "JavaScript",
+   "domain": "Platform Infrastructure",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-5",
+      "taskId": "ksf4lsil6o4a9a2h2tf57jux",
+      "title": "Customer & KYC",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-8",
+      "taskId": "je1zoazgwh2tccgsnjf5bjwv",
+      "title": "Platform Infrastructure",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-9",
+      "taskId": "crwqmussnk2sgmqjc1prqtph",
+      "title": "Risk & Compliance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-11",
+      "taskId": "jhg7azi358lc5gxqmxobj43k",
+      "title": "Core Banking (Accounts/Ledger)",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "d01ef40",
+    "filesScanned": 29
+   }
+  },
+  {
+   "name": "fintechbankx-platform-identity-iam-keycloak-ldap",
+   "github": "https://github.com/COPUR/fintechbankx-platform-identity-iam-keycloak-ldap",
+   "exists": true,
+   "language": "JavaScript",
+   "domain": "Platform Infrastructure",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-8",
+      "taskId": "je1zoazgwh2tccgsnjf5bjwv",
+      "title": "Platform Infrastructure",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-11",
+      "taskId": "jhg7azi358lc5gxqmxobj43k",
+      "title": "Core Banking (Accounts/Ledger)",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "160fa19",
+    "filesScanned": 54
+   }
+  },
+  {
+   "name": "fintechbankx-platform-mesh-security-service-mesh",
+   "github": "https://github.com/COPUR/fintechbankx-platform-mesh-security-service-mesh",
+   "exists": true,
+   "language": "JavaScript",
+   "domain": "Platform Infrastructure",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-5",
+      "taskId": "ksf4lsil6o4a9a2h2tf57jux",
+      "title": "Customer & KYC",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-8",
+      "taskId": "je1zoazgwh2tccgsnjf5bjwv",
+      "title": "Platform Infrastructure",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-9",
+      "taskId": "crwqmussnk2sgmqjc1prqtph",
+      "title": "Risk & Compliance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-11",
+      "taskId": "jhg7azi358lc5gxqmxobj43k",
+      "title": "Core Banking (Accounts/Ledger)",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-2",
+      "taskId": "wug7r7546r3t1rkw8ut3vjrp",
+      "title": "Process Orchestration (BPO)",
+      "status": "in-review"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "aec268f",
+    "filesScanned": 65
+   }
+  },
+  {
+   "name": "fintechbankx-platform-observability-sre-operations",
+   "github": "https://github.com/COPUR/fintechbankx-platform-observability-sre-operations",
+   "exists": true,
+   "language": "Python",
+   "domain": "Platform Infrastructure",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-8",
+      "taskId": "je1zoazgwh2tccgsnjf5bjwv",
+      "title": "Platform Infrastructure",
+      "status": "to-do"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "24b0cdc",
+    "filesScanned": 79
+   }
+  },
+  {
+   "name": "fintechbankx-riskcompliance-compliance-evidence-core",
+   "github": "https://github.com/COPUR/fintechbankx-riskcompliance-compliance-evidence-core",
+   "exists": true,
+   "language": "Java",
+   "domain": "Risk & Compliance",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-9",
+      "taskId": "crwqmussnk2sgmqjc1prqtph",
+      "title": "Risk & Compliance",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-2",
+      "taskId": "wug7r7546r3t1rkw8ut3vjrp",
+      "title": "Process Orchestration (BPO)",
+      "status": "in-review"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "a34236f",
+    "filesScanned": 19
+   }
+  },
+  {
+   "name": "fintechbankx-riskcompliance-risk-decisioning-core",
+   "github": "https://github.com/COPUR/fintechbankx-riskcompliance-risk-decisioning-core",
+   "exists": true,
+   "language": "Java",
+   "domain": "Risk & Compliance",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-9",
+      "taskId": "crwqmussnk2sgmqjc1prqtph",
+      "title": "Risk & Compliance",
+      "status": "to-do"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "f48f755",
+    "filesScanned": 19
+   }
+  },
+  {
+   "name": "neo-fintechbankx-bpo-process-orchestration",
+   "github": "https://github.com/COPUR/neo-fintechbankx-bpo-process-orchestration",
+   "exists": true,
+   "language": "Java",
+   "domain": "Process Orchestration (BPO)",
+   "placementConfidence": "high",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-5",
+      "taskId": "ksf4lsil6o4a9a2h2tf57jux",
+      "title": "Customer & KYC",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-11",
+      "taskId": "jhg7azi358lc5gxqmxobj43k",
+      "title": "Core Banking (Accounts/Ledger)",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-2",
+      "taskId": "wug7r7546r3t1rkw8ut3vjrp",
+      "title": "Process Orchestration (BPO)",
+      "status": "in-review"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "5228d30",
+    "filesScanned": 161
+   }
+  },
+  {
+   "name": "neo-fintechbankx-corebanking-accounts-ledger-service",
+   "github": "https://github.com/COPUR/neo-fintechbankx-corebanking-accounts-ledger-service",
+   "exists": true,
+   "language": "unknown",
+   "domain": "Core Banking (Accounts/Ledger)",
+   "placementConfidence": "medium",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-11",
+      "taskId": "jhg7azi358lc5gxqmxobj43k",
+      "title": "Core Banking (Accounts/Ledger)",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-2",
+      "taskId": "wug7r7546r3t1rkw8ut3vjrp",
+      "title": "Process Orchestration (BPO)",
+      "status": "in-review"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "a4e0732",
+    "filesScanned": 0
+   }
+  },
+  {
+   "name": "neo-fintechbankx-islamicfinance-financing-service",
+   "github": "https://github.com/COPUR/neo-fintechbankx-islamicfinance-financing-service",
+   "exists": true,
+   "language": "unknown",
+   "domain": "Islamic Finance",
+   "placementConfidence": "medium",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-10",
+      "taskId": "fudbw5oh3fsvlbktpot7uz4k",
+      "title": "Islamic Finance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "492f5a7",
+    "filesScanned": 0
+   }
+  },
+  {
+   "name": "neo-fintechbankx-openfinance-fx-quotes-service",
+   "github": "https://github.com/COPUR/neo-fintechbankx-openfinance-fx-quotes-service",
+   "exists": true,
+   "language": "unknown",
+   "domain": "Open Finance",
+   "placementConfidence": "medium",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-3",
+      "taskId": "huqo7bse0bxg30a3dod7mv2h",
+      "title": "Open Finance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "73e04c7",
+    "filesScanned": 0
+   }
+  },
+  {
+   "name": "neo-fintechbankx-openfinance-insurance-data-quotes",
+   "github": "https://github.com/COPUR/neo-fintechbankx-openfinance-insurance-data-quotes",
+   "exists": true,
+   "language": "unknown",
+   "domain": "Open Finance",
+   "placementConfidence": "medium",
+   "squad": "fbx",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-3",
+      "taskId": "huqo7bse0bxg30a3dod7mv2h",
+      "title": "Open Finance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "f470d4a",
+    "filesScanned": 0
+   }
+  }
+ ],
+ "apis": [
+  {
+   "repo": "fintechbankx-customer-profile-kyc-core",
+   "type": "openapi",
+   "name": "Customer Context Service API",
+   "file": "api/openapi/customer-context.yaml",
+   "spec": "api/openapi/customer-context.yaml",
+   "version": "1.0.0",
+   "paths": 5,
+   "squad": "fbx",
+   "domain": "Customer & KYC",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-customer-profile-kyc-core",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/customers/{customerId}",
+   "file": "customer-infrastructure/src/main/java/com/bank/customer/infrastructure/web/CustomerController.java",
+   "squad": "fbx",
+   "domain": "Customer & KYC",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-customer-profile-kyc-core",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/api/v1/customers/{customerId}/credit-limit",
+   "file": "customer-infrastructure/src/main/java/com/bank/customer/infrastructure/web/CustomerController.java",
+   "squad": "fbx",
+   "domain": "Customer & KYC",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-customer-profile-kyc-core",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/customers/{customerId}/credit/reserve",
+   "file": "customer-infrastructure/src/main/java/com/bank/customer/infrastructure/web/CustomerController.java",
+   "squad": "fbx",
+   "domain": "Customer & KYC",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-customer-profile-kyc-core",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/customers/{customerId}/credit/release",
+   "file": "customer-infrastructure/src/main/java/com/bank/customer/infrastructure/web/CustomerController.java",
+   "squad": "fbx",
+   "domain": "Customer & KYC",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-customer-profile-kyc-core",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/customers",
+   "file": "customer-infrastructure/src/main/java/com/bank/customer/infrastructure/web/CustomerController.java",
+   "squad": "fbx",
+   "domain": "Customer & KYC",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-customer-profile-kyc-core",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/customers/{customerId}/events",
+   "file": "customer-infrastructure/src/main/java/com/bank/customer/infrastructure/web/enhanced/CustomerApiController.java",
+   "squad": "fbx",
+   "domain": "Customer & KYC",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-customer-profile-kyc-core",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/customers/{customerId}/metrics",
+   "file": "customer-infrastructure/src/main/java/com/bank/customer/infrastructure/web/enhanced/CustomerApiController.java",
+   "squad": "fbx",
+   "domain": "Customer & KYC",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-governance-api-contracts-openapi-catalog",
+   "type": "openapi",
+   "name": "Banking Metadata Enrichment Service API",
+   "file": "openapi/banking-metadata-service.yaml",
+   "spec": "openapi/banking-metadata-service.yaml",
+   "version": "0.1.0",
+   "paths": 4,
+   "squad": "fbx",
+   "domain": "API Contracts Governance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-governance-api-contracts-openapi-catalog",
+   "type": "openapi",
+   "name": "Business Financial Data Service API",
+   "file": "openapi/business-financial-data-service.yaml",
+   "spec": "openapi/business-financial-data-service.yaml",
+   "version": "0.1.0",
+   "paths": 3,
+   "squad": "fbx",
+   "domain": "API Contracts Governance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-governance-api-contracts-openapi-catalog",
+   "type": "openapi",
+   "name": "Payment Context Service API",
+   "file": "openapi/payment-context.yaml",
+   "spec": "openapi/payment-context.yaml",
+   "version": "1.0.0",
+   "paths": 6,
+   "squad": "fbx",
+   "domain": "API Contracts Governance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-governance-api-contracts-openapi-catalog",
+   "type": "openapi",
+   "name": "Consent and Authorization Service API",
+   "file": "openapi/consent-authorization-service.yaml",
+   "spec": "openapi/consent-authorization-service.yaml",
+   "version": "0.1.0",
+   "paths": 4,
+   "squad": "fbx",
+   "domain": "API Contracts Governance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-governance-api-contracts-openapi-catalog",
+   "type": "openapi",
+   "name": "Open Finance Context Service API",
+   "file": "openapi/open-finance-context.yaml",
+   "spec": "openapi/open-finance-context.yaml",
+   "version": "0.1.0",
+   "squad": "fbx",
+   "domain": "API Contracts Governance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-governance-api-contracts-openapi-catalog",
+   "type": "openapi",
+   "name": "Loan Context Service API",
+   "file": "openapi/loan-context.yaml",
+   "spec": "openapi/loan-context.yaml",
+   "version": "1.0.0",
+   "paths": 7,
+   "squad": "fbx",
+   "domain": "API Contracts Governance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-governance-api-contracts-openapi-catalog",
+   "type": "openapi",
+   "name": "Personal Financial Data Service API",
+   "file": "openapi/personal-financial-data-service.yaml",
+   "spec": "openapi/personal-financial-data-service.yaml",
+   "version": "0.1.0",
+   "paths": 7,
+   "squad": "fbx",
+   "domain": "API Contracts Governance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-governance-api-contracts-openapi-catalog",
+   "type": "openapi",
+   "name": "Compliance Context Service API",
+   "file": "openapi/compliance-context.yaml",
+   "spec": "openapi/compliance-context.yaml",
+   "version": "1.0.0",
+   "paths": 2,
+   "squad": "fbx",
+   "domain": "API Contracts Governance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-governance-api-contracts-openapi-catalog",
+   "type": "openapi",
+   "name": "Open Products Catalog Service API",
+   "file": "openapi/open-products-service.yaml",
+   "spec": "openapi/open-products-service.yaml",
+   "version": "0.1.0",
+   "paths": 1,
+   "squad": "fbx",
+   "domain": "API Contracts Governance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-governance-api-contracts-openapi-catalog",
+   "type": "openapi",
+   "name": "Customer Context Service API",
+   "file": "openapi/customer-context.yaml",
+   "spec": "openapi/customer-context.yaml",
+   "version": "1.0.0",
+   "paths": 5,
+   "squad": "fbx",
+   "domain": "API Contracts Governance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-governance-api-contracts-openapi-catalog",
+   "type": "openapi",
+   "name": "Risk Context Service API",
+   "file": "openapi/risk-context.yaml",
+   "spec": "openapi/risk-context.yaml",
+   "version": "1.0.0",
+   "paths": 2,
+   "squad": "fbx",
+   "domain": "API Contracts Governance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-governance-api-contracts-openapi-catalog",
+   "type": "openapi",
+   "name": "ATM Directory Service API",
+   "file": "openapi/atm-directory-service.yaml",
+   "spec": "openapi/atm-directory-service.yaml",
+   "version": "0.1.0",
+   "paths": 1,
+   "squad": "fbx",
+   "domain": "API Contracts Governance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-governance-api-contracts-openapi-catalog",
+   "type": "openapi",
+   "name": "Confirmation of Payee Verification Service API",
+   "file": "openapi/confirmation-of-payee-service.yaml",
+   "spec": "openapi/confirmation-of-payee-service.yaml",
+   "version": "0.1.0",
+   "paths": 1,
+   "squad": "fbx",
+   "domain": "API Contracts Governance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "type": "openapi",
+   "name": "Loan Context Service API",
+   "file": "api/openapi/loan-context.yaml",
+   "spec": "api/openapi/loan-context.yaml",
+   "version": "1.0.0",
+   "paths": 7,
+   "squad": "fbx",
+   "domain": "Lending",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/loans/{loanId}",
+   "file": "loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/LoanController.java",
+   "squad": "fbx",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/loans/{loanId}/approve",
+   "file": "loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/LoanController.java",
+   "squad": "fbx",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/loans/{loanId}/reject",
+   "file": "loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/LoanController.java",
+   "squad": "fbx",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/loans/{loanId}/disburse",
+   "file": "loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/LoanController.java",
+   "squad": "fbx",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/loans/{loanId}/payments",
+   "file": "loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/LoanController.java",
+   "squad": "fbx",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/loans/{loanId}/cancel",
+   "file": "loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/LoanController.java",
+   "squad": "fbx",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/loans",
+   "file": "loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/LoanController.java",
+   "squad": "fbx",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/api/v1/loans/{loanId}/approve",
+   "file": "loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/enhanced/LoanApiController.java",
+   "squad": "fbx",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/api/v1/loans/{loanId}/disburse",
+   "file": "loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/enhanced/LoanApiController.java",
+   "squad": "fbx",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/loans/{loanId}/events",
+   "file": "loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/enhanced/LoanApiController.java",
+   "squad": "fbx",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/loans/{loanId}/amortization-schedule",
+   "file": "loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/enhanced/LoanApiController.java",
+   "squad": "fbx",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/loans/{loanId}/documents",
+   "file": "loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/enhanced/LoanApiController.java",
+   "squad": "fbx",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/loans/{loanId}/payments",
+   "file": "loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/enhanced/LoanApiController.java",
+   "squad": "fbx",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/api/v1/loans/{loanId}/reject",
+   "file": "loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/enhanced/LoanApiController.java",
+   "squad": "fbx",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/loans",
+   "file": "loan-infrastructure/src/main/java/com/bank/loan/infrastructure/web/enhanced/LoanApiController.java",
+   "squad": "fbx",
+   "domain": "Lending",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/file-payments/{fileId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/bulkpayments/infrastructure/rest/BulkPaymentsController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/file-payments/{fileId}/report",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/bulkpayments/infrastructure/rest/BulkPaymentsController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/file-payments",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/bulkpayments/infrastructure/rest/BulkPaymentsController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/consents/{consentId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "DELETE",
+   "path": "/open-finance/v1/consents/{consentId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "PATCH",
+   "path": "/open-finance/v1/consents/{consentId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/consents/{consentId}/usage",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/consents/{consentId}/authorize",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/consents/health",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/consents",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/consents",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}/schedule",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}/early-settlement",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}/islamic-finance",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}/performance",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/summary",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/health",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/{accountId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/{accountId}/balances",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/{accountId}/transactions",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/summary",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/health",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration",
+   "type": "openapi",
+   "name": "Bulk Orchestration Service API",
+   "file": "api/openapi/bulk-orchestration-service.yaml",
+   "spec": "api/openapi/bulk-orchestration-service.yaml",
+   "version": "0.1.0",
+   "paths": 4,
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/payments/{paymentId}",
+   "file": "payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/PaymentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/payments/{paymentId}/confirm",
+   "file": "payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/PaymentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/payments/{paymentId}/fail",
+   "file": "payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/PaymentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/payments/{paymentId}/cancel",
+   "file": "payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/PaymentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/payments/{paymentId}/refund",
+   "file": "payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/PaymentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/payments",
+   "file": "payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/PaymentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/api/v1/payments/{paymentId}/cancel",
+   "file": "payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/enhanced/PaymentApiController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/payments/{paymentId}/retry",
+   "file": "payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/enhanced/PaymentApiController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/payments/{paymentId}/events",
+   "file": "payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/enhanced/PaymentApiController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/payments/{paymentId}/receipt",
+   "file": "payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/enhanced/PaymentApiController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/payments/{paymentId}/fraud-analysis",
+   "file": "payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/enhanced/PaymentApiController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/payments/{paymentId}/compliance",
+   "file": "payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/enhanced/PaymentApiController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/payments",
+   "file": "payment-infrastructure/src/main/java/com/bank/payment/infrastructure/web/enhanced/PaymentApiController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "type": "openapi",
+   "name": "Payment Context Service API",
+   "file": "api/openapi/payment-context.yaml",
+   "spec": "api/openapi/payment-context.yaml",
+   "version": "1.0.0",
+   "paths": 6,
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/vrp/payment-consents",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/recurringpayments/infrastructure/rest/RecurringPaymentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/vrp/payment-consents/{consentId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/recurringpayments/infrastructure/rest/RecurringPaymentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "DELETE",
+   "path": "/open-finance/v1/vrp/payment-consents/{consentId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/recurringpayments/infrastructure/rest/RecurringPaymentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/vrp/payments",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/recurringpayments/infrastructure/rest/RecurringPaymentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/vrp/payments/{paymentId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/recurringpayments/infrastructure/rest/RecurringPaymentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/consents/{consentId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "DELETE",
+   "path": "/open-finance/v1/consents/{consentId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "PATCH",
+   "path": "/open-finance/v1/consents/{consentId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/consents/{consentId}/usage",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/consents/{consentId}/authorize",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/consents/health",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/consents",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/consents",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}/schedule",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}/early-settlement",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}/islamic-finance",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}/performance",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/summary",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/health",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/{accountId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/{accountId}/balances",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/{accountId}/transactions",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/summary",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/health",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates",
+   "type": "openapi",
+   "name": "Recurring Mandates Service API",
+   "file": "api/openapi/recurring-mandates-service.yaml",
+   "spec": "api/openapi/recurring-mandates-service.yaml",
+   "version": "0.1.0",
+   "paths": 4,
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/pay-requests/{consentId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/requesttopay/infrastructure/rest/PayRequestController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/pay-requests/{consentId}/accept",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/requesttopay/infrastructure/rest/PayRequestController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/pay-requests/{consentId}/reject",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/requesttopay/infrastructure/rest/PayRequestController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/pay-requests",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/requesttopay/infrastructure/rest/PayRequestController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/consents/{consentId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "DELETE",
+   "path": "/open-finance/v1/consents/{consentId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "PATCH",
+   "path": "/open-finance/v1/consents/{consentId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/consents/{consentId}/usage",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/consents/{consentId}/authorize",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/consents/health",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/consents",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/consents",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/ConsentController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}/schedule",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}/early-settlement",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}/islamic-finance",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/{loanId}/performance",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/summary",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans/health",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/loans",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/{accountId}",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/{accountId}/balances",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/{accountId}/transactions",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/summary",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/health",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts",
+   "file": "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "type": "openapi",
+   "name": "Request to Pay Service API",
+   "file": "api/openapi/request-to-pay-service.yaml",
+   "spec": "api/openapi/request-to-pay-service.yaml",
+   "version": "0.1.0",
+   "paths": 4,
+   "squad": "fbx",
+   "domain": "Payments",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-consent-auth-service",
+   "type": "openapi",
+   "name": "Consent and Authorization Service API",
+   "file": "api/openapi/consent-authorization-service.yaml",
+   "spec": "api/openapi/consent-authorization-service.yaml",
+   "version": "0.1.0",
+   "paths": 4,
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-consent-auth-service",
+   "type": "openapi",
+   "name": "Internal JWT Lifecycle Service",
+   "file": "src/main/resources/openapi/internal-jwt-lifecycle-service.yaml",
+   "spec": "src/main/resources/openapi/internal-jwt-lifecycle-service.yaml",
+   "version": "1.0.0",
+   "paths": 5,
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-consent-auth-service",
+   "type": "rest",
+   "method": "GET",
+   "path": "/internal/v1/system/secrets/{secretKey}",
+   "file": "src/main/java/com/enterprise/openfinance/consentauthorization/jwtlifecycle/infrastructure/rest/InternalSystemSecretController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-consent-auth-service",
+   "type": "rest",
+   "method": "POST",
+   "path": "/internal/v1/system/secrets",
+   "file": "src/main/java/com/enterprise/openfinance/consentauthorization/jwtlifecycle/infrastructure/rest/InternalSystemSecretController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-consent-auth-service",
+   "type": "rest",
+   "method": "POST",
+   "path": "/internal/v1/authenticate",
+   "file": "src/main/java/com/enterprise/openfinance/consentauthorization/jwtlifecycle/infrastructure/rest/InternalJwtLifecycleController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-consent-auth-service",
+   "type": "rest",
+   "method": "POST",
+   "path": "/internal/v1/logout",
+   "file": "src/main/java/com/enterprise/openfinance/consentauthorization/jwtlifecycle/infrastructure/rest/InternalJwtLifecycleController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-consent-auth-service",
+   "type": "rest",
+   "method": "GET",
+   "path": "/internal/v1/business",
+   "file": "src/main/java/com/enterprise/openfinance/consentauthorization/jwtlifecycle/infrastructure/rest/InternalJwtLifecycleController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-consent-auth-service",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/consents/{consentId}",
+   "file": "src/main/java/com/enterprise/openfinance/consentauthorization/infrastructure/rest/ConsentManagementController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-consent-auth-service",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/consents/{consentId}/authorize",
+   "file": "src/main/java/com/enterprise/openfinance/consentauthorization/infrastructure/rest/ConsentManagementController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-consent-auth-service",
+   "type": "rest",
+   "method": "PATCH",
+   "path": "/open-finance/v1/consents/{consentId}/revoke",
+   "file": "src/main/java/com/enterprise/openfinance/consentauthorization/infrastructure/rest/ConsentManagementController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-consent-auth-service",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/consents",
+   "file": "src/main/java/com/enterprise/openfinance/consentauthorization/infrastructure/rest/ConsentManagementController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-consent-auth-service",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/consents",
+   "file": "src/main/java/com/enterprise/openfinance/consentauthorization/infrastructure/rest/ConsentManagementController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-consent-auth-service",
+   "type": "rest",
+   "method": "GET",
+   "path": "/oauth2/authorize",
+   "file": "src/main/java/com/enterprise/openfinance/consentauthorization/infrastructure/rest/PkceAuthorizationController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-consent-auth-service",
+   "type": "rest",
+   "method": "POST",
+   "path": "/oauth2/token",
+   "file": "src/main/java/com/enterprise/openfinance/consentauthorization/infrastructure/rest/PkceAuthorizationController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-corporate-data-business-financial",
+   "type": "openapi",
+   "name": "Business Financial Data Service API",
+   "file": "api/openapi/business-financial-data-service.yaml",
+   "spec": "api/openapi/business-financial-data-service.yaml",
+   "version": "0.1.0",
+   "paths": 3,
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-corporate-data-business-financial",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/corporate/accounts",
+   "file": "src/main/java/com/enterprise/openfinance/businessfinancialdata/infrastructure/rest/CorporateTreasuryController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-corporate-data-business-financial",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/corporate/accounts/{masterAccountId}/balances",
+   "file": "src/main/java/com/enterprise/openfinance/businessfinancialdata/infrastructure/rest/CorporateTreasuryController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-corporate-data-business-financial",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/corporate/transactions",
+   "file": "src/main/java/com/enterprise/openfinance/businessfinancialdata/infrastructure/rest/CorporateTreasuryController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-open-data-atm-directory",
+   "type": "openapi",
+   "name": "ATM Directory Service API",
+   "file": "api/openapi/atm-directory-service.yaml",
+   "spec": "api/openapi/atm-directory-service.yaml",
+   "version": "0.1.0",
+   "paths": 1,
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-open-data-atm-directory",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/atms",
+   "file": "src/main/java/com/enterprise/openfinance/atmdirectory/infrastructure/web/AtmDirectoryController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-open-data-products-catalog",
+   "type": "openapi",
+   "name": "Open Products Catalog Service API",
+   "file": "api/openapi/open-products-service.yaml",
+   "spec": "api/openapi/open-products-service.yaml",
+   "version": "0.1.0",
+   "paths": 1,
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-open-data-products-catalog",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/products",
+   "file": "src/main/java/com/enterprise/openfinance/openproducts/infrastructure/web/OpenProductsController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-payee-metadata-banking-metadata",
+   "type": "openapi",
+   "name": "Banking Metadata Enrichment Service API",
+   "file": "api/openapi/banking-metadata-service.yaml",
+   "spec": "api/openapi/banking-metadata-service.yaml",
+   "version": "0.1.0",
+   "paths": 4,
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-payee-metadata-banking-metadata",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/metadata/accounts/{accountId}/transactions",
+   "file": "src/main/java/com/enterprise/openfinance/bankingmetadata/infrastructure/rest/MetadataController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-payee-metadata-banking-metadata",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/metadata/accounts/{accountId}/parties",
+   "file": "src/main/java/com/enterprise/openfinance/bankingmetadata/infrastructure/rest/MetadataController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-payee-metadata-banking-metadata",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/metadata/accounts/{accountId}",
+   "file": "src/main/java/com/enterprise/openfinance/bankingmetadata/infrastructure/rest/MetadataController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-payee-metadata-banking-metadata",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/metadata/standing-orders",
+   "file": "src/main/java/com/enterprise/openfinance/bankingmetadata/infrastructure/rest/MetadataController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-payee-metadata-payee-verification",
+   "type": "openapi",
+   "name": "Confirmation of Payee Verification Service API",
+   "file": "api/openapi/confirmation-of-payee-service.yaml",
+   "spec": "api/openapi/confirmation-of-payee-service.yaml",
+   "version": "0.1.0",
+   "paths": 1,
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-payee-metadata-payee-verification",
+   "type": "rest",
+   "method": "POST",
+   "path": "/open-finance/v1/confirmation-of-payee/confirmation",
+   "file": "src/main/java/com/enterprise/openfinance/payeeverification/infrastructure/web/PayeeVerificationController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-retail-data-personal-financial",
+   "type": "openapi",
+   "name": "Personal Financial Data Service API",
+   "file": "api/openapi/personal-financial-data-service.yaml",
+   "spec": "api/openapi/personal-financial-data-service.yaml",
+   "version": "0.1.0",
+   "paths": 7,
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-retail-data-personal-financial",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts",
+   "file": "src/main/java/com/enterprise/openfinance/personalfinancialdata/infrastructure/rest/AccountInformationController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-retail-data-personal-financial",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/{accountId}",
+   "file": "src/main/java/com/enterprise/openfinance/personalfinancialdata/infrastructure/rest/AccountInformationController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-retail-data-personal-financial",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/{accountId}/balances",
+   "file": "src/main/java/com/enterprise/openfinance/personalfinancialdata/infrastructure/rest/AccountInformationController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-openfinance-retail-data-personal-financial",
+   "type": "rest",
+   "method": "GET",
+   "path": "/open-finance/v1/accounts/{accountId}/transactions",
+   "file": "src/main/java/com/enterprise/openfinance/personalfinancialdata/infrastructure/rest/AccountInformationController.java",
+   "squad": "fbx",
+   "domain": "Open Finance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-riskcompliance-compliance-evidence-core",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/compliance/screen",
+   "file": "compliance-infrastructure/src/main/java/com/bank/compliance/infrastructure/web/ComplianceController.java",
+   "squad": "fbx",
+   "domain": "Risk & Compliance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-riskcompliance-compliance-evidence-core",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/compliance/screenings/{transactionId}",
+   "file": "compliance-infrastructure/src/main/java/com/bank/compliance/infrastructure/web/ComplianceController.java",
+   "squad": "fbx",
+   "domain": "Risk & Compliance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-riskcompliance-compliance-evidence-core",
+   "type": "openapi",
+   "name": "Compliance Context Service API",
+   "file": "api/openapi/compliance-context.yaml",
+   "spec": "api/openapi/compliance-context.yaml",
+   "version": "1.0.0",
+   "paths": 2,
+   "squad": "fbx",
+   "domain": "Risk & Compliance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-riskcompliance-risk-decisioning-core",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/risk/assess",
+   "file": "risk-infrastructure/src/main/java/com/bank/risk/infrastructure/web/RiskController.java",
+   "squad": "fbx",
+   "domain": "Risk & Compliance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-riskcompliance-risk-decisioning-core",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/risk/assessments/{transactionId}",
+   "file": "risk-infrastructure/src/main/java/com/bank/risk/infrastructure/web/RiskController.java",
+   "squad": "fbx",
+   "domain": "Risk & Compliance",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "fintechbankx-riskcompliance-risk-decisioning-core",
+   "type": "openapi",
+   "name": "Risk Context Service API",
+   "file": "api/openapi/risk-context.yaml",
+   "spec": "api/openapi/risk-context.yaml",
+   "version": "1.0.0",
+   "paths": 2,
+   "squad": "fbx",
+   "domain": "Risk & Compliance",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "neo-fintechbankx-bpo-process-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/me",
+   "file": "services/bpo-process-api/src/main/java/com/bank/bpo/processapi/adapter/web/MeController.java",
+   "squad": "fbx",
+   "domain": "Process Orchestration (BPO)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "neo-fintechbankx-bpo-process-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/tasks",
+   "file": "services/bpo-process-api/src/main/java/com/bank/bpo/processapi/adapter/web/ActorTaskController.java",
+   "squad": "fbx",
+   "domain": "Process Orchestration (BPO)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "neo-fintechbankx-bpo-process-orchestration",
+   "type": "rest",
+   "method": "GET",
+   "path": "/tasks/{taskKey}",
+   "file": "services/bpo-process-api/src/main/java/com/bank/bpo/processapi/adapter/web/ActorTaskController.java",
+   "squad": "fbx",
+   "domain": "Process Orchestration (BPO)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "neo-fintechbankx-bpo-process-orchestration",
+   "type": "rest",
+   "method": "POST",
+   "path": "/tasks/{taskKey}/claim",
+   "file": "services/bpo-process-api/src/main/java/com/bank/bpo/processapi/adapter/web/ActorTaskController.java",
+   "squad": "fbx",
+   "domain": "Process Orchestration (BPO)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "neo-fintechbankx-bpo-process-orchestration",
+   "type": "rest",
+   "method": "POST",
+   "path": "/tasks/{taskKey}/release",
+   "file": "services/bpo-process-api/src/main/java/com/bank/bpo/processapi/adapter/web/ActorTaskController.java",
+   "squad": "fbx",
+   "domain": "Process Orchestration (BPO)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "neo-fintechbankx-bpo-process-orchestration",
+   "type": "rest",
+   "method": "POST",
+   "path": "/tasks/{taskKey}/decision",
+   "file": "services/bpo-process-api/src/main/java/com/bank/bpo/processapi/adapter/web/ActorTaskController.java",
+   "squad": "fbx",
+   "domain": "Process Orchestration (BPO)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  }
+ ],
+ "integrations": [
+  {
+   "repo": "demo-camunda-k8s",
+   "target": "Camunda/Zeebe",
+   "kind": "platform-dependency",
+   "category": "workflow",
+   "direction": "outbound",
+   "protocol": "grpc",
+   "owner": "unknown",
+   "evidence": [
+    "app/bpo-worker-kit/build.gradle",
+    "app/bpo-worker-payments/src/main/resources/application.yml",
+    "app/build.gradle",
+    "app/settings.gradle"
+   ],
+   "domain": "Process Orchestration (BPO) demo",
+   "kaneoCards": [
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-customer-profile-kyc-core",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "customer-infrastructure/build.gradle"
+   ],
+   "domain": "Customer & KYC",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-7",
+    "DOM-3",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-customer-profile-kyc-core",
+   "target": "Kafka",
+   "kind": "platform-dependency",
+   "category": "messaging",
+   "direction": "both",
+   "protocol": "kafka",
+   "owner": "unknown",
+   "evidence": [
+    "customer-infrastructure/build.gradle"
+   ],
+   "domain": "Customer & KYC",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-7",
+    "DOM-3",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-customer-profile-kyc-core",
+   "target": "api.sandbox.openfinance.ae",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "api/openapi/customer-context.yaml"
+   ],
+   "domain": "Customer & KYC",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-5",
+    "DOM-7",
+    "DOM-3",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-governance-api-contracts-openapi-catalog",
+   "target": "api.sandbox.openfinance.ae",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "openapi/payment-context.yaml"
+   ],
+   "domain": "API Contracts Governance",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-6",
+    "DOM-7",
+    "DOM-3",
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "loan-infrastructure/build.gradle"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "target": "Kafka",
+   "kind": "platform-dependency",
+   "category": "messaging",
+   "direction": "both",
+   "protocol": "kafka",
+   "owner": "unknown",
+   "evidence": [
+    "loan-infrastructure/build.gradle"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-loan-lifecycle-core",
+   "target": "api.sandbox.openfinance.ae",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "api/openapi/loan-context.yaml"
+   ],
+   "domain": "Lending",
+   "kaneoCards": [
+    "DOM-1"
+   ]
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "payment-infrastructure/build.gradle"
+   ],
+   "domain": "Payments",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "target": "api.frauddetection.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "payment-infrastructure/src/main/java/com/bank/payment/infrastructure/fraud/external/ExternalFraudDetectionClient.java"
+   ],
+   "domain": "Payments",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "target": "backup.frauddetection.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "payment-infrastructure/src/main/java/com/bank/payment/infrastructure/fraud/external/ExternalFraudDetectionClient.java"
+   ],
+   "domain": "Payments",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement",
+   "target": "api.sandbox.openfinance.ae",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "api/openapi/payment-context.yaml"
+   ],
+   "domain": "Payments",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "open-finance-infrastructure/build.gradle"
+   ],
+   "domain": "Payments",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-10"
+   ]
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "target": "Redis",
+   "kind": "platform-dependency",
+   "category": "cache",
+   "direction": "outbound",
+   "protocol": "redis",
+   "owner": "unknown",
+   "evidence": [
+    "open-finance-infrastructure/build.gradle"
+   ],
+   "domain": "Payments",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-10"
+   ]
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "target": "Kafka",
+   "kind": "platform-dependency",
+   "category": "messaging",
+   "direction": "both",
+   "protocol": "kafka",
+   "owner": "unknown",
+   "evidence": [
+    "open-finance-infrastructure/build.gradle"
+   ],
+   "domain": "Payments",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-10"
+   ]
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "target": "Keycloak/OIDC",
+   "kind": "platform-dependency",
+   "category": "identity",
+   "direction": "outbound",
+   "protocol": "oidc",
+   "owner": "unknown",
+   "evidence": [
+    "open-finance-infrastructure/build.gradle"
+   ],
+   "domain": "Payments",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-10"
+   ]
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "target": "Prometheus/OpenTelemetry",
+   "kind": "platform-dependency",
+   "category": "observability",
+   "direction": "outbound",
+   "protocol": "http",
+   "owner": "unknown",
+   "evidence": [
+    "open-finance-infrastructure/build.gradle",
+    "open-finance-infrastructure/src/main/resources/application.properties"
+   ],
+   "domain": "Payments",
+   "kaneoCards": [
+    "DOM-4",
+    "DOM-10"
+   ]
+  },
+  {
+   "repo": "fintechbankx-openfinance-consent-auth-service",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Open Finance",
+   "kaneoCards": [
+    "DOM-3"
+   ]
+  },
+  {
+   "repo": "fintechbankx-openfinance-corporate-data-business-financial",
+   "target": "MongoDB",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "mongodb",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Open Finance",
+   "kaneoCards": [
+    "DOM-3"
+   ]
+  },
+  {
+   "repo": "fintechbankx-openfinance-corporate-data-business-financial",
+   "target": "Redis",
+   "kind": "platform-dependency",
+   "category": "cache",
+   "direction": "outbound",
+   "protocol": "redis",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Open Finance",
+   "kaneoCards": [
+    "DOM-3"
+   ]
+  },
+  {
+   "repo": "fintechbankx-openfinance-corporate-data-business-financial",
+   "target": "Keycloak/OIDC",
+   "kind": "platform-dependency",
+   "category": "identity",
+   "direction": "outbound",
+   "protocol": "oidc",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle"
+   ],
+   "domain": "Open Finance",
+   "kaneoCards": [
+    "DOM-3"
+   ]
+  },
+  {
+   "repo": "fintechbankx-openfinance-corporate-data-business-financial",
+   "target": "Prometheus/OpenTelemetry",
+   "kind": "platform-dependency",
+   "category": "observability",
+   "direction": "outbound",
+   "protocol": "http",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Open Finance",
+   "kaneoCards": [
+    "DOM-3"
+   ]
+  },
+  {
+   "repo": "fintechbankx-openfinance-payee-metadata-banking-metadata",
+   "target": "MongoDB",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "mongodb",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Open Finance",
+   "kaneoCards": [
+    "DOM-3"
+   ]
+  },
+  {
+   "repo": "fintechbankx-openfinance-payee-metadata-banking-metadata",
+   "target": "Redis",
+   "kind": "platform-dependency",
+   "category": "cache",
+   "direction": "outbound",
+   "protocol": "redis",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Open Finance",
+   "kaneoCards": [
+    "DOM-3"
+   ]
+  },
+  {
+   "repo": "fintechbankx-openfinance-payee-metadata-banking-metadata",
+   "target": "Keycloak/OIDC",
+   "kind": "platform-dependency",
+   "category": "identity",
+   "direction": "outbound",
+   "protocol": "oidc",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle"
+   ],
+   "domain": "Open Finance",
+   "kaneoCards": [
+    "DOM-3"
+   ]
+  },
+  {
+   "repo": "fintechbankx-openfinance-payee-metadata-banking-metadata",
+   "target": "Prometheus/OpenTelemetry",
+   "kind": "platform-dependency",
+   "category": "observability",
+   "direction": "outbound",
+   "protocol": "http",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Open Finance",
+   "kaneoCards": [
+    "DOM-3"
+   ]
+  },
+  {
+   "repo": "fintechbankx-openfinance-retail-data-personal-financial",
+   "target": "MongoDB",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "mongodb",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Open Finance",
+   "kaneoCards": [
+    "DOM-3"
+   ]
+  },
+  {
+   "repo": "fintechbankx-openfinance-retail-data-personal-financial",
+   "target": "Redis",
+   "kind": "platform-dependency",
+   "category": "cache",
+   "direction": "outbound",
+   "protocol": "redis",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Open Finance",
+   "kaneoCards": [
+    "DOM-3"
+   ]
+  },
+  {
+   "repo": "fintechbankx-openfinance-retail-data-personal-financial",
+   "target": "Keycloak/OIDC",
+   "kind": "platform-dependency",
+   "category": "identity",
+   "direction": "outbound",
+   "protocol": "oidc",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle"
+   ],
+   "domain": "Open Finance",
+   "kaneoCards": [
+    "DOM-3"
+   ]
+  },
+  {
+   "repo": "fintechbankx-openfinance-retail-data-personal-financial",
+   "target": "Prometheus/OpenTelemetry",
+   "kind": "platform-dependency",
+   "category": "observability",
+   "direction": "outbound",
+   "protocol": "http",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "src/main/resources/application.yml"
+   ],
+   "domain": "Open Finance",
+   "kaneoCards": [
+    "DOM-3"
+   ]
+  },
+  {
+   "repo": "fintechbankx-platform-delivery-iac-cicd-templates",
+   "target": "Kafka",
+   "kind": "platform-dependency",
+   "category": "messaging",
+   "direction": "both",
+   "protocol": "kafka",
+   "owner": "unknown",
+   "evidence": [
+    "compose/docker-compose.yml",
+    "tools/archunit-gate/build.gradle"
+   ],
+   "domain": "Platform Infrastructure",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-8",
+    "DOM-9",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-platform-delivery-iac-cicd-templates",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "compose/docker-compose.yml"
+   ],
+   "domain": "Platform Infrastructure",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-8",
+    "DOM-9",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-platform-delivery-iac-cicd-templates",
+   "target": "MongoDB",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "mongodb",
+   "owner": "unknown",
+   "evidence": [
+    "compose/docker-compose.yml"
+   ],
+   "domain": "Platform Infrastructure",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-8",
+    "DOM-9",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-platform-delivery-iac-cicd-templates",
+   "target": "Redis",
+   "kind": "platform-dependency",
+   "category": "cache",
+   "direction": "outbound",
+   "protocol": "redis",
+   "owner": "unknown",
+   "evidence": [
+    "compose/docker-compose.yml"
+   ],
+   "domain": "Platform Infrastructure",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-8",
+    "DOM-9",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-platform-delivery-iac-cicd-templates",
+   "target": "Keycloak/OIDC",
+   "kind": "platform-dependency",
+   "category": "identity",
+   "direction": "outbound",
+   "protocol": "oidc",
+   "owner": "unknown",
+   "evidence": [
+    "compose/docker-compose.yml"
+   ],
+   "domain": "Platform Infrastructure",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-8",
+    "DOM-9",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-platform-delivery-iac-cicd-templates",
+   "target": "Prometheus/OpenTelemetry",
+   "kind": "platform-dependency",
+   "category": "observability",
+   "direction": "outbound",
+   "protocol": "http",
+   "owner": "unknown",
+   "evidence": [
+    "compose/docker-compose.yml",
+    "templates/microservice/build.gradle",
+    "templates/microservice/src/main/resources/application.yml"
+   ],
+   "domain": "Platform Infrastructure",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-8",
+    "DOM-9",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-platform-event-streaming-kafka",
+   "target": "Kafka",
+   "kind": "platform-dependency",
+   "category": "messaging",
+   "direction": "both",
+   "protocol": "kafka",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "deploy/local/docker-compose.yml",
+    "settings.gradle"
+   ],
+   "domain": "Platform Infrastructure",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-8",
+    "DOM-9",
+    "DOM-11"
+   ]
+  },
+  {
+   "repo": "fintechbankx-platform-event-streaming-kafka",
+   "target": "Prometheus/OpenTelemetry",
+   "kind": "platform-dependency",
+   "category": "observability",
+   "direction": "outbound",
+   "protocol": "http",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle"
+   ],
+   "domain": "Platform Infrastructure",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-8",
+    "DOM-9",
+    "DOM-11"
+   ]
+  },
+  {
+   "repo": "fintechbankx-platform-identity-iam-keycloak-ldap",
+   "target": "keycloak.banking.enterprise.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "security/service-architecture/service-mesh-config.yaml"
+   ],
+   "domain": "Platform Infrastructure",
+   "kaneoCards": [
+    "DOM-8",
+    "DOM-11"
+   ]
+  },
+  {
+   "repo": "fintechbankx-platform-identity-iam-keycloak-ldap",
+   "target": "fapi.banking.enterprise.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "security/service-architecture/service-mesh-config.yaml"
+   ],
+   "domain": "Platform Infrastructure",
+   "kaneoCards": [
+    "DOM-8",
+    "DOM-11"
+   ]
+  },
+  {
+   "repo": "fintechbankx-platform-identity-iam-keycloak-ldap",
+   "target": "keycloak.enterprisebank.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "k8s/envoy/envoy-gateway-deployment.yaml"
+   ],
+   "domain": "Platform Infrastructure",
+   "kaneoCards": [
+    "DOM-8",
+    "DOM-11"
+   ]
+  },
+  {
+   "repo": "fintechbankx-platform-mesh-security-service-mesh",
+   "target": "keycloak.banking.enterprise.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "security/service-architecture/service-mesh-config.yaml"
+   ],
+   "domain": "Platform Infrastructure",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-8",
+    "DOM-9",
+    "DOM-11",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-platform-mesh-security-service-mesh",
+   "target": "fapi.banking.enterprise.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "security/service-architecture/service-mesh-config.yaml"
+   ],
+   "domain": "Platform Infrastructure",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-8",
+    "DOM-9",
+    "DOM-11",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-platform-mesh-security-service-mesh",
+   "target": "acme-v02.api.letsencrypt.org",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "k8s/istio/security/security-certificates.yaml"
+   ],
+   "domain": "Platform Infrastructure",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-8",
+    "DOM-9",
+    "DOM-11",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-platform-mesh-security-service-mesh",
+   "target": "truststore.pki.rds.amazonaws.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "k8s/platform/cert-manager/bundle-rds-ca.yaml"
+   ],
+   "domain": "Platform Infrastructure",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-8",
+    "DOM-9",
+    "DOM-11",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-riskcompliance-compliance-evidence-core",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "compliance-infrastructure/build.gradle"
+   ],
+   "domain": "Risk & Compliance",
+   "kaneoCards": [
+    "DOM-9",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-riskcompliance-compliance-evidence-core",
+   "target": "api.sandbox.openfinance.ae",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "api/openapi/compliance-context.yaml"
+   ],
+   "domain": "Risk & Compliance",
+   "kaneoCards": [
+    "DOM-9",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-riskcompliance-risk-decisioning-core",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "risk-infrastructure/build.gradle"
+   ],
+   "domain": "Risk & Compliance",
+   "kaneoCards": [
+    "DOM-9"
+   ]
+  },
+  {
+   "repo": "fintechbankx-riskcompliance-risk-decisioning-core",
+   "target": "api.sandbox.openfinance.ae",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "api/openapi/risk-context.yaml"
+   ],
+   "domain": "Risk & Compliance",
+   "kaneoCards": [
+    "DOM-9"
+   ]
+  },
+  {
+   "repo": "neo-fintechbankx-bpo-process-orchestration",
+   "target": "Camunda/Zeebe",
+   "kind": "platform-dependency",
+   "category": "workflow",
+   "direction": "outbound",
+   "protocol": "grpc",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "lint/package.json",
+    "lint/plugin/package.json",
+    "services/bpo-process-api/build.gradle",
+    "services/bpo-worker-kit/build.gradle"
+   ],
+   "domain": "Process Orchestration (BPO)",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-11",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "neo-fintechbankx-bpo-process-orchestration",
+   "target": "Keycloak/OIDC",
+   "kind": "platform-dependency",
+   "category": "identity",
+   "direction": "outbound",
+   "protocol": "oidc",
+   "owner": "unknown",
+   "evidence": [
+    "services/bpo-process-api/build.gradle"
+   ],
+   "domain": "Process Orchestration (BPO)",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-11",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "neo-fintechbankx-bpo-process-orchestration",
+   "target": "Prometheus/OpenTelemetry",
+   "kind": "platform-dependency",
+   "category": "observability",
+   "direction": "outbound",
+   "protocol": "http",
+   "owner": "unknown",
+   "evidence": [
+    "services/bpo-process-api/build.gradle"
+   ],
+   "domain": "Process Orchestration (BPO)",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-11",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "neo-fintechbankx-bpo-process-orchestration",
+   "target": "www.omg.org",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "scripts/models/add-diagram.py"
+   ],
+   "domain": "Process Orchestration (BPO)",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-11",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "fintechbankx-lendingpayments-payment-orchestration-request-to-pay",
+   "target": "topic:rtp.pay_requests.v1",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/requesttopay/infrastructure/event/KafkaPayRequestNotificationAdapter.java"
+   ],
+   "domain": "Payments",
+   "kaneoCards": []
+  },
+  {
+   "repo": "(çoklu)",
+   "target": "product:elms",
+   "kind": "product-dependency",
+   "category": "internal-product",
+   "direction": "outbound",
+   "protocol": "name-ref/url-ref",
+   "owner": "elms",
+   "strength": "kod/CI/yapılandırma atfı",
+   "repoPairs": [
+    "fintechbankx-customer-profile-kyc-core -> enterprise-loan-management-system",
+    "fintechbankx-governance-api-contracts-asyncapi-catalog -> enterprise-loan-management-system",
+    "fintechbankx-governance-api-contracts-openapi-catalog -> enterprise-loan-management-system",
+    "fintechbankx-governance-api-contracts-schema-registry -> enterprise-loan-management-system",
+    "fintechbankx-governance-architecture-enablement-adr-runbooks -> enterprise-loan-management-system",
+    "fintechbankx-governance-architecture-enablement-enterprise-architecture -> enterprise-loan-management-system",
+    "fintechbankx-lendingpayments-loan-lifecycle-core -> enterprise-loan-management-system",
+    "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration -> enterprise-loan-management-system",
+    "fintechbankx-lendingpayments-payment-orchestration-initiation-settlement -> enterprise-loan-management-system",
+    "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates -> enterprise-loan-management-system",
+    "fintechbankx-lendingpayments-payment-orchestration-request-to-pay -> enterprise-loan-management-system",
+    "fintechbankx-openfinance-consent-auth-service -> enterprise-loan-management-system",
+    "fintechbankx-openfinance-corporate-data-business-financial -> enterprise-loan-management-system",
+    "fintechbankx-openfinance-open-data-atm-directory -> enterprise-loan-management-system",
+    "fintechbankx-openfinance-open-data-products-catalog -> enterprise-loan-management-system",
+    "fintechbankx-openfinance-payee-metadata-banking-metadata -> enterprise-loan-management-system",
+    "fintechbankx-openfinance-payee-metadata-payee-verification -> enterprise-loan-management-system",
+    "fintechbankx-openfinance-retail-data-personal-financial -> enterprise-loan-management-system",
+    "fintechbankx-platform-delivery-iac-cicd-templates -> enterprise-loan-management-system",
+    "fintechbankx-platform-delivery-iac-terraform-modules -> enterprise-loan-management-system"
+   ],
+   "repoPairCount": 26,
+   "hits": 39,
+   "evidence": [
+    "MIGRATION_GRANULARITY.md",
+    "charts/fintechbankx-service/Chart.yaml",
+    "contracts/mesh-contract.yaml",
+    "docs/monitoring/BANKING_HEALTH_INDICATORS.md",
+    "monitoring/jmx/kafka.yml",
+    "url:docs/enterprisearchitecture/implementation-development/transformation/outputs/github-issue-creation-guide.md",
+    "url:docs/transformation-outputs/github-issue-creation-guide.md"
+   ],
+   "domain": "unknown",
+   "kaneoCards": []
+  },
+  {
+   "repo": "(çoklu)",
+   "target": "product:masrufi",
+   "kind": "product-dependency",
+   "category": "internal-product",
+   "direction": "outbound",
+   "protocol": "evidence-link/name-ref",
+   "owner": "masrufi",
+   "strength": "kod/CI/yapılandırma atfı",
+   "repoPairs": [
+    "fintechbankx-lendingpayments-payment-orchestration-bulk-orchestration -> MasruFi_Framework",
+    "fintechbankx-lendingpayments-payment-orchestration-recurring-mandates -> MasruFi_Framework",
+    "fintechbankx-lendingpayments-payment-orchestration-request-to-pay -> MasruFi_Framework",
+    "neo-fintechbankx-islamicfinance-financing-service -> MasruFi_Framework"
+   ],
+   "repoPairCount": 4,
+   "hits": 6,
+   "evidence": [
+    "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceAccountController.java",
+    "open-finance-infrastructure/src/main/java/com/enterprise/openfinance/infrastructure/adapter/input/rest/OpenFinanceLoanController.java",
+    "repo description: \"murabaha and MasruFi financing models\""
+   ],
+   "domain": "unknown",
+   "kaneoCards": []
+  }
+ ],
+ "mcpServers": [
+  {
+   "id": "mcp-fbx",
+   "name": "agent-squads-mcp-fbx-agent-1",
+   "agent": "fbx-agent",
+   "scope": "squad",
+   "transport": "streamable-http",
+   "endpoint": "http://127.0.0.1:7111/mcp",
+   "port": 7111,
+   "health": "up",
+   "server": "kaneo-mcp",
+   "version": "0.1.14",
+   "protocolVersion": "2025-03-26",
+   "tools": [
+    "whoami",
+    "list_workspaces",
+    "list_projects",
+    "get_project",
+    "create_project",
+    "update_project",
+    "list_tasks",
+    "get_task",
+    "get_task_by_ticket_id",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "list_task_comments",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "list_workspace_labels",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "get_task_relations",
+    "delete_task_relation",
+    "delete_label",
+    "list_workspace_members",
+    "search",
+    "list_project_columns",
+    "list_project_custom_fields",
+    "get_task_custom_field_values",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "list_task_time_entries",
+    "get_time_entry",
+    "create_time_entry",
+    "update_time_entry",
+    "list_task_activity",
+    "list_notifications"
+   ],
+   "writeTools": [
+    "create_project",
+    "update_project",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "delete_task_relation",
+    "delete_label",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "create_time_entry",
+    "update_time_entry"
+   ],
+   "gatewayPath": "/mcp/fbx",
+   "lastProbe": "2026-12-03T09:41:42+03:00"
+  }
+ ],
+ "gateway": {
+  "registryApi": "/registry/fintechbankx-platform",
+  "mcpRoutes": [
+   "/mcp/fbx"
+  ]
+ },
+ "updatedAt": "2026-12-03T09:41:42+03:00"
+}

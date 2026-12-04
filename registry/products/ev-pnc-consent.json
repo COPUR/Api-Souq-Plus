@@ -1,0 +1,1231 @@
+{
+ "id": "ev-pnc-consent",
+ "name": "EV PnC Consent",
+ "workspace": {
+  "id": "ev-pnc",
+  "name": "EV PnC Tribe",
+  "kaneoWorkspaceId": "MjZBRLwv4FQa7jCsowZJmJByHUNP6V6X"
+ },
+ "owner": {
+  "tribe": "EV PnC Tribe",
+  "squads": [
+   "consent"
+  ]
+ },
+ "lifecycle": "development",
+ "environment": "local (Mac, Docker Desktop)",
+ "nfrClass": "kritik",
+ "kaneo": {
+  "productCards": [
+   {
+    "ticket": "PRD-22",
+    "taskId": "jpw6eod3dwdj4ezrwrg4bu5p",
+    "status": "to-do"
+   },
+   {
+    "ticket": "PRD-23",
+    "taskId": "ir8zw7vko9335o7mflgv1won",
+    "status": "in-progress"
+   },
+   {
+    "ticket": "PRD-24",
+    "taskId": "xs9nbm9oc2iyxkys3qrqchma",
+    "status": "in-progress"
+   },
+   {
+    "ticket": "PRD-25",
+    "taskId": "vmtbn2ah04hnz00sv36b7d5s",
+    "status": "in-progress"
+   },
+   {
+    "ticket": "PRD-26",
+    "taskId": "nfzc06ifoix5xnaimpq8f6ix",
+    "status": "in-progress"
+   },
+   {
+    "ticket": "PRD-27",
+    "taskId": "hininopr37ray9non5or50ji",
+    "status": "to-do"
+   },
+   {
+    "ticket": "PRD-28",
+    "taskId": "lhkbq9u7nklo1f8dwvvgdooi",
+    "status": "in-progress"
+   },
+   {
+    "ticket": "PRD-29",
+    "taskId": "r2474c502r5naut4kn8gpc17",
+    "status": "to-do"
+   },
+   {
+    "ticket": "PRD-30",
+    "taskId": "bb9stghvqolvs9ysvwo15i9n",
+    "status": "in-progress"
+   }
+  ],
+  "domainCards": [
+   {
+    "status": "in-progress",
+    "taskId": "kymg757lm88kad5i4nmogunp",
+    "ticket": "DOM-10",
+    "title": "Consent (EV_PnC_Consent_ family: registry, decision)"
+   },
+   {
+    "status": "to-do",
+    "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+    "ticket": "DOM-17",
+    "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası"
+   }
+  ],
+  "noProductBoard": false
+ },
+ "repositories": [
+  {
+   "name": "EV_PnC_Consent_audit",
+   "github": "unknown (GitHub listesinde yok, kartlarda planlanmış)",
+   "exists": false,
+   "language": "unknown",
+   "domain": "unknown",
+   "placementConfidence": "unknown",
+   "squad": "consent",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-22",
+     "taskId": "jpw6eod3dwdj4ezrwrg4bu5p",
+     "status": "to-do"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-10",
+      "taskId": "kymg757lm88kad5i4nmogunp",
+      "title": "Consent (EV_PnC_Consent_ family: registry, decision)",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "not-scanned",
+    "source": "unknown",
+    "sha": "unknown",
+    "filesScanned": 0
+   }
+  },
+  {
+   "name": "EV_PnC_Consent_contracts",
+   "github": "https://github.com/COPUR/EV_PnC_Consent_contracts",
+   "exists": true,
+   "language": "Java",
+   "domain": "Consent Contracts",
+   "placementConfidence": "high",
+   "squad": "consent",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-23",
+     "taskId": "ir8zw7vko9335o7mflgv1won",
+     "status": "in-progress"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-10",
+      "taskId": "kymg757lm88kad5i4nmogunp",
+      "title": "Consent (EV_PnC_Consent_ family: registry, decision)",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "de3297d",
+    "filesScanned": 13
+   }
+  },
+  {
+   "name": "EV_PnC_Consent_decision",
+   "github": "https://github.com/COPUR/EV_PnC_Consent_decision",
+   "exists": true,
+   "language": "Java",
+   "domain": "Consent Decision (PDP)",
+   "placementConfidence": "high",
+   "squad": "consent",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-24",
+     "taskId": "xs9nbm9oc2iyxkys3qrqchma",
+     "status": "in-progress"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-10",
+      "taskId": "kymg757lm88kad5i4nmogunp",
+      "title": "Consent (EV_PnC_Consent_ family: registry, decision)",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "fef9bf6",
+    "filesScanned": 27
+   }
+  },
+  {
+   "name": "EV_PnC_Consent_docs",
+   "github": "https://github.com/COPUR/EV_PnC_Consent_docs",
+   "exists": true,
+   "language": "Go",
+   "domain": "Architecture & Governance",
+   "placementConfidence": "high",
+   "squad": "consent",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-25",
+     "taskId": "vmtbn2ah04hnz00sv36b7d5s",
+     "status": "in-progress"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-10",
+      "taskId": "kymg757lm88kad5i4nmogunp",
+      "title": "Consent (EV_PnC_Consent_ family: registry, decision)",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "9e53d08",
+    "filesScanned": 4
+   }
+  },
+  {
+   "name": "EV_PnC_Consent_infra",
+   "github": "https://github.com/COPUR/EV_PnC_Consent_infra",
+   "exists": true,
+   "language": "HCL",
+   "domain": "Platform Infrastructure",
+   "placementConfidence": "high",
+   "squad": "consent",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-26",
+     "taskId": "nfzc06ifoix5xnaimpq8f6ix",
+     "status": "in-progress"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-10",
+      "taskId": "kymg757lm88kad5i4nmogunp",
+      "title": "Consent (EV_PnC_Consent_ family: registry, decision)",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "9eb3fba",
+    "filesScanned": 16
+   }
+  },
+  {
+   "name": "EV_PnC_Consent_notices",
+   "github": "unknown (GitHub listesinde yok, kartlarda planlanmış)",
+   "exists": false,
+   "language": "unknown",
+   "domain": "unknown",
+   "placementConfidence": "unknown",
+   "squad": "consent",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-27",
+     "taskId": "hininopr37ray9non5or50ji",
+     "status": "to-do"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-10",
+      "taskId": "kymg757lm88kad5i4nmogunp",
+      "title": "Consent (EV_PnC_Consent_ family: registry, decision)",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "not-scanned",
+    "source": "unknown",
+    "sha": "unknown",
+    "filesScanned": 0
+   }
+  },
+  {
+   "name": "EV_PnC_Consent_registry",
+   "github": "https://github.com/COPUR/EV_PnC_Consent_registry",
+   "exists": true,
+   "language": "Java",
+   "domain": "Consent Registry",
+   "placementConfidence": "high",
+   "squad": "consent",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-28",
+     "taskId": "lhkbq9u7nklo1f8dwvvgdooi",
+     "status": "in-progress"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-10",
+      "taskId": "kymg757lm88kad5i4nmogunp",
+      "title": "Consent (EV_PnC_Consent_ family: registry, decision)",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "5d32cfd",
+    "filesScanned": 85
+   }
+  },
+  {
+   "name": "EV_PnC_Consent_tenant-portal",
+   "github": "unknown (GitHub listesinde yok, kartlarda planlanmış)",
+   "exists": false,
+   "language": "unknown",
+   "domain": "unknown",
+   "placementConfidence": "unknown",
+   "squad": "consent",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-29",
+     "taskId": "r2474c502r5naut4kn8gpc17",
+     "status": "to-do"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-10",
+      "taskId": "kymg757lm88kad5i4nmogunp",
+      "title": "Consent (EV_PnC_Consent_ family: registry, decision)",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "not-scanned",
+    "source": "unknown",
+    "sha": "unknown",
+    "filesScanned": 0
+   }
+  },
+  {
+   "name": "EV_PnC_Consent_testkit",
+   "github": "https://github.com/COPUR/EV_PnC_Consent_testkit",
+   "exists": true,
+   "language": "Java",
+   "domain": "Test & Simulation",
+   "placementConfidence": "high",
+   "squad": "consent",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-30",
+     "taskId": "bb9stghvqolvs9ysvwo15i9n",
+     "status": "in-progress"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-10",
+      "taskId": "kymg757lm88kad5i4nmogunp",
+      "title": "Consent (EV_PnC_Consent_ family: registry, decision)",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "66ffb59",
+    "filesScanned": 6
+   }
+  }
+ ],
+ "apis": [
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "type": "asyncapi",
+   "name": "EV Owners Roaming Consent Events",
+   "file": "asyncapi/roaming-consent-events-v1.yaml",
+   "spec": "asyncapi/roaming-consent-events-v1.yaml",
+   "channels": 25,
+   "squad": "consent",
+   "domain": "Consent Contracts",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "type": "openapi",
+   "name": "EV Owners Roaming Consent API",
+   "file": "openapi/consent-v1.yaml",
+   "spec": "openapi/consent-v1.yaml",
+   "version": "1.0.0",
+   "paths": 15,
+   "squad": "consent",
+   "domain": "Consent Contracts",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_decision",
+   "type": "rest",
+   "method": "POST",
+   "path": "/v1/projections/grants",
+   "file": "src/main/java/com/evpnc/consent/decision/api/ProjectionController.java",
+   "squad": "consent",
+   "domain": "Consent Decision (PDP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_decision",
+   "type": "rest",
+   "method": "POST",
+   "path": "/v1/projections/safeguards",
+   "file": "src/main/java/com/evpnc/consent/decision/api/ProjectionController.java",
+   "squad": "consent",
+   "domain": "Consent Decision (PDP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_decision",
+   "type": "rest",
+   "method": "POST",
+   "path": "/v1/decisions:evaluate",
+   "file": "src/main/java/com/evpnc/consent/decision/api/DecisionController.java",
+   "squad": "consent",
+   "domain": "Consent Decision (PDP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/grants/{grantId}/receipt",
+   "file": "src/main/java/com/evpnc/consent/registry/receipts/ReceiptController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/grants/{grantId}/receipts",
+   "file": "src/main/java/com/evpnc/consent/registry/receipts/ReceiptController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/grants/{grantId}",
+   "file": "src/main/java/com/evpnc/consent/registry/grants/GrantController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/grants/{grantId}/revoke",
+   "file": "src/main/java/com/evpnc/consent/registry/grants/GrantController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/grants",
+   "file": "src/main/java/com/evpnc/consent/registry/grants/GrantController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/grants",
+   "file": "src/main/java/com/evpnc/consent/registry/grants/GrantController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/safeguards/{hubId}",
+   "file": "src/main/java/com/evpnc/consent/registry/safeguards/SafeguardController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/safeguards/{hubId}/revoke",
+   "file": "src/main/java/com/evpnc/consent/registry/safeguards/SafeguardController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/safeguards",
+   "file": "src/main/java/com/evpnc/consent/registry/safeguards/SafeguardController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/safeguards",
+   "file": "src/main/java/com/evpnc/consent/registry/safeguards/SafeguardController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/notices/{noticeId}",
+   "file": "src/main/java/com/evpnc/consent/registry/notices/NoticeController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/notices",
+   "file": "src/main/java/com/evpnc/consent/registry/notices/NoticeController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/notices",
+   "file": "src/main/java/com/evpnc/consent/registry/notices/NoticeController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/rights/requests/{requestId}",
+   "file": "src/main/java/com/evpnc/consent/registry/rights/RightsController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/rights/requests/{requestId}/resolve",
+   "file": "src/main/java/com/evpnc/consent/registry/rights/RightsController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/rights/requests",
+   "file": "src/main/java/com/evpnc/consent/registry/rights/RightsController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/rights/requests",
+   "file": "src/main/java/com/evpnc/consent/registry/rights/RightsController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/propagation/tasks",
+   "file": "src/main/java/com/evpnc/consent/registry/propagation/PropagationController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/propagation/dispatch",
+   "file": "src/main/java/com/evpnc/consent/registry/propagation/PropagationController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/propagation/tasks/{taskId}/ack",
+   "file": "src/main/java/com/evpnc/consent/registry/propagation/PropagationController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/decisions/evaluate",
+   "file": "src/main/java/com/evpnc/consent/registry/decision/DecisionController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/decisions/audit",
+   "file": "src/main/java/com/evpnc/consent/registry/decision/DecisionController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/catalogue/hubs",
+   "file": "src/main/java/com/evpnc/consent/registry/catalogue/CatalogueController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/catalogue/hubs",
+   "file": "src/main/java/com/evpnc/consent/registry/catalogue/CatalogueController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/v1/catalogue/purposes",
+   "file": "src/main/java/com/evpnc/consent/registry/catalogue/CatalogueController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PnC_Consent_registry",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/catalogue/purposes",
+   "file": "src/main/java/com/evpnc/consent/registry/catalogue/CatalogueController.java",
+   "squad": "consent",
+   "domain": "Consent Registry",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  }
+ ],
+ "integrations": [
+  {
+   "repo": "EV_PnC_Consent_decision",
+   "target": "errors.evpnc.org",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "src/main/java/com/evpnc/consent/decision/api/DecisionExceptionHandler.java"
+   ],
+   "domain": "Consent Decision (PDP)",
+   "kaneoCards": [
+    "DOM-17",
+    "DOM-10"
+   ]
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:roamingGrantChanged",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:safeguardChanged",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:noticePublished",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:rightsRequestChanged",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:revocationPropagationChanged",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:grantEventLogged",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:decisionLogged",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:publishRoamingGrantActive",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:publishRoamingGrantRevoked",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:publishSafeguardChanged",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:consumeRoamingGrantChanges",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:consumeSafeguardChanges",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:publishNoticePublished",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:consumeNoticePublished",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:publishRightsRequestChanged",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:consumeRightsRequestChanges",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:publishRevocationPropagationChanged",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:consumeRevocationPropagationChanges",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:publishGrantEventLogged",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:consumeGrantEventLogged",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:publishDecisionLogged",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_contracts",
+   "target": "topic:consumeDecisionLogged",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "asyncapi/roaming-consent-events-v1.yaml"
+   ],
+   "domain": "Consent Contracts",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PnC_Consent_decision",
+   "target": "topic:ev.consent.decision-logged.v1",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "src/main/java/com/evpnc/consent/decision/model/DecisionLoggedEvent.java"
+   ],
+   "domain": "Consent Decision (PDP)",
+   "kaneoCards": []
+  },
+  {
+   "repo": "(çoklu)",
+   "target": "product:ev-pnc-platform",
+   "kind": "product-dependency",
+   "category": "internal-product",
+   "direction": "outbound",
+   "protocol": "evidence-link/name-ref/url-ref",
+   "owner": "ev-pnc-platform",
+   "strength": "kod/CI/yapılandırma atfı",
+   "repoPairs": [
+    "EV_PnC_Consent_contracts -> EV_PNC_docs",
+    "EV_PnC_Consent_contracts -> EV_PNC_hub-contracts",
+    "EV_PnC_Consent_contracts -> EV_PNC_hub-gateway",
+    "EV_PnC_Consent_contracts -> EV_PNC_infra",
+    "EV_PnC_Consent_contracts -> EV_PNC_infra-modules",
+    "EV_PnC_Consent_contracts -> EV_PNC_invoicing",
+    "EV_PnC_Consent_contracts -> EV_PNC_ocpi-emsp",
+    "EV_PnC_Consent_contracts -> EV_PNC_ocpi-model",
+    "EV_PnC_Consent_contracts -> EV_PNC_payments",
+    "EV_PnC_Consent_contracts -> EV_PNC_pilot-analytics",
+    "EV_PnC_Consent_contracts -> EV_PNC_planner",
+    "EV_PnC_Consent_contracts -> EV_PNC_simulator",
+    "EV_PnC_Consent_contracts -> EV_PNC_telemetry",
+    "EV_PnC_Consent_decision -> EV_PNC_docs",
+    "EV_PnC_Consent_decision -> EV_PNC_hub-contracts",
+    "EV_PnC_Consent_decision -> EV_PNC_hub-gateway",
+    "EV_PnC_Consent_decision -> EV_PNC_infra",
+    "EV_PnC_Consent_decision -> EV_PNC_infra-modules",
+    "EV_PnC_Consent_decision -> EV_PNC_invoicing",
+    "EV_PnC_Consent_decision -> EV_PNC_ocpi-emsp"
+   ],
+   "repoPairCount": 78,
+   "hits": 142,
+   "evidence": [
+    "BACKLOG.md",
+    "CLAUDE.md",
+    "architecture/repo-plan.md",
+    "compliance/tr-05-governance-signoff-record.md",
+    "repo description: \"reuses EV_PNC_infra modules\"",
+    "url:.github/workflows/auditor.yml",
+    "url:.github/workflows/review.yml"
+   ],
+   "domain": "unknown",
+   "kaneoCards": []
+  }
+ ],
+ "mcpServers": [
+  {
+   "id": "mcp-consent",
+   "name": "agent-squads-mcp-consent-agent-1",
+   "agent": "consent-agent",
+   "scope": "squad",
+   "transport": "streamable-http",
+   "endpoint": "http://127.0.0.1:7102/mcp",
+   "port": 7102,
+   "health": "up",
+   "server": "kaneo-mcp",
+   "version": "0.1.14",
+   "protocolVersion": "2025-03-26",
+   "tools": [
+    "whoami",
+    "list_workspaces",
+    "list_projects",
+    "get_project",
+    "create_project",
+    "update_project",
+    "list_tasks",
+    "get_task",
+    "get_task_by_ticket_id",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "list_task_comments",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "list_workspace_labels",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "get_task_relations",
+    "delete_task_relation",
+    "delete_label",
+    "list_workspace_members",
+    "search",
+    "list_project_columns",
+    "list_project_custom_fields",
+    "get_task_custom_field_values",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "list_task_time_entries",
+    "get_time_entry",
+    "create_time_entry",
+    "update_time_entry",
+    "list_task_activity",
+    "list_notifications"
+   ],
+   "writeTools": [
+    "create_project",
+    "update_project",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "delete_task_relation",
+    "delete_label",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "create_time_entry",
+    "update_time_entry"
+   ],
+   "gatewayPath": "/mcp/consent",
+   "lastProbe": "2026-12-03T09:41:42+03:00"
+  }
+ ],
+ "gateway": {
+  "registryApi": "/registry/ev-pnc-consent",
+  "mcpRoutes": [
+   "/mcp/consent"
+  ]
+ },
+ "updatedAt": "2026-12-03T09:41:42+03:00"
+}

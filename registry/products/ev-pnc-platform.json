@@ -1,0 +1,2426 @@
+{
+ "id": "ev-pnc-platform",
+ "name": "EV PnC Platform",
+ "workspace": {
+  "id": "ev-pnc",
+  "name": "EV PnC Tribe",
+  "kaneoWorkspaceId": "MjZBRLwv4FQa7jCsowZJmJByHUNP6V6X"
+ },
+ "owner": {
+  "tribe": "EV PnC Tribe",
+  "squads": [
+   "navigation",
+   "roaming",
+   "telemetry",
+   "platform",
+   "invoicing",
+   "payments",
+   "security"
+  ]
+ },
+ "lifecycle": "development",
+ "environment": "local (Mac, Docker Desktop)",
+ "nfrClass": "kritik",
+ "kaneo": {
+  "productCards": [
+   {
+    "ticket": "PRD-1",
+    "taskId": "nnn0budn0pbc9t9ses7e46nr",
+    "status": "to-do"
+   },
+   {
+    "ticket": "PRD-2",
+    "taskId": "ikbh60vy735mb0fgedpbb0w6",
+    "status": "in-progress"
+   },
+   {
+    "ticket": "PRD-3",
+    "taskId": "qa4yrlpuz4avh20gynieomeg",
+    "status": "in-progress"
+   },
+   {
+    "ticket": "PRD-4",
+    "taskId": "bhbnq7511ff1bof3562cu5fm",
+    "status": "in-progress"
+   },
+   {
+    "ticket": "PRD-5",
+    "taskId": "ydddpb7s9jfs5cbcmp2r3koe",
+    "status": "in-progress"
+   },
+   {
+    "ticket": "PRD-6",
+    "taskId": "si7s8d29311dda0e6yguacgh",
+    "status": "in-progress"
+   },
+   {
+    "ticket": "PRD-7",
+    "taskId": "axmgrseu36bferyaq8o7uwqu",
+    "status": "in-review"
+   },
+   {
+    "ticket": "PRD-8",
+    "taskId": "axrjh982pewwcit9x300przo",
+    "status": "in-review"
+   },
+   {
+    "ticket": "PRD-9",
+    "taskId": "m06k4je5u2kgrvi7j3cqihp7",
+    "status": "to-do"
+   },
+   {
+    "ticket": "PRD-10",
+    "taskId": "rpd24utunfq5h49wtqtx2mxk",
+    "status": "to-do"
+   },
+   {
+    "ticket": "PRD-11",
+    "taskId": "drpn5lkt5ylpx5b8b3y0vpm5",
+    "status": "to-do"
+   },
+   {
+    "ticket": "PRD-12",
+    "taskId": "kti3m1fhlzwmopdhu1dow6t1",
+    "status": "in-progress"
+   },
+   {
+    "ticket": "PRD-13",
+    "taskId": "t265gvf696pfecedfhttici1",
+    "status": "in-progress"
+   },
+   {
+    "ticket": "PRD-14",
+    "taskId": "n1m7ig4z8ukxx5r97a725aby",
+    "status": "in-progress"
+   },
+   {
+    "ticket": "PRD-15",
+    "taskId": "x8kc9idcztk6taivu8fubxog",
+    "status": "in-progress"
+   },
+   {
+    "ticket": "PRD-16",
+    "taskId": "dre7o61irgr494e48r6krid5",
+    "status": "in-progress"
+   },
+   {
+    "ticket": "PRD-17",
+    "taskId": "j8p79lowhqdy2uldot7ff1uf",
+    "status": "to-do"
+   },
+   {
+    "ticket": "PRD-18",
+    "taskId": "zx3t4rm07o2xsdnzef6im2wr",
+    "status": "to-do"
+   },
+   {
+    "ticket": "PRD-19",
+    "taskId": "c5vbpwotk9di6sm4uc0fntn3",
+    "status": "to-do"
+   },
+   {
+    "ticket": "PRD-20",
+    "taskId": "bnj0g12zdna08f71wb4syexn",
+    "status": "in-progress"
+   },
+   {
+    "ticket": "PRD-21",
+    "taskId": "ehsdq8kqymdq2mbmz4nhsiyc",
+    "status": "in-progress"
+   }
+  ],
+  "domainCards": [
+   {
+    "status": "done",
+    "taskId": "cr321sclbxz4h1ntyn3422ag",
+    "ticket": "DOM-11",
+    "title": "eMSP / OCPI server"
+   },
+   {
+    "status": "done",
+    "taskId": "exeatiwyqcy2fnd6a7f5nisa",
+    "ticket": "DOM-16",
+    "title": "DDD dokümanında domain'i olmayan repolar (platform ve kanallar)"
+   },
+   {
+    "status": "done",
+    "taskId": "k66rgngs04xae6cfsr4renj9",
+    "ticket": "DOM-13",
+    "title": "OCPI model (Published Language / shared kernel)"
+   },
+   {
+    "status": "done",
+    "taskId": "s1os2r7hmi15sie64s7fqwrz",
+    "ticket": "DOM-14",
+    "title": "Invoicing"
+   },
+   {
+    "status": "done",
+    "taskId": "s4ivgp77up0tinzsrg37ewcn",
+    "ticket": "DOM-12",
+    "title": "Roaming hubs (hub-gateway adapters, hub-contracts)"
+   },
+   {
+    "status": "in-progress",
+    "taskId": "ac6jps9k97k0gco9sklixfli",
+    "ticket": "DOM-8",
+    "title": "Telemetry (charger data foundation)"
+   },
+   {
+    "status": "in-progress",
+    "taskId": "nlwz1eaewqn8pzdoecidmfvi",
+    "ticket": "DOM-9",
+    "title": "Pilot analytics (corridor KPIs)"
+   },
+   {
+    "status": "in-progress",
+    "taskId": "q39858ebkemyuymxrhmf10ui",
+    "ticket": "DOM-5",
+    "title": "Payments orchestration"
+   },
+   {
+    "status": "in-progress",
+    "taskId": "r82yrw8v70vgq6rq9xk5okb0",
+    "ticket": "DOM-4",
+    "title": "Pricing (effective price, ADR-0006 guest formula)"
+   },
+   {
+    "status": "in-progress",
+    "taskId": "ufon4wv5eb98s9f94uud44ki",
+    "ticket": "DOM-3",
+    "title": "Policy engine (driver policies)"
+   },
+   {
+    "status": "in-progress",
+    "taskId": "xki7r5uvrv3xjsh7a291nmpl",
+    "ticket": "DOM-6",
+    "title": "Plug&Charge and vehicle-identity"
+   },
+   {
+    "status": "in-progress",
+    "taskId": "z1zbzwpbcrnlsoxailyikd0m",
+    "ticket": "DOM-7",
+    "title": "Loyalty (incl. customer-profile module)"
+   },
+   {
+    "status": "to-do",
+    "taskId": "k25oeae2siswwicjds2idq2q",
+    "ticket": "DOM-1",
+    "title": "Corridor planning (planner, energy-profile, queue prediction)"
+   },
+   {
+    "status": "to-do",
+    "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+    "ticket": "DOM-17",
+    "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası"
+   }
+  ],
+  "noProductBoard": false
+ },
+ "repositories": [
+  {
+   "name": "EV_PNC_api-gateway",
+   "github": "unknown (GitHub listesinde yok, kartlarda planlanmış)",
+   "exists": false,
+   "language": "unknown",
+   "domain": "unknown",
+   "placementConfidence": "unknown",
+   "squad": "platform",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-1",
+     "taskId": "nnn0budn0pbc9t9ses7e46nr",
+     "status": "to-do"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-16",
+      "taskId": "exeatiwyqcy2fnd6a7f5nisa",
+      "title": "DDD dokümanında domain'i olmayan repolar (platform ve kanallar)",
+      "status": "done"
+     }
+    ]
+   },
+   "scan": {
+    "status": "not-scanned",
+    "source": "unknown",
+    "sha": "unknown",
+    "filesScanned": 0
+   }
+  },
+  {
+   "name": "EV_PNC_docs",
+   "github": "https://github.com/COPUR/EV_PNC_docs",
+   "exists": true,
+   "language": "Go",
+   "domain": "Architecture & Governance",
+   "placementConfidence": "high",
+   "squad": "platform",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-2",
+     "taskId": "ikbh60vy735mb0fgedpbb0w6",
+     "status": "in-progress"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-16",
+      "taskId": "exeatiwyqcy2fnd6a7f5nisa",
+      "title": "DDD dokümanında domain'i olmayan repolar (platform ve kanallar)",
+      "status": "done"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "1529ef3",
+    "filesScanned": 9
+   }
+  },
+  {
+   "name": "EV_PNC_hub-contracts",
+   "github": "https://github.com/COPUR/EV_PNC_hub-contracts",
+   "exists": true,
+   "language": "Gherkin",
+   "domain": "Roaming Hub Integration",
+   "placementConfidence": "high",
+   "squad": "roaming",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-3",
+     "taskId": "qa4yrlpuz4avh20gynieomeg",
+     "status": "in-progress"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-12",
+      "taskId": "s4ivgp77up0tinzsrg37ewcn",
+      "title": "Roaming hubs (hub-gateway adapters, hub-contracts)",
+      "status": "done"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "yerel kopya",
+    "sha": "c0c42d9",
+    "filesScanned": 24
+   }
+  },
+  {
+   "name": "EV_PNC_hub-gateway",
+   "github": "https://github.com/COPUR/EV_PNC_hub-gateway",
+   "exists": true,
+   "language": "Java",
+   "domain": "Roaming Hub Integration",
+   "placementConfidence": "high",
+   "squad": "roaming",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-4",
+     "taskId": "bhbnq7511ff1bof3562cu5fm",
+     "status": "in-progress"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-12",
+      "taskId": "s4ivgp77up0tinzsrg37ewcn",
+      "title": "Roaming hubs (hub-gateway adapters, hub-contracts)",
+      "status": "done"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "yerel kopya",
+    "sha": "c834fce",
+    "filesScanned": 106
+   }
+  },
+  {
+   "name": "EV_PNC_infra",
+   "github": "https://github.com/COPUR/EV_PNC_infra",
+   "exists": true,
+   "language": "HCL",
+   "domain": "Platform Infrastructure",
+   "placementConfidence": "high",
+   "squad": "platform",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-5",
+     "taskId": "ydddpb7s9jfs5cbcmp2r3koe",
+     "status": "in-progress"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-16",
+      "taskId": "exeatiwyqcy2fnd6a7f5nisa",
+      "title": "DDD dokümanında domain'i olmayan repolar (platform ve kanallar)",
+      "status": "done"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "8d2b54e",
+    "filesScanned": 21
+   }
+  },
+  {
+   "name": "EV_PNC_infra-modules",
+   "github": "https://github.com/COPUR/EV_PNC_infra-modules",
+   "exists": true,
+   "language": "Go",
+   "domain": "Platform Infrastructure",
+   "placementConfidence": "high",
+   "squad": "platform",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-6",
+     "taskId": "si7s8d29311dda0e6yguacgh",
+     "status": "in-progress"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-16",
+      "taskId": "exeatiwyqcy2fnd6a7f5nisa",
+      "title": "DDD dokümanında domain'i olmayan repolar (platform ve kanallar)",
+      "status": "done"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "f00e29f",
+    "filesScanned": 41
+   }
+  },
+  {
+   "name": "EV_PNC_invoicing",
+   "github": "https://github.com/COPUR/EV_PNC_invoicing",
+   "exists": true,
+   "language": "Java",
+   "domain": "Invoicing",
+   "placementConfidence": "high",
+   "squad": "invoicing",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-7",
+     "taskId": "axmgrseu36bferyaq8o7uwqu",
+     "status": "in-review"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-14",
+      "taskId": "s1os2r7hmi15sie64s7fqwrz",
+      "title": "Invoicing",
+      "status": "done"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "b6bb6d1",
+    "filesScanned": 7
+   }
+  },
+  {
+   "name": "EV_PNC_loyalty",
+   "github": "https://github.com/COPUR/EV_PNC_loyalty",
+   "exists": true,
+   "language": "Java",
+   "domain": "Loyalty",
+   "placementConfidence": "high",
+   "squad": "unknown",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-8",
+     "taskId": "axrjh982pewwcit9x300przo",
+     "status": "in-review"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-7",
+      "taskId": "z1zbzwpbcrnlsoxailyikd0m",
+      "title": "Loyalty (incl. customer-profile module)",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "1ec7d58",
+    "filesScanned": 7
+   }
+  },
+  {
+   "name": "EV_PNC_mobile",
+   "github": "unknown (GitHub listesinde yok, kartlarda planlanmış)",
+   "exists": false,
+   "language": "unknown",
+   "domain": "unknown",
+   "placementConfidence": "unknown",
+   "squad": "navigation",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-9",
+     "taskId": "m06k4je5u2kgrvi7j3cqihp7",
+     "status": "to-do"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-16",
+      "taskId": "exeatiwyqcy2fnd6a7f5nisa",
+      "title": "DDD dokümanında domain'i olmayan repolar (platform ve kanallar)",
+      "status": "done"
+     }
+    ]
+   },
+   "scan": {
+    "status": "not-scanned",
+    "source": "unknown",
+    "sha": "unknown",
+    "filesScanned": 0
+   }
+  },
+  {
+   "name": "EV_PNC_national-consent",
+   "github": "unknown (GitHub listesinde yok, kartlarda planlanmış)",
+   "exists": false,
+   "language": "unknown",
+   "domain": "unknown",
+   "placementConfidence": "unknown",
+   "squad": "consent",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-10",
+     "taskId": "rpd24utunfq5h49wtqtx2mxk",
+     "status": "to-do"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-16",
+      "taskId": "exeatiwyqcy2fnd6a7f5nisa",
+      "title": "DDD dokümanında domain'i olmayan repolar (platform ve kanallar)",
+      "status": "done"
+     }
+    ]
+   },
+   "scan": {
+    "status": "not-scanned",
+    "source": "unknown",
+    "sha": "unknown",
+    "filesScanned": 0
+   }
+  },
+  {
+   "name": "EV_PNC_national-data",
+   "github": "unknown (GitHub listesinde yok, kartlarda planlanmış)",
+   "exists": false,
+   "language": "unknown",
+   "domain": "unknown",
+   "placementConfidence": "unknown",
+   "squad": "telemetry",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-11",
+     "taskId": "drpn5lkt5ylpx5b8b3y0vpm5",
+     "status": "to-do"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-16",
+      "taskId": "exeatiwyqcy2fnd6a7f5nisa",
+      "title": "DDD dokümanında domain'i olmayan repolar (platform ve kanallar)",
+      "status": "done"
+     }
+    ]
+   },
+   "scan": {
+    "status": "not-scanned",
+    "source": "unknown",
+    "sha": "unknown",
+    "filesScanned": 0
+   }
+  },
+  {
+   "name": "EV_PNC_ocpi-emsp",
+   "github": "https://github.com/COPUR/EV_PNC_ocpi-emsp",
+   "exists": true,
+   "language": "Java",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "placementConfidence": "high",
+   "squad": "roaming",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-12",
+     "taskId": "kti3m1fhlzwmopdhu1dow6t1",
+     "status": "in-progress"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-11",
+      "taskId": "cr321sclbxz4h1ntyn3422ag",
+      "title": "eMSP / OCPI server",
+      "status": "done"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "c96f957",
+    "filesScanned": 65
+   }
+  },
+  {
+   "name": "EV_PNC_ocpi-model",
+   "github": "https://github.com/COPUR/EV_PNC_ocpi-model",
+   "exists": true,
+   "language": "Java",
+   "domain": "Shared Kernel (canonical OCPI model)",
+   "placementConfidence": "high",
+   "squad": "roaming",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-13",
+     "taskId": "t265gvf696pfecedfhttici1",
+     "status": "in-progress"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-13",
+      "taskId": "k66rgngs04xae6cfsr4renj9",
+      "title": "OCPI model (Published Language / shared kernel)",
+      "status": "done"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "4877a05",
+    "filesScanned": 108
+   }
+  },
+  {
+   "name": "EV_PNC_payments",
+   "github": "https://github.com/COPUR/EV_PNC_payments",
+   "exists": true,
+   "language": "Java",
+   "domain": "Payments",
+   "placementConfidence": "high",
+   "squad": "payments",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-14",
+     "taskId": "n1m7ig4z8ukxx5r97a725aby",
+     "status": "in-progress"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-5",
+      "taskId": "q39858ebkemyuymxrhmf10ui",
+      "title": "Payments orchestration",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "1194bd0",
+    "filesScanned": 7
+   }
+  },
+  {
+   "name": "EV_PNC_pilot-analytics",
+   "github": "https://github.com/COPUR/EV_PNC_pilot-analytics",
+   "exists": true,
+   "language": "Java",
+   "domain": "Pilot Analytics",
+   "placementConfidence": "high",
+   "squad": "telemetry",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-15",
+     "taskId": "x8kc9idcztk6taivu8fubxog",
+     "status": "in-progress"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-9",
+      "taskId": "nlwz1eaewqn8pzdoecidmfvi",
+      "title": "Pilot analytics (corridor KPIs)",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "yerel kopya",
+    "sha": "ce31fe3",
+    "filesScanned": 17
+   }
+  },
+  {
+   "name": "EV_PNC_planner",
+   "github": "https://github.com/COPUR/EV_PNC_planner",
+   "exists": true,
+   "language": "Go",
+   "domain": "Trip Planning",
+   "placementConfidence": "high",
+   "squad": "navigation",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-16",
+     "taskId": "dre7o61irgr494e48r6krid5",
+     "status": "in-progress"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-1",
+      "taskId": "k25oeae2siswwicjds2idq2q",
+      "title": "Corridor planning (planner, energy-profile, queue prediction)",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "a9d5b9b",
+    "filesScanned": 5
+   }
+  },
+  {
+   "name": "EV_PNC_plugcharge",
+   "github": "unknown (GitHub listesinde yok, kartlarda planlanmış)",
+   "exists": false,
+   "language": "unknown",
+   "domain": "unknown",
+   "placementConfidence": "unknown",
+   "squad": "payments",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-17",
+     "taskId": "j8p79lowhqdy2uldot7ff1uf",
+     "status": "to-do"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-6",
+      "taskId": "xki7r5uvrv3xjsh7a291nmpl",
+      "title": "Plug&Charge and vehicle-identity",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "not-scanned",
+    "source": "unknown",
+    "sha": "unknown",
+    "filesScanned": 0
+   }
+  },
+  {
+   "name": "EV_PNC_policy-engine",
+   "github": "unknown (GitHub listesinde yok, kartlarda planlanmış)",
+   "exists": false,
+   "language": "unknown",
+   "domain": "unknown",
+   "placementConfidence": "unknown",
+   "squad": "payments",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-18",
+     "taskId": "zx3t4rm07o2xsdnzef6im2wr",
+     "status": "to-do"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-3",
+      "taskId": "ufon4wv5eb98s9f94uud44ki",
+      "title": "Policy engine (driver policies)",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "not-scanned",
+    "source": "unknown",
+    "sha": "unknown",
+    "filesScanned": 0
+   }
+  },
+  {
+   "name": "EV_PNC_pricing",
+   "github": "unknown (GitHub listesinde yok, kartlarda planlanmış)",
+   "exists": false,
+   "language": "unknown",
+   "domain": "unknown",
+   "placementConfidence": "unknown",
+   "squad": "payments",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-19",
+     "taskId": "c5vbpwotk9di6sm4uc0fntn3",
+     "status": "to-do"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-4",
+      "taskId": "r82yrw8v70vgq6rq9xk5okb0",
+      "title": "Pricing (effective price, ADR-0006 guest formula)",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "not-scanned",
+    "source": "unknown",
+    "sha": "unknown",
+    "filesScanned": 0
+   }
+  },
+  {
+   "name": "EV_PNC_simulator",
+   "github": "https://github.com/COPUR/EV_PNC_simulator",
+   "exists": true,
+   "language": "Go",
+   "domain": "Test & Simulation",
+   "placementConfidence": "high",
+   "squad": "platform",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-20",
+     "taskId": "bnj0g12zdna08f71wb4syexn",
+     "status": "in-progress"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-16",
+      "taskId": "exeatiwyqcy2fnd6a7f5nisa",
+      "title": "DDD dokümanında domain'i olmayan repolar (platform ve kanallar)",
+      "status": "done"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "yerel kopya",
+    "sha": "9c46fb9",
+    "filesScanned": 18
+   }
+  },
+  {
+   "name": "EV_PNC_telemetry",
+   "github": "https://github.com/COPUR/EV_PNC_telemetry",
+   "exists": true,
+   "language": "Go",
+   "domain": "Charger Telemetry",
+   "placementConfidence": "high",
+   "squad": "telemetry",
+   "kaneo": {
+    "productCard": {
+     "ticket": "PRD-21",
+     "taskId": "ehsdq8kqymdq2mbmz4nhsiyc",
+     "status": "in-progress"
+    },
+    "domainCards": [
+     {
+      "ticket": "DOM-17",
+      "taskId": "khrxqzhdjbkgc9wjs6m4bjdh",
+      "title": "[TRIBE-MAP] Domain → squad → repo → feature haritası",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-8",
+      "taskId": "ac6jps9k97k0gco9sklixfli",
+      "title": "Telemetry (charger data foundation)",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "yerel kopya",
+    "sha": "98e3770",
+    "filesScanned": 23
+   }
+  }
+ ],
+ "apis": [
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "type": "openapi",
+   "name": "OICP 2.3 EMP (pinned subset)",
+   "file": "_sources/hubject-oicp-2.3-emp.openapi.yaml",
+   "spec": "_sources/hubject-oicp-2.3-emp.openapi.yaml",
+   "version": "2.3.0",
+   "paths": 14,
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "type": "openapi",
+   "name": "CCP Interface Description",
+   "file": "_sources/hubject-opcp-ccp.mo.openapi.json",
+   "spec": "_sources/hubject-opcp-ccp.mo.openapi.json",
+   "version": "1.0",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "type": "openapi",
+   "name": "CPS Interface Description",
+   "file": "_sources/hubject-opcp-cps.mo.openapi.json",
+   "spec": "_sources/hubject-opcp-cps.mo.openapi.json",
+   "version": "1.0",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "type": "openapi",
+   "name": "OICP 2.3 CPO (pinned subset)",
+   "file": "_sources/hubject-oicp-2.3-cpo.openapi.yaml",
+   "spec": "_sources/hubject-oicp-2.3-cpo.openapi.yaml",
+   "version": "2.3.0",
+   "paths": 12,
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "type": "openapi",
+   "name": "RCP Interface Description",
+   "file": "_sources/hubject-opcp-rcp.mo.openapi.json",
+   "spec": "_sources/hubject-opcp-rcp.mo.openapi.json",
+   "version": "1.1",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "type": "openapi",
+   "name": "PCP Interface Description",
+   "file": "_sources/hubject-opcp-pcp.mo.openapi.json",
+   "spec": "_sources/hubject-opcp-pcp.mo.openapi.json",
+   "version": "1.0",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "type": "openapi",
+   "name": "Webhooks Interface Description",
+   "file": "_sources/hubject-opcp-webhooks.mo.openapi.json",
+   "spec": "_sources/hubject-opcp-webhooks.mo.openapi.json",
+   "version": "1.0",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "type": "openapi",
+   "name": "EST",
+   "file": "_sources/hubject-opcp-est.mo.openapi.json",
+   "spec": "_sources/hubject-opcp-est.mo.openapi.json",
+   "version": "1.0",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "type": "asyncapi",
+   "name": "GIREVE Trust Platform (PNCP) webhooks, eMSP view",
+   "file": "profiles/gireve-pncp-events.asyncapi.yaml",
+   "spec": "profiles/gireve-pncp-events.asyncapi.yaml",
+   "channels": 3,
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "type": "asyncapi",
+   "name": "Hubject OPCP webhook events (eMSP / MO receiver)",
+   "file": "profiles/hubject-opcp-events.asyncapi.yaml",
+   "spec": "profiles/hubject-opcp-events.asyncapi.yaml",
+   "channels": 4,
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_hub-gateway",
+   "type": "asyncapi",
+   "name": "Hubject OPCP webhook events (eMSP / MO receiver)",
+   "file": "hub-hubject/bin/main/profiles/hubject-opcp-events.asyncapi.yaml",
+   "spec": "hub-hubject/bin/main/profiles/hubject-opcp-events.asyncapi.yaml",
+   "channels": 4,
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_hub-gateway",
+   "type": "asyncapi",
+   "name": "GIREVE Trust Platform (PNCP) webhooks, eMSP view",
+   "file": "hub-gireve/bin/main/profiles/gireve-pncp-events.asyncapi.yaml",
+   "spec": "hub-gireve/bin/main/profiles/gireve-pncp-events.asyncapi.yaml",
+   "channels": 3,
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration",
+   "status": "spec-file",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/ocpi/2.2.1/tariffs/{countryCode}/{partyId}/{tariffId}",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/tariffs/TariffRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "GET",
+   "path": "/ocpi/2.2.1/tariffs/{countryCode}/{partyId}/{tariffId}",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/tariffs/TariffRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "DELETE",
+   "path": "/ocpi/2.2.1/tariffs/{countryCode}/{partyId}/{tariffId}",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/tariffs/TariffRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "GET",
+   "path": "/ocpi/versions",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/versions/VersionsRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "GET",
+   "path": "/ocpi/2.2.1",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/versions/VersionsRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "POST",
+   "path": "/ocpi/2.2.1/cdrs",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/cdrs/CdrRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "GET",
+   "path": "/ocpi/2.2.1/cdrs/{countryCode}/{partyId}/{cdrId}",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/cdrs/CdrRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/ocpi/2.2.1/sessions/{countryCode}/{partyId}/{sessionId}",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/sessions/SessionRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "PATCH",
+   "path": "/ocpi/2.2.1/sessions/{countryCode}/{partyId}/{sessionId}",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/sessions/SessionRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "GET",
+   "path": "/ocpi/2.2.1/sessions/{countryCode}/{partyId}/{sessionId}",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/sessions/SessionRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/ocpi/2.2.1/locations/{countryCode}/{partyId}/{locationId}",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/locations/LocationRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "PATCH",
+   "path": "/ocpi/2.2.1/locations/{countryCode}/{partyId}/{locationId}",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/locations/LocationRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "PATCH",
+   "path": "/ocpi/2.2.1/locations/{countryCode}/{partyId}/{locationId}/{evseUid}",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/locations/LocationRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "GET",
+   "path": "/ocpi/2.2.1/locations/{countryCode}/{partyId}/{locationId}",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/locations/LocationRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "GET",
+   "path": "/ocpi/2.2.1/locations/{countryCode}/{partyId}/{locationId}/{evseUid}",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/locations/LocationRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "POST",
+   "path": "/ocpi/2.2.1/tokens/{tokenUid}/authorize",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/authorize/AuthorizeRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "POST",
+   "path": "/ocpi/2.2.1/authorize",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/authorize/AuthorizeRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "POST",
+   "path": "/ocpi/2.2.1/commands/{command}/{uid}",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/commands/CommandRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "GET",
+   "path": "/ocpi/2.2.1/commands/{uid}",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/commands/CommandRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "GET",
+   "path": "/ocpi/2.2.1/tokens",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/tokens/TokenRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "GET",
+   "path": "/ocpi/2.2.1/tokens/{countryCode}/{partyId}/{tokenUid}",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/tokens/TokenRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "GET",
+   "path": "/ocpi/2.2.1/credentials",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/credentials/CredentialsRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "POST",
+   "path": "/ocpi/2.2.1/credentials",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/credentials/CredentialsRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "PUT",
+   "path": "/ocpi/2.2.1/credentials",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/credentials/CredentialsRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "type": "rest",
+   "method": "DELETE",
+   "path": "/ocpi/2.2.1/credentials",
+   "file": "src/main/java/com/evpnc/ocpi/emsp/modules/credentials/CredentialsRoutes.java",
+   "squad": "roaming",
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_pilot-analytics",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/pilot/kpis",
+   "file": "src/main/java/com/evpnc/pilotanalytics/adapter/PilotAnalyticsController.java",
+   "squad": "telemetry",
+   "domain": "Pilot Analytics",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_pilot-analytics",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/pilot/price-sheet",
+   "file": "src/main/java/com/evpnc/pilotanalytics/adapter/PilotAnalyticsController.java",
+   "squad": "telemetry",
+   "domain": "Pilot Analytics",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_pilot-analytics",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/v1/pilot/dashboard",
+   "file": "src/main/java/com/evpnc/pilotanalytics/adapter/PilotAnalyticsController.java",
+   "squad": "telemetry",
+   "domain": "Pilot Analytics",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_simulator",
+   "type": "rest",
+   "method": "ANY",
+   "path": "/ocpi/versions",
+   "file": "internal/gireve/gireve_test.go",
+   "squad": "platform",
+   "domain": "Test & Simulation",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_simulator",
+   "type": "rest",
+   "method": "ANY",
+   "path": "/ocpi/2.2.1",
+   "file": "internal/gireve/gireve_test.go",
+   "squad": "platform",
+   "domain": "Test & Simulation",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_simulator",
+   "type": "rest",
+   "method": "ANY",
+   "path": "/ocpi/2.2.1/credentials",
+   "file": "internal/gireve/gireve_test.go",
+   "squad": "platform",
+   "domain": "Test & Simulation",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_simulator",
+   "type": "rest",
+   "method": "ANY",
+   "path": "/ocpi/2.2.1/tokens/",
+   "file": "internal/gireve/gireve_test.go",
+   "squad": "platform",
+   "domain": "Test & Simulation",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "EV_PNC_simulator",
+   "type": "rest",
+   "method": "ANY",
+   "path": "/",
+   "file": "internal/gireve/gireve_test.go",
+   "squad": "platform",
+   "domain": "Test & Simulation",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  }
+ ],
+ "integrations": [
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "target": "service-qa.hubject.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "_sources/hubject-oicp-2.3-emp.openapi.yaml"
+   ],
+   "domain": "Roaming Hub Integration",
+   "kaneoCards": [
+    "DOM-17",
+    "DOM-12"
+   ]
+  },
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "target": "service.hubject.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "_sources/hubject-oicp-2.3-emp.openapi.yaml"
+   ],
+   "domain": "Roaming Hub Integration",
+   "kaneoCards": [
+    "DOM-17",
+    "DOM-12"
+   ]
+  },
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "target": "www.meteringexample1234.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "_sources/hubject-oicp-2.3-emp.openapi.yaml"
+   ],
+   "domain": "Roaming Hub Integration",
+   "kaneoCards": [
+    "DOM-17",
+    "DOM-12"
+   ]
+  },
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "target": "www.e-clearing.net",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "profiles/e-clearing-echx-ocpi-2.2.1.profile.yaml"
+   ],
+   "domain": "Roaming Hub Integration",
+   "kaneoCards": [
+    "DOM-17",
+    "DOM-12"
+   ]
+  },
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "target": "echs.e-clearing.net",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "profiles/e-clearing-ochp-1.4-emsp.reference.yaml"
+   ],
+   "domain": "Roaming Hub Integration",
+   "kaneoCards": [
+    "DOM-17",
+    "DOM-12"
+   ]
+  },
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "target": "echs-q.e-clearing.net",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "profiles/e-clearing-ochp-1.4-emsp.reference.yaml"
+   ],
+   "domain": "Roaming Hub Integration",
+   "kaneoCards": [
+    "DOM-17",
+    "DOM-12"
+   ]
+  },
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "target": "www.gireve.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "profiles/gireve-ocpi-2.2.1.profile.yaml"
+   ],
+   "domain": "Roaming Hub Integration",
+   "kaneoCards": [
+    "DOM-17",
+    "DOM-12"
+   ]
+  },
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "target": "gireve-apis.stoplight.io",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "profiles/gireve-pncp-1.2.0.profile.yaml"
+   ],
+   "domain": "Roaming Hub Integration",
+   "kaneoCards": [
+    "DOM-17",
+    "DOM-12"
+   ]
+  },
+  {
+   "repo": "EV_PNC_hub-gateway",
+   "target": "www.gireve.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "hub-core/bin/main/profiles/ocpi-2.3.0-to-2.2.1.conversion.yaml"
+   ],
+   "domain": "Roaming Hub Integration",
+   "kaneoCards": [
+    "DOM-17",
+    "DOM-12"
+   ]
+  },
+  {
+   "repo": "EV_PNC_hub-gateway",
+   "target": "gireve-apis.stoplight.io",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "hub-gireve/bin/main/profiles/gireve-pncp-1.2.0.profile 2.yaml"
+   ],
+   "domain": "Roaming Hub Integration",
+   "kaneoCards": [
+    "DOM-17",
+    "DOM-12"
+   ]
+  },
+  {
+   "repo": "EV_PNC_hub-gateway",
+   "target": "www.e-clearing.net",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "hub-echx/bin/main/profiles/e-clearing-echx-ocpi-2.2.1.profile.yaml"
+   ],
+   "domain": "Roaming Hub Integration",
+   "kaneoCards": [
+    "DOM-17",
+    "DOM-12"
+   ]
+  },
+  {
+   "repo": "EV_PNC_infra-modules",
+   "target": "api.anthropic.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "internal/reviewer/review.go"
+   ],
+   "domain": "Platform Infrastructure",
+   "kaneoCards": [
+    "DOM-17",
+    "DOM-16"
+   ]
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "src/main/resources/application.properties"
+   ],
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "kaneoCards": [
+    "DOM-17",
+    "DOM-11"
+   ]
+  },
+  {
+   "repo": "EV_PNC_ocpi-emsp",
+   "target": "OCPI/OCPP",
+   "kind": "platform-dependency",
+   "category": "external-protocol",
+   "direction": "both",
+   "protocol": "https",
+   "owner": "unknown",
+   "evidence": [
+    "build.gradle",
+    "settings.gradle",
+    "src/main/resources/application.properties"
+   ],
+   "domain": "Roaming Hub Integration (OCPI eMSP)",
+   "kaneoCards": [
+    "DOM-17",
+    "DOM-11"
+   ]
+  },
+  {
+   "repo": "EV_PNC_ocpi-model",
+   "target": "OCPI/OCPP",
+   "kind": "platform-dependency",
+   "category": "external-protocol",
+   "direction": "both",
+   "protocol": "https",
+   "owner": "unknown",
+   "evidence": [
+    "generated/java/settings.gradle"
+   ],
+   "domain": "Shared Kernel (canonical OCPI model)",
+   "kaneoCards": [
+    "DOM-17",
+    "DOM-13"
+   ]
+  },
+  {
+   "repo": "EV_PNC_pilot-analytics",
+   "target": "Prometheus/OpenTelemetry",
+   "kind": "platform-dependency",
+   "category": "observability",
+   "direction": "outbound",
+   "protocol": "http",
+   "owner": "unknown",
+   "evidence": [
+    "bin/main/application.yaml",
+    "src/main/resources/application.yaml"
+   ],
+   "domain": "Pilot Analytics",
+   "kaneoCards": [
+    "DOM-17",
+    "DOM-9"
+   ]
+  },
+  {
+   "repo": "EV_PNC_hub-contracts",
+   "target": "topic:pcid-emaid-events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "profiles/hubject-opcp-events.asyncapi.yaml"
+   ],
+   "domain": "Roaming Hub Integration",
+   "kaneoCards": []
+  },
+  {
+   "repo": "EV_PNC_hub-gateway",
+   "target": "topic:pcid-emaid-events",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "asyncapi",
+   "owner": "unknown",
+   "evidence": [
+    "hub-hubject/bin/main/profiles/hubject-opcp-events.asyncapi.yaml"
+   ],
+   "domain": "Roaming Hub Integration",
+   "kaneoCards": []
+  },
+  {
+   "repo": "(çoklu)",
+   "target": "product:ev-pnc-consent",
+   "kind": "product-dependency",
+   "category": "internal-product",
+   "direction": "outbound",
+   "protocol": "name-ref/url-ref",
+   "owner": "ev-pnc-consent",
+   "strength": "kod/CI/yapılandırma atfı",
+   "repoPairs": [
+    "EV_PNC_docs -> EV_PnC_Consent_contracts",
+    "EV_PNC_docs -> EV_PnC_Consent_docs",
+    "EV_PNC_docs -> EV_PnC_Consent_infra",
+    "EV_PNC_docs -> EV_PnC_Consent_registry",
+    "EV_PNC_docs -> EV_PnC_Consent_testkit",
+    "EV_PNC_hub-contracts -> EV_PnC_Consent_contracts",
+    "EV_PNC_hub-gateway -> EV_PnC_Consent_contracts",
+    "EV_PNC_infra -> EV_PnC_Consent_contracts",
+    "EV_PNC_infra-modules -> EV_PnC_Consent_contracts",
+    "EV_PNC_infra-modules -> EV_PnC_Consent_infra",
+    "EV_PNC_infra-modules -> EV_PnC_Consent_registry",
+    "EV_PNC_ocpi-emsp -> EV_PnC_Consent_contracts",
+    "EV_PNC_ocpi-model -> EV_PnC_Consent_contracts",
+    "EV_PNC_pilot-analytics -> EV_PnC_Consent_contracts",
+    "EV_PNC_simulator -> EV_PnC_Consent_contracts",
+    "EV_PNC_telemetry -> EV_PnC_Consent_contracts"
+   ],
+   "repoPairCount": 16,
+   "hits": 33,
+   "evidence": [
+    "CLAUDE.md",
+    "README.md",
+    "TODO.md",
+    "architecture/consent-boundary-review.md",
+    "docs/adr/0021-zero-python-enterprise-stack-guardrail.md",
+    "docs/architecture/kafka-backend/evidence/packaging-check-v2_1-output.txt",
+    "docs/architecture/kafka-backend/evidence/packaging-check-v2_1-with-kit-output.txt",
+    "docs/index.md"
+   ],
+   "domain": "unknown",
+   "kaneoCards": []
+  }
+ ],
+ "mcpServers": [
+  {
+   "id": "mcp-navigation",
+   "name": "agent-squads-mcp-navigation-agent-1",
+   "agent": "navigation-agent",
+   "scope": "squad",
+   "transport": "streamable-http",
+   "endpoint": "http://127.0.0.1:7101/mcp",
+   "port": 7101,
+   "health": "up",
+   "server": "kaneo-mcp",
+   "version": "0.1.14",
+   "protocolVersion": "2025-03-26",
+   "tools": [
+    "whoami",
+    "list_workspaces",
+    "list_projects",
+    "get_project",
+    "create_project",
+    "update_project",
+    "list_tasks",
+    "get_task",
+    "get_task_by_ticket_id",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "list_task_comments",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "list_workspace_labels",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "get_task_relations",
+    "delete_task_relation",
+    "delete_label",
+    "list_workspace_members",
+    "search",
+    "list_project_columns",
+    "list_project_custom_fields",
+    "get_task_custom_field_values",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "list_task_time_entries",
+    "get_time_entry",
+    "create_time_entry",
+    "update_time_entry",
+    "list_task_activity",
+    "list_notifications"
+   ],
+   "writeTools": [
+    "create_project",
+    "update_project",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "delete_task_relation",
+    "delete_label",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "create_time_entry",
+    "update_time_entry"
+   ],
+   "gatewayPath": "/mcp/navigation",
+   "lastProbe": "2026-12-03T09:41:42+03:00"
+  },
+  {
+   "id": "mcp-roaming",
+   "name": "agent-squads-mcp-roaming-agent-1",
+   "agent": "roaming-agent",
+   "scope": "squad",
+   "transport": "streamable-http",
+   "endpoint": "http://127.0.0.1:7103/mcp",
+   "port": 7103,
+   "health": "up",
+   "server": "kaneo-mcp",
+   "version": "0.1.14",
+   "protocolVersion": "2025-03-26",
+   "tools": [
+    "whoami",
+    "list_workspaces",
+    "list_projects",
+    "get_project",
+    "create_project",
+    "update_project",
+    "list_tasks",
+    "get_task",
+    "get_task_by_ticket_id",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "list_task_comments",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "list_workspace_labels",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "get_task_relations",
+    "delete_task_relation",
+    "delete_label",
+    "list_workspace_members",
+    "search",
+    "list_project_columns",
+    "list_project_custom_fields",
+    "get_task_custom_field_values",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "list_task_time_entries",
+    "get_time_entry",
+    "create_time_entry",
+    "update_time_entry",
+    "list_task_activity",
+    "list_notifications"
+   ],
+   "writeTools": [
+    "create_project",
+    "update_project",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "delete_task_relation",
+    "delete_label",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "create_time_entry",
+    "update_time_entry"
+   ],
+   "gatewayPath": "/mcp/roaming",
+   "lastProbe": "2026-12-03T09:41:42+03:00"
+  },
+  {
+   "id": "mcp-telemetry",
+   "name": "agent-squads-mcp-telemetry-agent-1",
+   "agent": "telemetry-agent",
+   "scope": "squad",
+   "transport": "streamable-http",
+   "endpoint": "http://127.0.0.1:7104/mcp",
+   "port": 7104,
+   "health": "up",
+   "server": "kaneo-mcp",
+   "version": "0.1.14",
+   "protocolVersion": "2025-03-26",
+   "tools": [
+    "whoami",
+    "list_workspaces",
+    "list_projects",
+    "get_project",
+    "create_project",
+    "update_project",
+    "list_tasks",
+    "get_task",
+    "get_task_by_ticket_id",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "list_task_comments",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "list_workspace_labels",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "get_task_relations",
+    "delete_task_relation",
+    "delete_label",
+    "list_workspace_members",
+    "search",
+    "list_project_columns",
+    "list_project_custom_fields",
+    "get_task_custom_field_values",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "list_task_time_entries",
+    "get_time_entry",
+    "create_time_entry",
+    "update_time_entry",
+    "list_task_activity",
+    "list_notifications"
+   ],
+   "writeTools": [
+    "create_project",
+    "update_project",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "delete_task_relation",
+    "delete_label",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "create_time_entry",
+    "update_time_entry"
+   ],
+   "gatewayPath": "/mcp/telemetry",
+   "lastProbe": "2026-12-03T09:41:42+03:00"
+  },
+  {
+   "id": "mcp-platform",
+   "name": "agent-squads-mcp-platform-agent-1",
+   "agent": "platform-agent",
+   "scope": "squad",
+   "transport": "streamable-http",
+   "endpoint": "http://127.0.0.1:7105/mcp",
+   "port": 7105,
+   "health": "up",
+   "server": "kaneo-mcp",
+   "version": "0.1.14",
+   "protocolVersion": "2025-03-26",
+   "tools": [
+    "whoami",
+    "list_workspaces",
+    "list_projects",
+    "get_project",
+    "create_project",
+    "update_project",
+    "list_tasks",
+    "get_task",
+    "get_task_by_ticket_id",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "list_task_comments",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "list_workspace_labels",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "get_task_relations",
+    "delete_task_relation",
+    "delete_label",
+    "list_workspace_members",
+    "search",
+    "list_project_columns",
+    "list_project_custom_fields",
+    "get_task_custom_field_values",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "list_task_time_entries",
+    "get_time_entry",
+    "create_time_entry",
+    "update_time_entry",
+    "list_task_activity",
+    "list_notifications"
+   ],
+   "writeTools": [
+    "create_project",
+    "update_project",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "delete_task_relation",
+    "delete_label",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "create_time_entry",
+    "update_time_entry"
+   ],
+   "gatewayPath": "/mcp/platform",
+   "lastProbe": "2026-12-03T09:41:42+03:00"
+  },
+  {
+   "id": "mcp-invoicing",
+   "name": "agent-squads-mcp-invoicing-agent-1",
+   "agent": "invoicing-agent",
+   "scope": "squad",
+   "transport": "streamable-http",
+   "endpoint": "http://127.0.0.1:7106/mcp",
+   "port": 7106,
+   "health": "up",
+   "server": "kaneo-mcp",
+   "version": "0.1.14",
+   "protocolVersion": "2025-03-26",
+   "tools": [
+    "whoami",
+    "list_workspaces",
+    "list_projects",
+    "get_project",
+    "create_project",
+    "update_project",
+    "list_tasks",
+    "get_task",
+    "get_task_by_ticket_id",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "list_task_comments",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "list_workspace_labels",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "get_task_relations",
+    "delete_task_relation",
+    "delete_label",
+    "list_workspace_members",
+    "search",
+    "list_project_columns",
+    "list_project_custom_fields",
+    "get_task_custom_field_values",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "list_task_time_entries",
+    "get_time_entry",
+    "create_time_entry",
+    "update_time_entry",
+    "list_task_activity",
+    "list_notifications"
+   ],
+   "writeTools": [
+    "create_project",
+    "update_project",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "delete_task_relation",
+    "delete_label",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "create_time_entry",
+    "update_time_entry"
+   ],
+   "gatewayPath": "/mcp/invoicing",
+   "lastProbe": "2026-12-03T09:41:42+03:00"
+  },
+  {
+   "id": "mcp-payments",
+   "name": "agent-squads-mcp-payments-agent-1",
+   "agent": "payments-agent",
+   "scope": "squad",
+   "transport": "streamable-http",
+   "endpoint": "http://127.0.0.1:7107/mcp",
+   "port": 7107,
+   "health": "up",
+   "server": "kaneo-mcp",
+   "version": "0.1.14",
+   "protocolVersion": "2025-03-26",
+   "tools": [
+    "whoami",
+    "list_workspaces",
+    "list_projects",
+    "get_project",
+    "create_project",
+    "update_project",
+    "list_tasks",
+    "get_task",
+    "get_task_by_ticket_id",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "list_task_comments",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "list_workspace_labels",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "get_task_relations",
+    "delete_task_relation",
+    "delete_label",
+    "list_workspace_members",
+    "search",
+    "list_project_columns",
+    "list_project_custom_fields",
+    "get_task_custom_field_values",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "list_task_time_entries",
+    "get_time_entry",
+    "create_time_entry",
+    "update_time_entry",
+    "list_task_activity",
+    "list_notifications"
+   ],
+   "writeTools": [
+    "create_project",
+    "update_project",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "delete_task_relation",
+    "delete_label",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "create_time_entry",
+    "update_time_entry"
+   ],
+   "gatewayPath": "/mcp/payments",
+   "lastProbe": "2026-12-03T09:41:42+03:00"
+  },
+  {
+   "id": "mcp-security",
+   "name": "agent-squads-mcp-security-agent-1",
+   "agent": "security-agent",
+   "scope": "squad",
+   "transport": "streamable-http",
+   "endpoint": "http://127.0.0.1:7108/mcp",
+   "port": 7108,
+   "health": "up",
+   "server": "kaneo-mcp",
+   "version": "0.1.14",
+   "protocolVersion": "2025-03-26",
+   "tools": [
+    "whoami",
+    "list_workspaces",
+    "list_projects",
+    "get_project",
+    "create_project",
+    "update_project",
+    "list_tasks",
+    "get_task",
+    "get_task_by_ticket_id",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "list_task_comments",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "list_workspace_labels",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "get_task_relations",
+    "delete_task_relation",
+    "delete_label",
+    "list_workspace_members",
+    "search",
+    "list_project_columns",
+    "list_project_custom_fields",
+    "get_task_custom_field_values",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "list_task_time_entries",
+    "get_time_entry",
+    "create_time_entry",
+    "update_time_entry",
+    "list_task_activity",
+    "list_notifications"
+   ],
+   "writeTools": [
+    "create_project",
+    "update_project",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "delete_task_relation",
+    "delete_label",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "create_time_entry",
+    "update_time_entry"
+   ],
+   "gatewayPath": "/mcp/security",
+   "lastProbe": "2026-12-03T09:41:42+03:00"
+  }
+ ],
+ "gateway": {
+  "registryApi": "/registry/ev-pnc-platform",
+  "mcpRoutes": [
+   "/mcp/navigation",
+   "/mcp/roaming",
+   "/mcp/telemetry",
+   "/mcp/platform",
+   "/mcp/invoicing",
+   "/mcp/payments",
+   "/mcp/security"
+  ]
+ },
+ "updatedAt": "2026-12-03T09:41:42+03:00"
+}

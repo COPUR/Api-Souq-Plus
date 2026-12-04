@@ -1,0 +1,724 @@
+{
+ "id": "redbank-agentive-framework",
+ "name": "RedBank Agentive Framework (TypeScript)",
+ "workspace": {
+  "id": "agentive-ea",
+  "name": "Agentive Enterprise Architecture",
+  "kaneoWorkspaceId": "Ozr8P1SdmnIfNyDc9eD12OnevPNSEZ20"
+ },
+ "owner": {
+  "tribe": "Agentive Enterprise Architecture",
+  "squads": [
+   "rbf"
+  ]
+ },
+ "lifecycle": "development",
+ "environment": "local (Mac, Docker Desktop)",
+ "nfrClass": "standart",
+ "kaneo": {
+  "productCards": [],
+  "domainCards": [
+   {
+    "status": "in-progress",
+    "taskId": "no358egu2yv0teuhoj8jamvo",
+    "ticket": "DOM-2",
+    "title": "Architecture & Governance"
+   },
+   {
+    "status": "in-progress",
+    "taskId": "ytyi3zwpamues999jxu27nij",
+    "ticket": "DOM-1",
+    "title": "Agent Orchestration"
+   },
+   {
+    "status": "to-do",
+    "taskId": "y8f818rrqpui3p8lm73lnh2o",
+    "ticket": "DOM-5",
+    "title": "DORA"
+   }
+  ],
+  "noProductBoard": true
+ },
+ "repositories": [
+  {
+   "name": "redbank-agentive-enterprise-architecture",
+   "github": "https://github.com/COPUR/redbank-agentive-enterprise-architecture",
+   "exists": true,
+   "language": "TypeScript",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "placementConfidence": "high",
+   "squad": "rbf",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-5",
+      "taskId": "y8f818rrqpui3p8lm73lnh2o",
+      "title": "DORA",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "ytyi3zwpamues999jxu27nij",
+      "title": "Agent Orchestration",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-2",
+      "taskId": "no358egu2yv0teuhoj8jamvo",
+      "title": "Architecture & Governance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "84fd8b6",
+    "filesScanned": 39
+   }
+  },
+  {
+   "name": "redbank-agentive-framework",
+   "github": "https://github.com/COPUR/redbank-agentive-framework",
+   "exists": true,
+   "language": "TypeScript",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "placementConfidence": "high",
+   "squad": "rbf",
+   "kaneo": {
+    "productCard": null,
+    "domainCards": [
+     {
+      "ticket": "DOM-5",
+      "taskId": "y8f818rrqpui3p8lm73lnh2o",
+      "title": "DORA",
+      "status": "to-do"
+     },
+     {
+      "ticket": "DOM-1",
+      "taskId": "ytyi3zwpamues999jxu27nij",
+      "title": "Agent Orchestration",
+      "status": "in-progress"
+     },
+     {
+      "ticket": "DOM-2",
+      "taskId": "no358egu2yv0teuhoj8jamvo",
+      "title": "Architecture & Governance",
+      "status": "in-progress"
+     }
+    ]
+   },
+   "scan": {
+    "status": "scanned",
+    "source": "scan-cache (shallow clone)",
+    "sha": "884d126",
+    "filesScanned": 246
+   }
+  }
+ ],
+ "apis": [
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "GET",
+   "path": "/healthz",
+   "file": "packages/shared-core/src/http/activity_server.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "POST",
+   "path": "/v1/activities/:name",
+   "file": "packages/shared-core/src/http/activity_server.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "POST",
+   "path": "/v1/webhooks/jira",
+   "file": "apps/agent1-ingestion/src/webhook.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "GET",
+   "path": "/v1/workflows",
+   "file": "apps/console-ui/src/main.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "GET",
+   "path": "/v1/workflows/:id",
+   "file": "apps/console-ui/src/main.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "POST",
+   "path": "/v1/approvals/:id",
+   "file": "apps/console-ui/src/main.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/session",
+   "file": "apps/console-ui/src/server.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/approvals",
+   "file": "apps/console-ui/src/server.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/decisions",
+   "file": "apps/console-ui/src/server.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/approvals/:id/decision",
+   "file": "apps/console-ui/src/server.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/workflows",
+   "file": "apps/console-ui/src/server.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/workflows/:id",
+   "file": "apps/console-ui/src/server.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "POST",
+   "path": "/api/workflows/:id/recover",
+   "file": "apps/console-ui/src/server.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "GET",
+   "path": "/api/observation",
+   "file": "apps/console-ui/src/server.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "GET",
+   "path": "/openapi.json",
+   "file": "apps/agent-gateway/src/server.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "POST",
+   "path": "/v1/intents",
+   "file": "apps/agent-gateway/src/server.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "POST",
+   "path": "/v1/approvals/:requestId",
+   "file": "apps/agent-gateway/src/server.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "POST",
+   "path": "/v1/workflows",
+   "file": "apps/temporal-orchestrator/src/server.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "POST",
+   "path": "/v1/workflows/:id/signals",
+   "file": "apps/temporal-orchestrator/src/server.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "type": "rest",
+   "method": "POST",
+   "path": "/v1/workflows/:id/recover",
+   "file": "apps/temporal-orchestrator/src/server.ts",
+   "squad": "rbf",
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "status": "declared-in-code",
+   "gateway": "not-routed (servis yerelde çalışmıyor)"
+  }
+ ],
+ "integrations": [
+  {
+   "repo": "redbank-agentive-enterprise-architecture",
+   "target": "Kafka",
+   "kind": "platform-dependency",
+   "category": "messaging",
+   "direction": "both",
+   "protocol": "kafka",
+   "owner": "unknown",
+   "evidence": [
+    "packages/shared-core/package.json"
+   ],
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "target": "PostgreSQL",
+   "kind": "platform-dependency",
+   "category": "database",
+   "direction": "outbound",
+   "protocol": "postgresql",
+   "owner": "unknown",
+   "evidence": [
+    "docker-compose.yml",
+    "packages/shared-core/package.json"
+   ],
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "target": "external-secrets.io",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "deploy/k8s/overlays/live/external-secrets.yaml"
+   ],
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "target": "api.slack.com",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "packages/shared-core/src/adapters/approval/slack.ts"
+   ],
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "target": "redbank.atlassian.net",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "apps/agent5-dora/src/jira_rest_issue_tracker.test.ts"
+   ],
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "target": "api.redbank.ae",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "apps/domain-agent/src/generator.ts"
+   ],
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "target": "auth.redbank.ae",
+   "kind": "external-system",
+   "category": "external-http",
+   "direction": "outbound",
+   "protocol": "https",
+   "owner": "external",
+   "evidence": [
+    "apps/domain-agent/src/generator.ts"
+   ],
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "kaneoCards": [
+    "DOM-5",
+    "DOM-1",
+    "DOM-2"
+   ]
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "target": "topic:redbank.cmdb.cdc",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "packages/shared-core/src/adapters/events/kafka_rest_bus.test.ts"
+   ],
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "kaneoCards": []
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "target": "topic:redbank.accounts",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "packages/shared-core/src/schema/domains.ts"
+   ],
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "kaneoCards": []
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "target": "topic:redbank.cards",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "packages/shared-core/src/schema/domains.ts"
+   ],
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "kaneoCards": []
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "target": "topic:redbank.payments",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "packages/shared-core/src/schema/domains.ts"
+   ],
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "kaneoCards": []
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "target": "topic:redbank.lending",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "packages/shared-core/src/schema/domains.ts"
+   ],
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "kaneoCards": []
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "target": "topic:redbank.customer",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "packages/shared-core/src/schema/domains.ts"
+   ],
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "kaneoCards": []
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "target": "topic:redbank.ledger",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "packages/shared-core/src/schema/domains.ts"
+   ],
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "kaneoCards": []
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "target": "topic:redbank.openfinance",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "packages/shared-core/src/schema/domains.ts"
+   ],
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "kaneoCards": []
+  },
+  {
+   "repo": "redbank-agentive-framework",
+   "target": "topic:workflow.completed",
+   "kind": "event-channel",
+   "category": "messaging",
+   "direction": "unknown",
+   "protocol": "kafka/async",
+   "owner": "unknown",
+   "evidence": [
+    "apps/console-ui/src/metrics.test.ts"
+   ],
+   "domain": "Agent Orchestration; Architecture Governance; DORA",
+   "kaneoCards": []
+  },
+  {
+   "repo": "(çoklu)",
+   "target": "product:xbank-agentive-framework",
+   "kind": "product-dependency",
+   "category": "internal-product",
+   "direction": "outbound",
+   "protocol": "evidence-link",
+   "owner": "xbank-agentive-framework",
+   "strength": "kod/CI/yapılandırma atfı",
+   "repoPairs": [
+    "redbank-agentive-framework -> X_Bank-Agentive-Architecture-Framework"
+   ],
+   "repoPairCount": 1,
+   "hits": 0,
+   "evidence": [
+    "same 5-agent model agent1-ingestion..agent5-dora (code identifiers)"
+   ],
+   "domain": "unknown",
+   "kaneoCards": []
+  }
+ ],
+ "mcpServers": [
+  {
+   "id": "mcp-rbf",
+   "name": "agent-squads-mcp-rbf-agent-1",
+   "agent": "rbf-agent",
+   "scope": "squad",
+   "transport": "streamable-http",
+   "endpoint": "http://127.0.0.1:7116/mcp",
+   "port": 7116,
+   "health": "up",
+   "server": "kaneo-mcp",
+   "version": "0.1.14",
+   "protocolVersion": "2025-03-26",
+   "tools": [
+    "whoami",
+    "list_workspaces",
+    "list_projects",
+    "get_project",
+    "create_project",
+    "update_project",
+    "list_tasks",
+    "get_task",
+    "get_task_by_ticket_id",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "list_task_comments",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "list_workspace_labels",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "get_task_relations",
+    "delete_task_relation",
+    "delete_label",
+    "list_workspace_members",
+    "search",
+    "list_project_columns",
+    "list_project_custom_fields",
+    "get_task_custom_field_values",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "list_task_time_entries",
+    "get_time_entry",
+    "create_time_entry",
+    "update_time_entry",
+    "list_task_activity",
+    "list_notifications"
+   ],
+   "writeTools": [
+    "create_project",
+    "update_project",
+    "create_task",
+    "duplicate_task",
+    "update_task",
+    "move_task",
+    "update_task_status",
+    "create_task_comment",
+    "update_task_comment",
+    "delete_task_comment",
+    "create_label",
+    "attach_label_to_task",
+    "detach_label_from_task",
+    "create_task_relation",
+    "delete_task_relation",
+    "delete_label",
+    "set_task_custom_field_value",
+    "delete_task",
+    "update_task_assignee",
+    "update_task_due_date",
+    "create_time_entry",
+    "update_time_entry"
+   ],
+   "gatewayPath": "/mcp/rbf",
+   "lastProbe": "2026-12-03T09:41:42+03:00"
+  }
+ ],
+ "gateway": {
+  "registryApi": "/registry/redbank-agentive-framework",
+  "mcpRoutes": [
+   "/mcp/rbf"
+  ]
+ },
+ "updatedAt": "2026-12-03T09:41:42+03:00",
+ "counts": {
+  "apis": 20,
+  "apiByType": {
+   "rest": 20
+  },
+  "integrations": 17,
+  "integrationByKind": {
+   "platform-dependency": 2,
+   "external-system": 5,
+   "event-channel": 9,
+   "product-dependency": 1
+  },
+  "mcpServers": 1,
+  "repositories": 2,
+  "repositoriesExisting": 2
+ }
+}
